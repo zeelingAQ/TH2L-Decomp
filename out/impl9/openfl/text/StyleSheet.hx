@@ -1,0 +1,131 @@
+package openfl.text;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class StyleSheet {
+
+    public function __applyStyle():Dynamic {
+        throw new haxe.Exception("TODO openfl.text.StyleSheet.__applyStyle");
+    }
+    public function __applyStyleObject():Dynamic {
+        throw new haxe.Exception("TODO openfl.text.StyleSheet.__applyStyleObject");
+    }
+    public function __parseFont():Dynamic {
+        throw new haxe.Exception("TODO openfl.text.StyleSheet.__parseFont");
+    }
+    public function boot():Dynamic {
+        throw new haxe.Exception("TODO openfl.text.StyleSheet.boot");
+    }
+    public function clear():Void
+    	{
+    		__styleNamesDirty = false;
+    		__styleNames = null;
+    		__styles = new Map();
+    	}
+    public function getStyle(styleName:String):Object
+    	{
+    		styleName = styleName.toLowerCase();
+    		if (__styles.exists(styleName))
+    		{
+    			return __styles.get(styleName);
+    		}
+    		else
+    		{
+    			return null;
+    		}
+    	}
+    private function get_styleNames() : Array<Dynamic>;
+    	function parseCSS(CSSText : String) : Void;
+    	function setStyle(styleName : String, styleObject : flash.utils.Object) : Void;
+    	function transform(formatObject : flash.utils.Object) : TextFormat;
+    }
+    public function new()
+    	{
+    		super();
+    		clear();
+    	}
+    public function parseCSS(CSSText:String):Void
+    	{
+    		var parser = new CSSParser(["silent" => true]);
+    		var ast = parser.parse(CSSText);
+    		if (ast != null)
+    		{
+    			var rules:Array<Map<String, Dynamic>> = cast ast.get("rules");
+    			for (rule in rules)
+    			{
+    				var styleName:String = rule.exists("selectors") ? rule.get("selectors") : null;
+    				if (styleName != null)
+    				{
+    					styleName = styleName.toLowerCase();
+    					if (!__styles.exists(styleName))
+    					{
+    						__styles.set(styleName, new Object());
+    						__styleNamesDirty = true;
+    					}
+
+    					var object = __styles.get(styleName);
+    					var declarations:Array<Map<String, String>> = rule.get("declarations");
+    					if (declarations != null)
+    					{
+    						for (declaration in declarations)
+    						{
+    							var property = declaration.get("property");
+    							var value = Std.string(declaration.get("value"));
+    							if (property != null)
+    							{
+    								switch (property)
+    								{
+    									case "font-family":
+    										object.fontFamily = StringTools.replace(value, "\"", "");
+    									case "font-size":
+    										object.fontSize = value;
+    									case "font-style":
+    										object.fontStyle = value;
+    									case "font-weight":
+    										object.fontWeight = value;
+    									case "letter-spacing":
+    										object.letterSpacing = value;
+    									case "margin-left":
+    										object.marginLeft = value;
+    									case "text-align":
+    										object.textAlign = value;
+    									case "text-decoration":
+    										object.textDecoration = value;
+    									case "text-indent":
+    										object.textIndent = value;
+    									default:
+    										Reflect.setField(object, property, value);
+    								}
+    							}
+    						}
+    					}
+    				}
+    			}
+    		}
+    	}
+    public function setStyle(styleName:String, styleObject:Object):Void
+    	{
+    		styleName = styleName.toLowerCase();
+    		if (styleObject == null)
+    		{
+    			if (__styles.exists(styleName))
+    			{
+    				__styles.remove(styleName);
+    			}
+    		}
+    		else
+    		{
+    			var object = new Object();
+    			for (field in Reflect.fields(styleObject))
+    			{
+    				Reflect.setField(object, field, Reflect.field(styleObject, field));
+    			}
+    			__styles.set(styleName, object);
+    		}
+    	}
+    public function transform(formatObject:Object):TextFormat
+    	{
+    		var format = new TextFormat();
+    		__applyStyleObject(formatObject, format);
+    		return format;
+    	}
+}

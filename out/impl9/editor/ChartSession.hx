@@ -1,0 +1,33 @@
+package editor;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class ChartSession {
+
+    public function _applyImportResult():Dynamic {
+        throw new haxe.Exception("TODO editor.ChartSession._applyImportResult");
+    }
+    public function _difficultyFromPath():Dynamic {
+        throw new haxe.Exception("TODO editor.ChartSession._difficultyFromPath");
+    }
+    public function loadFromPsychJson():Dynamic {
+        throw new haxe.Exception("TODO editor.ChartSession.loadFromPsychJson");
+    }
+    public function loadSongChart():Dynamic {
+        throw new haxe.Exception("TODO editor.ChartSession.loadSongChart");
+    }
+    public function markClean():Dynamic {
+        throw new haxe.Exception("TODO editor.ChartSession.markClean");
+    }
+    public function markDirty():Dynamic {
+        throw new haxe.Exception("TODO editor.ChartSession.markDirty");
+    }
+    public function new() {
+        throw new haxe.Exception("TODO editor.ChartSession.new");
+    }
+    public function saveToPsychJson():Dynamic {
+        throw new haxe.Exception("TODO editor.ChartSession.saveToPsychJson");
+    }
+    public function setDifficulty():Dynamic {
+        throw new haxe.Exception("TODO editor.ChartSession.setDifficulty");
+    }
+}

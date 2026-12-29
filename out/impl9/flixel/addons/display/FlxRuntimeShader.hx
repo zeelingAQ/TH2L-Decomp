@@ -1,0 +1,63 @@
+package flixel.addons.display;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class FlxRuntimeShader {
+
+    public function __processGLData():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.__processGLData");
+    }
+    public function boot():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.boot");
+    }
+    public function getBool():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.getBool");
+    }
+    public function getBoolArray():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.getBoolArray");
+    }
+    public function getFloat():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.getFloat");
+    }
+    public function getFloatArray():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.getFloatArray");
+    }
+    public function getInt():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.getInt");
+    }
+    public function getIntArray():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.getIntArray");
+    }
+    public function getSampler2D():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.getSampler2D");
+    }
+    public function new() {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.new");
+    }
+    public function setBool():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.setBool");
+    }
+    public function setBoolArray():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.setBoolArray");
+    }
+    public function setFloat():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.setFloat");
+    }
+    public function setFloatArray():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.setFloatArray");
+    }
+    public function setInt():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.setInt");
+    }
+    public function setIntArray():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.setIntArray");
+    }
+    public function setSampler2D():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.setSampler2D");
+    }
+    public function set_glFragmentSource():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.set_glFragmentSource");
+    }
+    public function set_glVertexSource():Dynamic {
+        throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.set_glVertexSource");
+    }
+}
