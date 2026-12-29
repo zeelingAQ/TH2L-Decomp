@@ -1,0 +1,303 @@
+package openfl.display;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class Stage {
+    // ---- 字段（成员表实证，5 个）----
+    public var frameRate:Dynamic;
+    public var height:Dynamic;
+    public var width:Dynamic;
+    public var x:Dynamic;
+    public var y:Dynamic;
+
+    public function __broadcastEvent():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__broadcastEvent");
+    }
+    public function __createRenderer():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__createRenderer");
+    }
+    public function __dispatchEvent():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__dispatchEvent");
+    }
+    public function __dispatchPendingMouseEvent():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__dispatchPendingMouseEvent");
+    }
+    public function __dispatchStack():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__dispatchStack");
+    }
+    public function __dispatchTarget():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__dispatchTarget");
+    }
+    public function __drag():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__drag");
+    }
+    public function __getInteractive():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__getInteractive");
+    }
+    public function __globalToLocal():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__globalToLocal");
+    }
+    public function __handleError():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__handleError");
+    }
+    public function __onKey():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onKey");
+    }
+    public function __onLimeCreateWindow():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeCreateWindow");
+    }
+    public function __onLimeGamepadAxisMove():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeGamepadAxisMove");
+    }
+    public function __onLimeGamepadButtonDown():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeGamepadButtonDown");
+    }
+    public function __onLimeGamepadButtonUp():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeGamepadButtonUp");
+    }
+    public function __onLimeGamepadConnect():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeGamepadConnect");
+    }
+    public function __onLimeGamepadDisconnect():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeGamepadDisconnect");
+    }
+    public function __onLimeKeyDown():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeKeyDown");
+    }
+    public function __onLimeKeyUp():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeKeyUp");
+    }
+    public function __onLimeModuleExit():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeModuleExit");
+    }
+    public function __onLimeMouseDown():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeMouseDown");
+    }
+    public function __onLimeMouseMove():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeMouseMove");
+    }
+    public function __onLimeMouseMoveRelative():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeMouseMoveRelative");
+    }
+    public function __onLimeMouseUp():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeMouseUp");
+    }
+    public function __onLimeMouseWheel():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeMouseWheel");
+    }
+    public function __onLimeRender():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeRender");
+    }
+    public function __onLimeRenderContextLost():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeRenderContextLost");
+    }
+    public function __onLimeRenderContextRestored():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeRenderContextRestored");
+    }
+    public function __onLimeTextEdit():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeTextEdit");
+    }
+    public function __onLimeTextInput():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeTextInput");
+    }
+    public function __onLimeTouchCancel():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeTouchCancel");
+    }
+    public function __onLimeTouchEnd():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeTouchEnd");
+    }
+    public function __onLimeTouchMove():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeTouchMove");
+    }
+    public function __onLimeTouchStart():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeTouchStart");
+    }
+    public function __onLimeUpdate():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeUpdate");
+    }
+    public function __onLimeWindowActivate():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowActivate");
+    }
+    public function __onLimeWindowClose():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowClose");
+    }
+    public function __onLimeWindowCreate():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowCreate");
+    }
+    public function __onLimeWindowDeactivate():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowDeactivate");
+    }
+    public function __onLimeWindowDropFile():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowDropFile");
+    }
+    public function __onLimeWindowEnter():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowEnter");
+    }
+    public function __onLimeWindowExpose():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowExpose");
+    }
+    public function __onLimeWindowFocusIn():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowFocusIn");
+    }
+    public function __onLimeWindowFocusOut():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowFocusOut");
+    }
+    public function __onLimeWindowFullscreen():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowFullscreen");
+    }
+    public function __onLimeWindowLeave():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowLeave");
+    }
+    public function __onLimeWindowMinimize():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowMinimize");
+    }
+    public function __onLimeWindowMove():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowMove");
+    }
+    public function __onLimeWindowResize():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowResize");
+    }
+    public function __onLimeWindowRestore():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onLimeWindowRestore");
+    }
+    public function __onMouse():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onMouse");
+    }
+    public function __onMouseWheel():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onMouseWheel");
+    }
+    public function __onTouch():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__onTouch");
+    }
+    public function __registerLimeModule():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__registerLimeModule");
+    }
+    public function __render():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__render");
+    }
+    public function __renderAfterEvent():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__renderAfterEvent");
+    }
+    public function __resize():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__resize");
+    }
+    public function __setLogicalSize():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__setLogicalSize");
+    }
+    public function __startDrag():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__startDrag");
+    }
+    public function __stopDrag():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__stopDrag");
+    }
+    public function __unregisterLimeModule():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__unregisterLimeModule");
+    }
+    public function __update():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.__update");
+    }
+    public function boot():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.boot");
+    }
+    public function get_color():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_color");
+    }
+    public function get_contentsScaleFactor():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_contentsScaleFactor");
+    }
+    public function get_displayState():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_displayState");
+    }
+    public function get_focus():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_focus");
+    }
+    public function get_frameRate():Dynamic {
+        return frameRate;
+    }
+    public function get_fullScreenHeight():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_fullScreenHeight");
+    }
+    public function get_fullScreenSourceRect():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_fullScreenSourceRect");
+    }
+    public function get_fullScreenWidth():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_fullScreenWidth");
+    }
+    public function get_mouseX():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_mouseX");
+    }
+    public function get_mouseY():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_mouseY");
+    }
+    public function get_quality():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_quality");
+    }
+    public function get_scaleMode():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_scaleMode");
+    }
+    public function get_tabEnabled():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_tabEnabled");
+    }
+    public function get_tabIndex():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.get_tabIndex");
+    }
+    public function invalidate():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.invalidate");
+    }
+    public function localToGlobal():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.localToGlobal");
+    }
+    public function new():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.new");
+    }
+    public function set_color():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_color");
+    }
+    public function set_displayState():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_displayState");
+    }
+    public function set_focus():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_focus");
+    }
+    public function set_frameRate(v:Dynamic):Dynamic {
+        return frameRate = v;
+    }
+    public function set_fullScreenSourceRect():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_fullScreenSourceRect");
+    }
+    public function set_height(v:Dynamic):Dynamic {
+        return height = v;
+    }
+    public function set_quality():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_quality");
+    }
+    public function set_rotation():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_rotation");
+    }
+    public function set_scaleMode():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_scaleMode");
+    }
+    public function set_scaleX():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_scaleX");
+    }
+    public function set_scaleY():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_scaleY");
+    }
+    public function set_tabEnabled():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_tabEnabled");
+    }
+    public function set_tabIndex():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_tabIndex");
+    }
+    public function set_transform():Dynamic {
+        throw new haxe.Exception("TODO openfl.display.Stage.set_transform");
+    }
+    public function set_width(v:Dynamic):Dynamic {
+        return width = v;
+    }
+    public function set_x(v:Dynamic):Dynamic {
+        return x = v;
+    }
+    public function set_y(v:Dynamic):Dynamic {
+        return y = v;
+    }
+}
