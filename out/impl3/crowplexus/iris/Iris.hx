@@ -1,0 +1,72 @@
+package crowplexus.iris;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class Iris {
+
+    public function __default_error():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.__default_error");
+    }
+    public function __default_fatal():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.__default_fatal");
+    }
+    public function __default_logLevel():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.__default_logLevel");
+    }
+    public function __default_print():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.__default_print");
+    }
+    public function __default_warn():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.__default_warn");
+    }
+    public function addBlocklistImport():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.addBlocklistImport");
+    }
+    public function addProxyImport():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.addProxyImport");
+    }
+    public function boot():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.boot");
+    }
+    public function call():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.call");
+    }
+    public function destroy():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.destroy");
+    }
+    public function destroyAll():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.destroyAll");
+    }
+    public function execute():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.execute");
+    }
+    public function exists():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.exists");
+    }
+    public function fixScriptName():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.fixScriptName");
+    }
+    public function get():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.get");
+    }
+    public function getDefaultPos():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.getDefaultPos");
+    }
+    public function getProxiedImport():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.getProxiedImport");
+    }
+    public function get_name():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.get_name");
+    }
+    public function new():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.new");
+    }
+    public function parse():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.parse");
+    }
+    public function preset():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.preset");
+    }
+    public function set():Dynamic {
+        throw new haxe.Exception("TODO crowplexus.iris.Iris.set");
+    }
+}

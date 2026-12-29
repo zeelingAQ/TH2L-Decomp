@@ -1,0 +1,59 @@
+package flxanimate;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class FlxAnimate {
+    // ---- 字段（成员表实证，1 个）----
+    public var showPivot:Dynamic;
+
+    public function atlasSetting():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.atlasSetting");
+    }
+    public function destroy():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.destroy");
+    }
+    public function draw():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.draw");
+    }
+    public function drawLimb():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.drawLimb");
+    }
+    public function fromSettings():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.fromSettings");
+    }
+    public function limbOnScreen():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.limbOnScreen");
+    }
+    public function loadAtlas():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.loadAtlas");
+    }
+    public function loadSeparateAtlas():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.loadSeparateAtlas");
+    }
+    public function new():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.new");
+    }
+    public function parseElement():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.parseElement");
+    }
+    public function renderFilter():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.renderFilter");
+    }
+    public function renderLayer():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.renderLayer");
+    }
+    public function setButtonFrames():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.setButtonFrames");
+    }
+    public function setButtonPack():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.setButtonPack");
+    }
+    public function setTheSettings():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.setTheSettings");
+    }
+    public function set_showPivot():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.set_showPivot");
+    }
+    public function updateAnimation():Dynamic {
+        throw new haxe.Exception("TODO flxanimate.FlxAnimate.updateAnimation");
+    }
+}
