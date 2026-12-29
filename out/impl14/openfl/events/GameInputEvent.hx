@@ -1,0 +1,33 @@
+package openfl.events;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class GameInputEvent {
+
+    @:noCompletion private function __init():Void
+    	{
+    		this.__init();
+    		bubbles = true;
+    		device = null;
+    	}
+    public function boot():Dynamic {
+        throw new haxe.Exception("TODO openfl.events.GameInputEvent.boot");
+    }
+    public function clone():GameInputEvent
+    	{
+    		var event = new GameInputEvent(type, bubbles, cancelable, device);
+    		event.target = target;
+    		event.currentTarget = currentTarget;
+    		event.eventPhase = eventPhase;
+    		return event;
+    	}
+    public function new(type:String, bubbles:Bool = true, cancelable:Bool = false, device:GameInputDevice = null)
+    	{
+    		super(type, bubbles, cancelable);
+
+    		this.device = device;
+    	}
+    public function toString():String
+    	{
+    		return __formatToString("GameInputEvent", ["type", "bubbles", "cancelable", "device"]);
+    	}
+}
