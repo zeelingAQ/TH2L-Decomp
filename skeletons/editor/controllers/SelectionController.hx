@@ -1,52 +1,52 @@
 package editor.controllers;
 
 // 反编译骨架：类/方法名取自官方 FreakEngine.exe 反射字符串（官方该 tua 类 11 个方法名，我方已有 0 个）
-// 缺 11 个：cancelSustainDrag, clearSelection, commitBoxSelect, commitSustainDrag, new, pruneInvalidSelections, selectAll, selectNote, startSustainDrag, toggleInMultiSelection, updateSustainDrag
+// 缺 11 个：new, selectNote, clearSelection, toggleInMultiSelection, selectAll, commitBoxSelect, pruneInvalidSelections, startSustainDrag, updateSustainDrag, commitSustainDrag, cancelSustainDrag
 // 方法体/参数/返回类型未知，需读反汇编或按 psych 语义重写。
 
 class SelectionController {
-    public function cancelSustainDrag():Dynamic {
-        throw new haxe.Exception("TODO SelectionController.cancelSustainDrag");
-    }
-
-    public function clearSelection():Dynamic {
-        throw new haxe.Exception("TODO SelectionController.clearSelection");
-    }
-
-    public function commitBoxSelect():Dynamic {
-        throw new haxe.Exception("TODO SelectionController.commitBoxSelect");
-    }
-
-    public function commitSustainDrag():Dynamic {
-        throw new haxe.Exception("TODO SelectionController.commitSustainDrag");
-    }
-
     public function new():Dynamic {
         throw new haxe.Exception("TODO SelectionController.new");
-    }
-
-    public function pruneInvalidSelections():Dynamic {
-        throw new haxe.Exception("TODO SelectionController.pruneInvalidSelections");
-    }
-
-    public function selectAll():Dynamic {
-        throw new haxe.Exception("TODO SelectionController.selectAll");
     }
 
     public function selectNote():Dynamic {
         throw new haxe.Exception("TODO SelectionController.selectNote");
     }
 
-    public function startSustainDrag():Dynamic {
-        throw new haxe.Exception("TODO SelectionController.startSustainDrag");
+    public function clearSelection():Dynamic {
+        throw new haxe.Exception("TODO SelectionController.clearSelection");
     }
 
     public function toggleInMultiSelection():Dynamic {
         throw new haxe.Exception("TODO SelectionController.toggleInMultiSelection");
     }
 
+    public function selectAll():Dynamic {
+        throw new haxe.Exception("TODO SelectionController.selectAll");
+    }
+
+    public function commitBoxSelect():Dynamic {
+        throw new haxe.Exception("TODO SelectionController.commitBoxSelect");
+    }
+
+    public function pruneInvalidSelections():Dynamic {
+        throw new haxe.Exception("TODO SelectionController.pruneInvalidSelections");
+    }
+
+    public function startSustainDrag():Dynamic {
+        throw new haxe.Exception("TODO SelectionController.startSustainDrag");
+    }
+
     public function updateSustainDrag():Dynamic {
         throw new haxe.Exception("TODO SelectionController.updateSustainDrag");
+    }
+
+    public function commitSustainDrag():Dynamic {
+        throw new haxe.Exception("TODO SelectionController.commitSustainDrag");
+    }
+
+    public function cancelSustainDrag():Dynamic {
+        throw new haxe.Exception("TODO SelectionController.cancelSustainDrag");
     }
 
 }

@@ -7,10 +7,22 @@ import os,sys,collections
 AUTHOR={'backend','states','editor','editor_','gameplay','objects','chart','events','options','debug',
         'psychlua','th2l','com','logs','defines','macro','substates','cutscenes','shaders','sys','t'}
 author_only='--author-only' in sys.argv
+# 官方声明顺序（pool_order.tsv）：类内方法顺序即 hxcpp 注册顺序，骨架按它排
+ordmap={}
+try:
+    for l in open('out/pool_order.tsv',encoding='utf-8'):
+        pkg,cls,i,m=l.rstrip('\n').split('\t')
+        ordmap.setdefault('%s.%s'%(pkg,cls),{})[m]=int(i)
+except FileNotFoundError:
+    pass
+def sortk(c):
+    om=ordmap.get(c,{})
+    return lambda m:(om.get(m,10**6),m)
 rows=[]
 for l in open('out/coverage.tsv',encoding='utf-8'):
     c,a,b,n,miss=l.rstrip('\n').split('\t')
     rows.append((c,int(a),int(b),int(n),[m for m in miss.split(',') if m]))
+rows=[(c,a,b,n,sorted(mm,key=sortk(c))) for c,a,b,n,mm in rows]
 rows=[r for r in rows if r[3]>0]
 if author_only: rows=[r for r in rows if r[0].split('.')[0] in AUTHOR]
 doc=collections.defaultdict(list)

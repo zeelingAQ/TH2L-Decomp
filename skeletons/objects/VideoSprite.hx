@@ -1,21 +1,21 @@
 package objects;
 
 // 反编译骨架：类/方法名取自官方 FreakEngine.exe 反射字符串（官方该 tua 类 10 个方法名，我方已有 9 个）
-// 缺 3 个：boot, getTime, setTime
+// 缺 3 个：getTime, setTime, boot
 // 方法体/参数/返回类型未知，需读反汇编或按 psych 语义重写。
 
 // 该类我方已存在（缺上面这些方法），请把它们补进现有文件，而不是新建类。
 class VideoSprite {
-    public function boot():Dynamic {
-        throw new haxe.Exception("TODO VideoSprite.boot");
-    }
-
     public function getTime():Dynamic {
         throw new haxe.Exception("TODO VideoSprite.getTime");
     }
 
     public function setTime():Dynamic {
         throw new haxe.Exception("TODO VideoSprite.setTime");
+    }
+
+    public function boot():Dynamic {
+        throw new haxe.Exception("TODO VideoSprite.boot");
     }
 
 }
