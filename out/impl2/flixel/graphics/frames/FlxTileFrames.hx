@@ -1,0 +1,320 @@
+package flixel.graphics.frames;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class FlxTileFrames {
+    // ---- 字段（成员表实证，14 个）----
+    public var getByTilePosition:Dynamic;
+    public var equals:Dynamic;
+    public var addBorder:Dynamic;
+    public var destroy:Dynamic;
+    public var fromBitmapAddSpacesAndBorders:Dynamic;
+    public var fromFrameAddSpacesAndBorders:Dynamic;
+    public var fromFrame:Dynamic;
+    public var fromFrames:Dynamic;
+    public var fromAtlasByPrefix:Dynamic;
+    public var fromGraphic:Dynamic;
+    public var fromRectangle:Dynamic;
+    public var combineTileSets:Dynamic;
+    public var combineTileFrames:Dynamic;
+    public var findFrame:Dynamic;
+
+    override public function addBorder(border:FlxPoint):FlxTileFrames
+    	{
+    		final resultBorder = this.border + border;
+    		final resultSize = tileSize.clone().subtract(2 * border.x, 2 * border.y);
+    		final tileFrames = FlxTileFrames.findFrame(parent, resultSize, region, atlasFrame, tileSpacing, resultBorder);
+    		if (tileFrames != null)
+    		{
+    			resultBorder.put();
+    			resultSize.put();
+    			return tileFrames;
+    		}
+
+    		final tileFrames = new FlxTileFrames(parent, resultBorder);
+    		tileFrames.region = region.clone();
+    		tileFrames.atlasFrame = atlasFrame;
+    		tileFrames.tileSize = resultSize;
+    		tileFrames.tileSpacing = tileSpacing.clone();
+
+    		for (frame in frames)
+    		{
+    			tileFrames.pushFrame(frame.setBorderTo(border));
+    		}
+
+    		return tileFrames;
+    	}
+    public static function combineTileFrames(tileframes:Array<FlxTileFrames>, ?spacing:FlxPoint, ?border:FlxPoint):FlxTileFrames
+    	{
+    		// we need to calculate the size of result bitmap first
+    		var totalArea:Int = 0;
+    		var rows:Int = 0;
+    		var cols:Int = 0;
+
+    		var tileWidth:Int = Std.int(tileframes[0].frames[0].sourceSize.x);
+    		var tileHeight:Int = Std.int(tileframes[0].frames[0].sourceSize.y);
+
+    		var spaceX:Int = 0;
+    		var spaceY:Int = 0;
+
+    		if (spacing != null)
+    		{
+    			spaceX = Std.int(spacing.x);
+    			spaceY = Std.int(spacing.y);
+    		}
+
+    		var borderX:Int = 0;
+    		var borderY:Int = 0;
+
+    		if (border != null)
+    		{
+    			borderX = Std.int(border.x);
+    			borderY = Std.int(border.y);
+    		}
+
+    		for (collection in tileframes)
+    		{
+    			cols = collection.numCols;
+    			rows = collection.numRows;
+    			totalArea += Std.int(cols * (tileWidth + 2 * borderX) * rows * (tileHeight + 2 * borderY));
+    		}
+
+    		var side:Float = Math.sqrt(totalArea);
+    		cols = Std.int(side / (tileWidth + 2 * borderX));
+    		rows = Math.ceil(totalArea / (cols * (tileWidth + 2 * borderX) * (tileHeight + 2 * borderY)));
+    		var width:Int = Std.int(cols * (tileWidth + 2 * borderX)) + (cols - 1) * spaceX;
+    		var height:Int = Std.int(rows * (tileHeight + 2 * borderY)) + (rows - 1) * spaceY;
+
+    		// now we'll create result atlas and will blit every tile on it.
+    		var combined:BitmapData = new BitmapData(width, height, true, FlxColor.TRANSPARENT);
+    		var graphic:FlxGraphic = FlxG.bitmap.add(combined);
+    		var result:FlxTileFrames = new FlxTileFrames(graphic);
+    		var destPoint:Point = new Point(borderX, borderY);
+
+    		result.region = FlxRect.get(0, 0, width, height);
+    		result.atlasFrame = null;
+    		result.tileSize = FlxPoint.get(tileWidth, tileHeight);
+    		result.tileSpacing = FlxPoint.get(spaceX, spaceY);
+    		result.numCols = cols;
+    		result.numRows = rows;
+    		// paint frames on result canvas with spaces between frames
+    		for (collection in tileframes)
+    		{
+    			for (frame in collection.frames)
+    			{
+    				frame.paint(combined, destPoint, true);
+
+    				result.addAtlasFrame(FlxRect.get(destPoint.x, destPoint.y, tileWidth, tileHeight), FlxPoint.get(tileWidth, tileHeight), FlxPoint.get(0, 0));
+    				destPoint.x += tileWidth + 2 * borderX + spaceX;
+
+    				if (destPoint.x >= combined.width)
+    				{
+    					destPoint.x = borderX;
+    					destPoint.y += tileHeight + 2 * borderY + spaceY;
+    				}
+    			}
+    		}
+    		// and copy pixels around frames
+    		FlxBitmapDataUtil.copyBorderPixels(combined, tileWidth, tileHeight, spaceX, spaceY, borderX, borderY, cols, rows);
+    		return result;
+    	}
+    public static function combineTileSets(bitmaps:Array<BitmapData>, tileSize:FlxPoint, ?spacing:FlxPoint, ?border:FlxPoint):FlxTileFrames
+    	{
+    		var framesCollections:Array<FlxTileFrames> = [];
+
+    		for (bitmap in bitmaps)
+    			framesCollections.push(FlxTileFrames.fromRectangle(bitmap, tileSize));
+
+    		return combineTileFrames(framesCollections, spacing, border);
+    	}
+    override public function destroy():Void
+    	{
+    		super.destroy();
+    		atlasFrame = null;
+    		region = FlxDestroyUtil.put(region);
+    		tileSize = FlxDestroyUtil.put(tileSize);
+    		tileSpacing = FlxDestroyUtil.put(tileSpacing);
+    	}
+    public function equals(tileSize:FlxPoint, ?region:FlxRect, ?atlasFrame:FlxFrame, ?tileSpacing:FlxPoint, ?border:FlxPoint):Bool
+    	{
+    		if (this.region == null && this.atlasFrame == null)
+    		{
+    			return false;
+    		}
+
+    		if (atlasFrame != null)
+    		{
+    			region = atlasFrame.frame;
+    		}
+
+    		if (region == null)
+    			region = FlxRect.weak(0, 0, parent.width, parent.height);
+
+    		if (tileSpacing == null)
+    			tileSpacing = FlxPoint.weak();
+
+    		if (border == null)
+    			border = FlxPoint.weak();
+
+    		return this.atlasFrame == atlasFrame
+    			&& this.region.equals(region)
+    			&& this.tileSize.equals(tileSize)
+    			&& this.tileSpacing.equals(tileSpacing)
+    			&& this.border.equals(border);
+    	}
+    public function findFrame():Dynamic {
+        throw new haxe.Exception("TODO flixel.graphics.frames.FlxTileFrames.findFrame");
+    }
+    public static function fromAtlasByPrefix(Frames:FlxAtlasFrames, Prefix:String):FlxTileFrames
+    	{
+    		var framesToAdd = new Array<FlxFrame>();
+
+    		for (frame in Frames.frames)
+    		{
+    			if (StringTools.startsWith(frame.name, Prefix))
+    				framesToAdd.push(frame);
+    		}
+
+    		if (framesToAdd.length > 0)
+    		{
+    			var name:String = framesToAdd[0].name;
+    			var postIndex:Int = name.indexOf(".", Prefix.length);
+    			var suffix:String = name.substring(postIndex == -1 ? name.length : postIndex, name.length);
+
+    			FlxFrame.sortFrames(framesToAdd, Prefix, suffix);
+    			return FlxTileFrames.fromFrames(framesToAdd);
+    		}
+
+    		return null;
+    	}
+    public static function fromBitmapAddSpacesAndBorders(source:FlxGraphicAsset, tileSize:FlxPoint, ?tileSpacing:FlxPoint, ?tileBorder:FlxPoint,
+    			?region:FlxRect):FlxTileFrames
+    	{
+    		var graphic:FlxGraphic = FlxG.bitmap.add(source, false);
+    		if (graphic == null)
+    			return null;
+
+    		var key:String = FlxG.bitmap.getKeyWithSpacesAndBorders(graphic.key, tileSize, tileSpacing, tileBorder, region);
+    		var result:FlxGraphic = FlxG.bitmap.get(key);
+    		if (result == null)
+    		{
+    			var bitmap:BitmapData = FlxBitmapDataUtil.addSpacesAndBorders(graphic.bitmap, tileSize, tileSpacing, tileBorder, region);
+    			result = FlxG.bitmap.add(bitmap, false, key);
+    		}
+
+    		var borderX:Int = 0;
+    		var borderY:Int = 0;
+
+    		if (tileBorder != null)
+    		{
+    			borderX = Std.int(tileBorder.x);
+    			borderY = Std.int(tileBorder.y);
+    		}
+
+    		var tileFrames:FlxTileFrames = FlxTileFrames.fromGraphic(result, FlxPoint.get().add(tileSize).add(2 * borderX, 2 * borderY), null, tileSpacing);
+
+    		if (tileBorder == null)
+    			return tileFrames;
+
+    		return tileFrames.addBorder(tileBorder);
+    	}
+    public static function fromFrame(frame:FlxFrame, tileSize:FlxPoint, ?tileSpacing:FlxPoint):FlxTileFrames
+    	{
+    		var graphic:FlxGraphic = frame.parent;
+    		// find TileFrames object, if there is one already
+    		var tileFrames:FlxTileFrames = FlxTileFrames.findFrame(graphic, tileSize, null, frame, tileSpacing);
+    		if (tileFrames != null)
+    			return tileFrames;
+
+    		// or create it, if there is no such object
+    		tileSpacing = (tileSpacing != null) ? tileSpacing : FlxPoint.get(0, 0);
+
+    		tileFrames = new FlxTileFrames(graphic);
+    		tileFrames.atlasFrame = frame;
+    		tileFrames.region = frame.frame;
+    		tileFrames.tileSize = tileSize;
+    		tileFrames.tileSpacing = tileSpacing;
+
+    		tileSpacing.floor();
+    		tileSize.floor();
+
+    		var spacedWidth:Float = tileSize.x + tileSpacing.x;
+    		var spacedHeight:Float = tileSize.y + tileSpacing.y;
+
+    		var numRows:Int = (tileSize.y == 0) ? 1 : Std.int((frame.sourceSize.y + tileSpacing.y) / spacedHeight);
+    		var numCols:Int = (tileSize.x == 0) ? 1 : Std.int((frame.sourceSize.x + tileSpacing.x) / spacedWidth);
+
+    		var helperRect:FlxRect = FlxRect.get(0, 0, tileSize.x, tileSize.y);
+
+    		for (j in 0...numRows)
+    		{
+    			for (i in 0...numCols)
+    			{
+    				helperRect.x = spacedWidth * i;
+    				helperRect.y = spacedHeight * j;
+    				tileFrames.pushFrame(frame.subFrameTo(helperRect));
+    			}
+    		}
+
+    		helperRect = FlxDestroyUtil.put(helperRect);
+
+    		tileFrames.numCols = numCols;
+    		tileFrames.numRows = numRows;
+    		return tileFrames;
+    	}
+    public static function fromFrameAddSpacesAndBorders(frame:FlxFrame, tileSize:FlxPoint, ?tileSpacing:FlxPoint, ?tileBorder:FlxPoint):FlxTileFrames
+    	{
+    		var bitmap:BitmapData = frame.paint();
+    		return FlxTileFrames.fromBitmapAddSpacesAndBorders(bitmap, tileSize, tileSpacing, tileBorder);
+    	}
+    public static function fromFrames(Frames:Array<FlxFrame>):FlxTileFrames
+    	{
+    		var firstFrame:FlxFrame = Frames[0];
+    		var graphic:FlxGraphic = firstFrame.parent;
+
+    		for (frame in Frames)
+    		{
+    			if (frame.parent != firstFrame.parent || !frame.sourceSize.equals(firstFrame.sourceSize))
+    			{
+    				// frames doesn't have the same size and parent graphic
+    				return null;
+    			}
+    		}
+
+    		var tileFrames:FlxTileFrames = new FlxTileFrames(graphic);
+
+    		tileFrames.region = null;
+    		tileFrames.atlasFrame = null;
+    		tileFrames.tileSize = FlxPoint.get().copyFrom(firstFrame.sourceSize);
+    		tileFrames.tileSpacing = FlxPoint.get(0, 0);
+    		tileFrames.numCols = Frames.length;
+    		tileFrames.numRows = 1;
+
+    		for (frame in Frames)
+    		{
+    			tileFrames.frames.push(frame);
+
+    			if (frame.name != null)
+    				tileFrames.framesByName.set(frame.name, frame);
+    		}
+
+    		return tileFrames;
+    	}
+    public function fromGraphic():Dynamic {
+        throw new haxe.Exception("TODO flixel.graphics.frames.FlxTileFrames.fromGraphic");
+    }
+    public static function fromRectangle(source:FlxGraphicAsset, tileSize:FlxPoint, ?region:FlxRect, ?tileSpacing:FlxPoint):FlxTileFrames
+    	{
+    		var graphic:FlxGraphic = FlxG.bitmap.add(source, false);
+    		if (graphic == null)
+    			return null;
+    		return fromGraphic(graphic, tileSize, region, tileSpacing);
+    	}
+    public inline function getByTilePosition(column:Int, row:Int):FlxFrame
+    	{
+    		return frames[row * numCols + column];
+    	}
+    function new(parent:FlxGraphic, ?border:FlxPoint)
+    	{
+    		super(parent, FlxFrameCollectionType.TILES, border);
+    	}
+}
