@@ -1,0 +1,331 @@
+package flixel.input.gamepad;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class FlxGamepadManager {
+
+    function addGamepad(Device:GameInputDevice):Void
+    	{
+    		if (Device == null)
+    			return;
+
+    		Device.enabled = true;
+    		var id:Int = findGamepadIndex(Device);
+
+    		if (id < 0)
+    			return;
+
+    		var gamepad:FlxGamepad = createByID(id, getModelFromDeviceName(Device.name));
+    		gamepad._device = Device;
+
+    		deviceConnected.dispatch(gamepad);
+    	}
+    public function anyButton(state:FlxInputState = PRESSED):Bool
+    	{
+    		for (gamepad in _gamepads)
+    			if (gamepad != null && gamepad.anyButton(state))
+    				return true;
+
+    		return false;
+    	}
+    function anyHasState(buttonID:FlxGamepadInputID, state:FlxInputState):Bool
+    	{
+    		for (gamepad in _gamepads)
+    			if (gamepad != null && gamepad.checkStatus(buttonID, state))
+    				return true;
+
+    		return false;
+    	}
+    public function anyInput():Bool
+    	{
+    		for (gamepad in _gamepads)
+    			if (gamepad != null && gamepad.anyInput())
+    				return true;
+
+    		return false;
+    	}
+    public inline function anyJustPressed(buttonID:FlxGamepadInputID):Bool
+    	{
+    		return anyHasState(buttonID, FlxInputState.JUST_PRESSED);
+    	}
+    public inline function anyJustReleased(buttonID:FlxGamepadInputID):Bool
+    	{
+    		return anyHasState(buttonID, FlxInputState.JUST_RELEASED);
+    	}
+    public function anyMovedXAxis(RawAxisID:FlxGamepadAnalogStick):Float
+    	{
+    		for (gamepad in _gamepads)
+    		{
+    			if (gamepad == null)
+    				continue;
+
+    			var value = gamepad.getXAxisRaw(RawAxisID);
+    			if (value != 0)
+    				return value;
+    		}
+
+    		return 0;
+    	}
+    public function anyMovedYAxis(RawAxisID:FlxGamepadAnalogStick):Float
+    	{
+    		for (gamepad in _gamepads)
+    		{
+    			if (gamepad == null)
+    				continue;
+
+    			var value = gamepad.getYAxisRaw(RawAxisID);
+    			if (value != 0)
+    				return value;
+    		}
+
+    		return 0;
+    	}
+    public inline function anyPressed(buttonID:FlxGamepadInputID):Bool
+    	{
+    		return anyHasState(buttonID, FlxInputState.PRESSED);
+    	}
+    public function boot():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.FlxGamepadManager.boot");
+    }
+    function createByID(GamepadID:Int, ?Model:FlxGamepadModel):FlxGamepad
+    	{
+    		var gamepad:FlxGamepad = _gamepads[GamepadID];
+    		if (gamepad == null)
+    		{
+    			gamepad = new FlxGamepad(GamepadID, this, Model);
+    			_gamepads[GamepadID] = gamepad;
+
+    			// fill the first "empty spot" in the array
+    			var nullFound:Bool = false;
+    			for (i in 0..._activeGamepads.length)
+    			{
+    				if (_activeGamepads[i] == null)
+    				{
+    					_activeGamepads[i] = gamepad;
+    					nullFound = true;
+    					break;
+    				}
+    			}
+
+    			if (!nullFound)
+    				_activeGamepads.push(gamepad);
+    		}
+
+    		lastActive = gamepad;
+    		if (firstActive == null)
+    			firstActive = gamepad;
+
+    		return gamepad;
+    	}
+    public function destroy():Void
+    	{
+    		_gamepads = FlxDestroyUtil.destroyArray(_gamepads);
+
+    		firstActive = null;
+    		lastActive = null;
+    		_gamepads = null;
+
+    		#if FLX_GAMEINPUT_API
+    		// not sure this is needed - can't imagine any use case where FlxGamepadManager would be destroyed
+    		_gameInput.removeEventListener(GameInputEvent.DEVICE_ADDED, onDeviceAdded);
+    		_gameInput.removeEventListener(GameInputEvent.DEVICE_REMOVED, onDeviceRemoved);
+    		#end
+    	}
+    function findGamepadIndex(Device:GameInputDevice):Int
+    	{
+    		if (Device == null)
+    			return -1;
+
+    		for (i in 0...GameInput.numDevices)
+    			if (GameInput.getDeviceAt(i) == Device)
+    				return i;
+
+    		return -1;
+    	}
+    public function getActiveGamepadIDs(?IDsArray:Array<Int>):Array<Int>
+    	{
+    		if (IDsArray == null)
+    			IDsArray = [];
+
+    		for (gamepad in _gamepads)
+    			if (gamepad != null && gamepad.anyInput())
+    				IDsArray.push(gamepad.id);
+
+    		return IDsArray;
+    	}
+    public function getActiveGamepads(?GamepadArray:Array<FlxGamepad>):Array<FlxGamepad>
+    	{
+    		if (GamepadArray == null)
+    			GamepadArray = [];
+
+    		for (gamepad in _gamepads)
+    			if (gamepad != null && gamepad.anyInput())
+    				GamepadArray.push(gamepad);
+
+    		return GamepadArray;
+    	}
+    public inline function getByID(GamepadID:Int):FlxGamepad
+    	{
+    		return _activeGamepads[GamepadID];
+    	}
+    public function getFirstActiveGamepad():FlxGamepad
+    	{
+    		for (gamepad in _gamepads)
+    			if (gamepad != null && gamepad.anyInput())
+    				return gamepad;
+
+    		return null;
+    	}
+    public function getFirstActiveGamepadID():Int
+    	{
+    		var firstActive:FlxGamepad = getFirstActiveGamepad();
+    		return (firstActive == null) ? -1 : firstActive.id;
+    	}
+    function getModelFromDeviceName(name:String):FlxGamepadModel
+    	{
+    		// If we're actually running on console hardware, we know what controller hardware you're using
+    		// TODO: add support for multiple controller types on console that support that (WiiU for instance)
+    		if (name == null)
+    			return UNKNOWN;
+
+    		#if vita
+    		return PSVITA;
+    		#elseif ps4
+    		return PS4;
+    		#elseif xbox1
+    		return XINPUT;
+    		#end
+
+    		if (productReg.match(name))
+    		{
+    			final id = productReg.matched(2) + ":" + productReg.matched(3);
+    			if (productMap.exists(id))
+    				return productMap[id];
+    		}
+
+    		// "Sony PLAYSTATION(R)3 Controller" is the PS3 controller, but that is not supported as its PC drivers are terrible,
+    		// and the most popular tools just turn it into a 360 controller
+
+    		name = name.toLowerCase().remove("-").remove("_");
+    		return if (name.contains("ouya"))
+    				OUYA; // "OUYA Game Controller"
+    			else if (name.contains("xbox wireless controller"))
+    				XINPUT;
+    			else if (name.contains("ps5") || name.contains('dualsense'))
+    				PS5;
+    			else if (name.contains("wireless controller") || name.contains("ps4") || name.contains("dualshock 4"))
+    				PS4; // "Wireless Controller" or "PS4 controller"
+    			else if (name.contains("logitech"))
+    				LOGITECH;
+    			else if ((name.contains("xbox") && name.contains("360")) || name.contains("xinput"))
+    				XINPUT;
+    			else if (name.contains("nintendo rvlcnt01tr"))
+    				WII_REMOTE; // WiiRemote with motion plus
+    			else if (name.contains("nintendo rvlcnt01"))
+    				WII_REMOTE; // WiiRemote w/o  motion plus
+    			else if (name.contains("mayflash wiimote pc adapter"))
+    				MAYFLASH_WII_REMOTE; // WiiRemote paired to MayFlash DolphinBar (with or w/o motion plus)
+    			else if (name.contains("pro controller") || name.contains("joycon l+r") || name.contains("joycon (l/r)"))
+    				SWITCH_PRO;
+    			else if (name.contains("joycon (l)"))
+    				SWITCH_JOYCON_LEFT;
+    			else if (name.contains("joycon (r)"))
+    				SWITCH_JOYCON_RIGHT;
+    			else if (name.contains("mfi"))
+    				MFI;// Keep last. "mfi" may show up in brand names, words, serials or SKUs
+    			else
+    				UNKNOWN;
+    	}
+    function get_numActiveGamepads():Int
+    	{
+    		var count = 0;
+    		for (gamepad in _gamepads)
+    			if (gamepad != null)
+    				count++;
+    		return count;
+    	}
+    function new()
+    	{
+    		deviceConnected = new FlxTypedSignal<FlxGamepad->Void>();
+    		deviceDisconnected = new FlxTypedSignal<FlxGamepad->Void>();
+    		#if FLX_JOYSTICK_API
+    		FlxG.stage.addEventListener(JoystickEvent.AXIS_MOVE, handleAxisMove);
+    		FlxG.stage.addEventListener(JoystickEvent.BALL_MOVE, handleBallMove);
+    		FlxG.stage.addEventListener(JoystickEvent.BUTTON_DOWN, handleButtonDownEvent);
+    		FlxG.stage.addEventListener(JoystickEvent.BUTTON_UP, handleButtonUpEvent);
+    		FlxG.stage.addEventListener(JoystickEvent.HAT_MOVE, handleHatMove);
+    		FlxG.stage.addEventListener(JoystickEvent.DEVICE_REMOVED, handleDeviceRemoved);
+    		FlxG.stage.addEventListener(JoystickEvent.DEVICE_ADDED, handleDeviceAdded);
+    		#elseif FLX_GAMEINPUT_API
+    		_gameInput.addEventListener(GameInputEvent.DEVICE_ADDED, onDeviceAdded);
+    		_gameInput.addEventListener(GameInputEvent.DEVICE_REMOVED, onDeviceRemoved);
+
+    		for (i in 0...GameInput.numDevices)
+    			addGamepad(GameInput.getDeviceAt(i));
+    		#end
+    	}
+    function onDeviceAdded(Event:GameInputEvent):Void
+    	{
+    		addGamepad(Event.device);
+    	}
+    function onDeviceRemoved(Event:GameInputEvent):Void
+    	{
+    		removeGamepad(Event.device);
+    	}
+    public function onFocus():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.FlxGamepadManager.onFocus");
+    }
+    inline function onFocusLost():Void
+    	{
+    		reset();
+    	}
+    function removeByID(GamepadID:Int):Void
+    	{
+    		var gamepad:FlxGamepad = _gamepads[GamepadID];
+
+    		if (gamepad != null)
+    		{
+    			_gamepads[GamepadID] = null;
+
+    			var i = _activeGamepads.indexOf(gamepad);
+    			if (i != -1)
+    			{
+    				_activeGamepads[i] = null;
+    				deviceDisconnected.dispatch(gamepad);
+    			}
+
+    			FlxDestroyUtil.destroy(gamepad);
+    		}
+
+    		if (lastActive == gamepad)
+    			lastActive = null;
+
+    		if (firstActive == gamepad)
+    			firstActive = null;
+    	}
+    function removeGamepad(Device:GameInputDevice):Void
+    	{
+    		if (Device == null)
+    			return;
+
+    		for (i in 0..._gamepads.length)
+    		{
+    			var gamepad:FlxGamepad = _gamepads[i];
+    			if (gamepad != null && gamepad._device == Device)
+    			{
+    				removeByID(i);
+    			}
+    		}
+    	}
+    public function reset():Void
+    	{
+    		for (gamepad in _gamepads)
+    			if (gamepad != null)
+    				gamepad.reset();
+    	}
+    function update():Void
+    	{
+    		for (gamepad in _gamepads)
+    			if (gamepad != null)
+    				gamepad.update();
+    	}
+}
