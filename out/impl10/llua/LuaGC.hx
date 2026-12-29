@@ -1,0 +1,63 @@
+package llua;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class LuaGC {
+
+    public function beforeClose():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.beforeClose");
+    }
+    public function boot():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.boot");
+    }
+    public function collect():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.collect");
+    }
+    public function collectHaxe():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.collectHaxe");
+    }
+    public function collectIfAbove():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.collectIfAbove");
+    }
+    public function haxeMemoryBytes():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.haxeMemoryBytes");
+    }
+    public function isStateClosed():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.isStateClosed");
+    }
+    public function memoryBytes():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.memoryBytes");
+    }
+    public function memoryKB():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.memoryKB");
+    }
+    public function onStateOpened():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.onStateOpened");
+    }
+    public function releaseRegistryRef():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.releaseRegistryRef");
+    }
+    public function restart():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.restart");
+    }
+    public function setPause():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.setPause");
+    }
+    public function setStepMul():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.setStepMul");
+    }
+    public function step():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.step");
+    }
+    public function stepFrame():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.stepFrame");
+    }
+    public function stop():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.stop");
+    }
+    public function trackRegistryRef():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.trackRegistryRef");
+    }
+    public function trackedRegistryRefCount():Dynamic {
+        throw new haxe.Exception("TODO llua.LuaGC.trackedRegistryRefCount");
+    }
+}
