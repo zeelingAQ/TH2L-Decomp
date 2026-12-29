@@ -1,0 +1,35 @@
+package flixel.input.gamepad.mappings;
+// 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
+
+class FlxGamepadMapping {
+    // ---- 字段（成员表实证，1 个）----
+    public var attachment:Dynamic;
+
+    public function getAnalogStick():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.getAnalogStick");
+    }
+    public function getID():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.getID");
+    }
+    public function getInputLabel():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.getInputLabel");
+    }
+    public function getRawID():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.getRawID");
+    }
+    public function initValues():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.initValues");
+    }
+    public function isAxisFlipped():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.isAxisFlipped");
+    }
+    public function isAxisForMotion():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.isAxisForMotion");
+    }
+    public function new():Dynamic {
+        throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.new");
+    }
+    public function set_attachment(v:Dynamic):Dynamic {
+        return attachment = v;
+    }
+}
