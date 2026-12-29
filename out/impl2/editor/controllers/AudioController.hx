@@ -2,31 +2,6 @@ package editor.controllers;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AudioController {
-    // ---- 字段（成员表实证，24 个）----
-    public var destroy:Dynamic;
-    public var loadSong:Dynamic;
-    public var unloadSong:Dynamic;
-    public var togglePlayback:Dynamic;
-    public var play:Dynamic;
-    public var pause:Dynamic;
-    public var stop:Dynamic;
-    public var seek:Dynamic;
-    public var setPlaybackRate:Dynamic;
-    public var setVolume:Dynamic;
-    public var setMuted:Dynamic;
-    public var setTimingAndNotes:Dynamic;
-    public var update:Dynamic;
-    public var getAudioBuffer:Dynamic;
-    public var hasTrack:Dynamic;
-    public var _syncAllToPosition:Dynamic;
-    public var _resyncIfNeeded:Dynamic;
-    public var _applyVolumes:Dynamic;
-    public var _applyPitch:Dynamic;
-    public var _tickMetronome:Dynamic;
-    public var _tickHitsounds:Dynamic;
-    public var _markNotesBeforeTime:Dynamic;
-    public var _hasVocals:Dynamic;
-    public var _hasOpponentVocals:Dynamic;
 
     public function _applyPitch():Dynamic {
         throw new haxe.Exception("TODO editor.controllers.AudioController._applyPitch");

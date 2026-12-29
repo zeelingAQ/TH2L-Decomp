@@ -2,30 +2,6 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Character {
-    // ---- 字段（成员表实证，23 个）----
-    public var changeCharacter:Dynamic;
-    public var loadCharacterFile:Dynamic;
-    public var update:Dynamic;
-    public var isAnimationNull:Dynamic;
-    public var getAnimationName:Dynamic;
-    public var isAnimationFinished:Dynamic;
-    public var finishAnimation:Dynamic;
-    public var hasAnimation:Dynamic;
-    public var get_animPaused:Dynamic;
-    public var set_animPaused:Dynamic;
-    public var dance:Dynamic;
-    public var playAnim:Dynamic;
-    public var loadMappedAnims:Dynamic;
-    public var sortAnims:Dynamic;
-    public var recalculateDanceIdle:Dynamic;
-    public var addOffset:Dynamic;
-    public var addShadowOffset:Dynamic;
-    public var addShadowScale:Dynamic;
-    public var addShadowSkew:Dynamic;
-    public var quickAnimAdd:Dynamic;
-    public var draw:Dynamic;
-    public var copyAtlasValues:Dynamic;
-    public var destroy:Dynamic;
 
     public function addOffset(name:String, x:Float = 0, y:Float = 0)
     	{

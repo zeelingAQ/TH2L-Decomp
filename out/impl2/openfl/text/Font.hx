@@ -2,18 +2,6 @@ package openfl.text;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Font {
-    // ---- 字段（成员表实证，11 个）----
-    public var __fromLimeFont:Dynamic;
-    public var __initialize:Dynamic;
-    public var get_fontName:Dynamic;
-    public var set_fontName:Dynamic;
-    public var enumerateFonts:Dynamic;
-    public var fromBytes:Dynamic;
-    public var fromFile:Dynamic;
-    public var loadFromBytes:Dynamic;
-    public var loadFromFile:Dynamic;
-    public var loadFromName:Dynamic;
-    public var registerFont:Dynamic;
 
     public function __fromLimeFont():Dynamic {
         throw new haxe.Exception("TODO openfl.text.Font.__fromLimeFont");

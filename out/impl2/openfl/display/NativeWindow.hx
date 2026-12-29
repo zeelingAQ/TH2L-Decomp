@@ -2,53 +2,7 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class NativeWindow {
-    // ---- 字段（成员表实证，53 个）----
-    public var get_stage:Dynamic;
-    public var get_x:Dynamic;
-    public var set_x:Dynamic;
-    public var get_y:Dynamic;
-    public var set_y:Dynamic;
-    public var get_width:Dynamic;
-    public var set_width:Dynamic;
-    public var get_height:Dynamic;
-    public var set_height:Dynamic;
-    public var get_bounds:Dynamic;
-    public var set_bounds:Dynamic;
-    public var get_title:Dynamic;
-    public var set_title:Dynamic;
-    public var get_visible:Dynamic;
-    public var set_visible:Dynamic;
-    public var get_systemChrome:Dynamic;
-    public var get_displayState:Dynamic;
-    public var get_active:Dynamic;
-    public var get_closed:Dynamic;
-    public var get_maximizable:Dynamic;
-    public var get_minimizable:Dynamic;
-    public var get_owner:Dynamic;
-    public var get_renderMode:Dynamic;
-    public var get_resizable:Dynamic;
-    public var get_transparent:Dynamic;
-    public var get_minSize:Dynamic;
-    public var set_minSize:Dynamic;
-    public var get_maxSize:Dynamic;
-    public var set_maxSize:Dynamic;
-    public var activate:Dynamic;
-    public var close:Dynamic;
-    public var minimize:Dynamic;
-    public var maximize:Dynamic;
-    public var restore:Dynamic;
-    public var listOwnedWindows:Dynamic;
-    public var window_onFocusIn:Dynamic;
-    public var window_onFocusOut:Dynamic;
-    public var window_onMove:Dynamic;
-    public var window_onResize:Dynamic;
-    public var window_onMinimize:Dynamic;
-    public var window_onMaximize:Dynamic;
-    public var window_onRestore:Dynamic;
-    public var window_onClose:Dynamic;
-    public var get_isSupported:Dynamic;
-    public var get_supportsMenu:Dynamic;
-    public var get_supportsTransparency:Dynamic;
+    // ---- 字段（成员表实证，7 个）----
     public var maximizable:Dynamic;
     public var minimizable:Dynamic;
     public var owner:Dynamic;

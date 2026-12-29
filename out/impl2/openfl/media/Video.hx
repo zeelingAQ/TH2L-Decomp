@@ -2,26 +2,9 @@ package openfl.media;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Video {
-    // ---- 字段（成员表实证，19 个）----
-    public var attachNetStream:Dynamic;
-    public var clear:Dynamic;
-    public var __enterFrame:Dynamic;
-    public var __getBounds:Dynamic;
-    public var __getIndexBuffer:Dynamic;
-    public var __getTexture:Dynamic;
-    public var __getVertexBuffer:Dynamic;
-    public var __hitTest:Dynamic;
-    public var __hitTestMask:Dynamic;
-    public var get_height:Dynamic;
-    public var set_height:Dynamic;
-    public var get_videoHeight:Dynamic;
-    public var get_videoWidth:Dynamic;
-    public var get_width:Dynamic;
-    public var set_width:Dynamic;
+    // ---- 字段（成员表实证，2 个）----
     public var videoHeight:Dynamic;
     public var videoWidth:Dynamic;
-    public var attachNetStream:Dynamic;
-    public var __getTexture:Dynamic;
 
     public function __enterFrame():Dynamic {
         throw new haxe.Exception("TODO openfl.media.Video.__enterFrame");

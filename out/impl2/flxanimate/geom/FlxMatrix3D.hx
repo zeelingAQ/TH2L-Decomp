@@ -2,11 +2,6 @@ package flxanimate.geom;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxMatrix3D {
-    // ---- 字段（成员表实证，4 个）----
-    public var concat2D:Dynamic;
-    public var toString:Dynamic;
-    public var toMatrix:Dynamic;
-    public var clone:Dynamic;
 
     public function clone():Dynamic {
         throw new haxe.Exception("TODO flxanimate.geom.FlxMatrix3D.clone");

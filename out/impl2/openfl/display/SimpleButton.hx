@@ -2,35 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class SimpleButton {
-    // ---- 字段（成员表实证，28 个）----
-    public var __currentState:Dynamic;
-    public var __getBounds:Dynamic;
-    public var __getRenderBounds:Dynamic;
-    public var __getCursor:Dynamic;
-    public var __hitTest:Dynamic;
-    public var __hitTestMask:Dynamic;
-    public var __setStageReference:Dynamic;
-    public var __setTransformDirty:Dynamic;
-    public var __update:Dynamic;
-    public var __updateTransforms:Dynamic;
-    public var get_downState:Dynamic;
-    public var set_downState:Dynamic;
-    public var get_hitTestState:Dynamic;
-    public var set_hitTestState:Dynamic;
-    public var get_overState:Dynamic;
-    public var set_overState:Dynamic;
-    public var get_soundTransform:Dynamic;
-    public var set_soundTransform:Dynamic;
-    public var get_upState:Dynamic;
-    public var set_upState:Dynamic;
-    public var set___currentState:Dynamic;
-    public var __this_onMouseDown:Dynamic;
-    public var __this_onMouseOut:Dynamic;
-    public var __this_onMouseOver:Dynamic;
-    public var __this_onMouseUp:Dynamic;
-    public var __getBounds:Dynamic;
-    public var __update:Dynamic;
-    public var __updateTransforms:Dynamic;
 
     public function __getBounds():Dynamic {
         throw new haxe.Exception("TODO openfl.display.SimpleButton.__getBounds");

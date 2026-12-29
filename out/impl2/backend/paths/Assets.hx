@@ -2,25 +2,6 @@ package backend.paths;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Assets {
-    // ---- 字段（成员表实证，18 个）----
-    public var clearFileExistsCache:Dynamic;
-    public var exists:Dynamic;
-    public var readText:Dynamic;
-    public var readBytes:Dynamic;
-    public var loadBitmap:Dynamic;
-    public var loadSound:Dynamic;
-    public var listByPrefix:Dynamic;
-    public var getTextFromFile:Dynamic;
-    public var fileExists:Dynamic;
-    public var font:Dynamic;
-    public var video:Dynamic;
-    public var candidatePaths:Dynamic;
-    public var normalizePath:Dynamic;
-    public var registerCasePath:Dynamic;
-    public var ensureAssetCaseMap:Dynamic;
-    public var resolveCasePath:Dynamic;
-    public var cachedSysExists:Dynamic;
-    public var debugMissingLookup:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO backend.paths.Assets.boot");

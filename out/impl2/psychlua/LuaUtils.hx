@@ -2,35 +2,6 @@ package psychlua;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class LuaUtils {
-    // ---- 字段（成员表实证，28 个）----
-    public var logLuaWarning:Dynamic;
-    public var getLuaTween:Dynamic;
-    public var setVarInArray:Dynamic;
-    public var getVarInArray:Dynamic;
-    public var getModSetting:Dynamic;
-    public var isMap:Dynamic;
-    public var setGroupStuff:Dynamic;
-    public var getGroupStuff:Dynamic;
-    public var getPropertyLoop:Dynamic;
-    public var getObjectDirectly:Dynamic;
-    public var isOfTypes:Dynamic;
-    public var getTargetInstance:Dynamic;
-    public var getLowestCharacterGroup:Dynamic;
-    public var addAnimByIndices:Dynamic;
-    public var loadFrames:Dynamic;
-    public var destroyObject:Dynamic;
-    public var cancelObjectTweens:Dynamic;
-    public var isDestroyedFlxSprite:Dynamic;
-    public var cancelTween:Dynamic;
-    public var cancelTimer:Dynamic;
-    public var formatVariable:Dynamic;
-    public var tweenPrepare:Dynamic;
-    public var getBuildTarget:Dynamic;
-    public var getTweenTypeByString:Dynamic;
-    public var getTweenEaseByString:Dynamic;
-    public var blendModeFromString:Dynamic;
-    public var typeToString:Dynamic;
-    public var cameraFromString:Dynamic;
 
     public static function addAnimByIndices(obj:String, name:String, prefix:String, indices:Any = null, framerate:Float = 24, loop:Bool = false)
     	{

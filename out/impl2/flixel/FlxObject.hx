@@ -2,7 +2,7 @@ package flixel;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxObject {
-    // ---- 字段（成员表实证，63 个）----
+    // ---- 字段（成员表实证，10 个）----
     public var x:Dynamic;
     public var y:Dynamic;
     public var width:Dynamic;
@@ -13,59 +13,6 @@ class FlxObject {
     public var immovable:Dynamic;
     public var allowCollisions:Dynamic;
     public var path:Dynamic;
-    public var initVars:Dynamic;
-    public var initMotionVars:Dynamic;
-    public var destroy:Dynamic;
-    public var update:Dynamic;
-    public var updateMotion:Dynamic;
-    public var draw:Dynamic;
-    public var overlaps:Dynamic;
-    public var overlapsCallback:Dynamic;
-    public var overlapsAt:Dynamic;
-    public var overlapsAtCallback:Dynamic;
-    public var overlapsPoint:Dynamic;
-    public var inWorldBounds:Dynamic;
-    public var getScreenPosition:Dynamic;
-    public var getPosition:Dynamic;
-    public var getMidpoint:Dynamic;
-    public var getHitbox:Dynamic;
-    public var reset:Dynamic;
-    public var isOnScreen:Dynamic;
-    public var isPixelPerfectRender:Dynamic;
-    public var isTouching:Dynamic;
-    public var justTouched:Dynamic;
-    public var hurt:Dynamic;
-    public var screenCenter:Dynamic;
-    public var setPosition:Dynamic;
-    public var setSize:Dynamic;
-    public var getBoundingBox:Dynamic;
-    public var getRotatedBounds:Dynamic;
-    public var toString:Dynamic;
-    public var set_x:Dynamic;
-    public var set_y:Dynamic;
-    public var set_width:Dynamic;
-    public var set_height:Dynamic;
-    public var get_width:Dynamic;
-    public var get_height:Dynamic;
-    public var get_solid:Dynamic;
-    public var set_solid:Dynamic;
-    public var set_angle:Dynamic;
-    public var set_moves:Dynamic;
-    public var set_immovable:Dynamic;
-    public var set_pixelPerfectRender:Dynamic;
-    public var set_allowCollisions:Dynamic;
-    public var get_collisonXDrag:Dynamic;
-    public var set_collisonXDrag:Dynamic;
-    public var set_path:Dynamic;
-    public var separate:Dynamic;
-    public var updateTouchingFlags:Dynamic;
-    public var allowCollisionDrag:Dynamic;
-    public var computeOverlapX:Dynamic;
-    public var separateX:Dynamic;
-    public var updateTouchingFlagsX:Dynamic;
-    public var computeOverlapY:Dynamic;
-    public var separateY:Dynamic;
-    public var updateTouchingFlagsY:Dynamic;
 
     static function allowCollisionDrag(type:CollisionDragType, object1:FlxObject, object2:FlxObject):Bool
     	{

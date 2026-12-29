@@ -2,13 +2,6 @@ package flixel.input;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxSwipe {
-    // ---- 字段（成员表实证，6 个）----
-    public var toString:Dynamic;
-    public var get_distance:Dynamic;
-    public var get_angle:Dynamic;
-    public var get_degrees:Dynamic;
-    public var get_radians:Dynamic;
-    public var get_duration:Dynamic;
 
     public function get_angle():Dynamic {
         throw new haxe.Exception("TODO flixel.input.FlxSwipe.get_angle");

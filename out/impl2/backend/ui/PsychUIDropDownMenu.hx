@@ -2,18 +2,10 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUIDropDownMenu {
-    // ---- 字段（成员表实证，11 个）----
+    // ---- 字段（成员表实证，3 个）----
     public var list:Dynamic;
     public var selectedIndex:Dynamic;
     public var selectedLabel:Dynamic;
-    public var set_selectedIndex:Dynamic;
-    public var set_selectedLabel:Dynamic;
-    public var update:Dynamic;
-    public var showDropDownClickFix:Dynamic;
-    public var showDropDown:Dynamic;
-    public var clickedOn:Dynamic;
-    public var addOption:Dynamic;
-    public var set_list:Dynamic;
 
     function addOption(option:String)
     	{

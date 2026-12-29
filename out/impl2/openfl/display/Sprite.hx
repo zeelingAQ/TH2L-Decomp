@@ -2,18 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Sprite {
-    // ---- 字段（成员表实证，11 个）----
-    public var startDrag:Dynamic;
-    public var stopDrag:Dynamic;
-    public var __bind:Dynamic;
-    public var __getCursor:Dynamic;
-    public var __hitTest:Dynamic;
-    public var __hitTestHitArea:Dynamic;
-    public var __hitTestMask:Dynamic;
-    public var get_graphics:Dynamic;
-    public var get_tabEnabled:Dynamic;
-    public var get_buttonMode:Dynamic;
-    public var set_buttonMode:Dynamic;
 
     public function __bind():Dynamic {
         throw new haxe.Exception("TODO openfl.display.Sprite.__bind");

@@ -2,29 +2,6 @@ package states.editors.content;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class EditorPlayState {
-    // ---- 字段（成员表实证，22 个）----
-    public var create:Dynamic;
-    public var update:Dynamic;
-    public var beatHit:Dynamic;
-    public var sectionHit:Dynamic;
-    public var destroy:Dynamic;
-    public var startSong:Dynamic;
-    public var generateSong:Dynamic;
-    public var generateStaticArrows:Dynamic;
-    public var finishSong:Dynamic;
-    public var endSong:Dynamic;
-    public var cachePopUpScore:Dynamic;
-    public var popUpScore:Dynamic;
-    public var onKeyPress:Dynamic;
-    public var keyPressed:Dynamic;
-    public var onKeyRelease:Dynamic;
-    public var keyReleased:Dynamic;
-    public var keysCheck:Dynamic;
-    public var opponentNoteHit:Dynamic;
-    public var goodNoteHit:Dynamic;
-    public var noteMiss:Dynamic;
-    public var invalidateNote:Dynamic;
-    public var updateScore:Dynamic;
 
     override function beatHit()
     	{

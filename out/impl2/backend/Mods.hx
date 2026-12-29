@@ -2,16 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Mods {
-    // ---- 字段（成员表实证，9 个）----
-    public var getGlobalMods:Dynamic;
-    public var pushGlobalMods:Dynamic;
-    public var getModDirectories:Dynamic;
-    public var mergeAllTextsNamed:Dynamic;
-    public var directoriesWithFile:Dynamic;
-    public var getPack:Dynamic;
-    public var parseList:Dynamic;
-    public var updateModList:Dynamic;
-    public var loadTopMod:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO backend.Mods.boot");

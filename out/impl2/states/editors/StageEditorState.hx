@@ -2,48 +2,6 @@ package states.editors;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class StageEditorState {
-    // ---- 字段（成员表实证，41 个）----
-    public var create:Dynamic;
-    public var loadJsonAssetDirectory:Dynamic;
-    public var addHelpScreen:Dynamic;
-    public var updateSpriteList:Dynamic;
-    public var screenUI:Dynamic;
-    public var addSpriteListBox:Dynamic;
-    public var showOutput:Dynamic;
-    public var findUnoccupiedName:Dynamic;
-    public var insertMeta:Dynamic;
-    public var spriteCreatePopup:Dynamic;
-    public var updateSpriteListRadio:Dynamic;
-    public var editorUI:Dynamic;
-    public var addDataTab:Dynamic;
-    public var _updateCamera:Dynamic;
-    public var getSelected:Dynamic;
-    public var addObjectTab:Dynamic;
-    public var addMetaTab:Dynamic;
-    public var addStageTab:Dynamic;
-    public var updateStageDataUI:Dynamic;
-    public var updateSelectedUI:Dynamic;
-    public var reloadCharacters:Dynamic;
-    public var reloadStageDropDown:Dynamic;
-    public var checkUIOnObject:Dynamic;
-    public var update:Dynamic;
-    public var draw:Dynamic;
-    public var focusOnTarget:Dynamic;
-    public var repositionGirlfriend:Dynamic;
-    public var repositionDad:Dynamic;
-    public var repositionBoyfriend:Dynamic;
-    public var drawDebugOnCamera:Dynamic;
-    public var saveObjectsToJson:Dynamic;
-    public var saveData:Dynamic;
-    public var onSaveComplete:Dynamic;
-    public var onSaveCancel:Dynamic;
-    public var onSaveError:Dynamic;
-    public var loadImage:Dynamic;
-    public var onLoadComplete:Dynamic;
-    public var tryLoadImage:Dynamic;
-    public var onLoadCancel:Dynamic;
-    public var onLoadError:Dynamic;
-    public var destroy:Dynamic;
 
     function _updateCamera()
     	{

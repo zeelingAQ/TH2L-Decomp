@@ -2,19 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class CoolUtil {
-    // ---- 字段（成员表实证，12 个）----
-    public var quantize:Dynamic;
-    public var capitalize:Dynamic;
-    public var coolTextFile:Dynamic;
-    public var colorFromString:Dynamic;
-    public var listFromString:Dynamic;
-    public var floorDecimal:Dynamic;
-    public var dominantColor:Dynamic;
-    public var numberArray:Dynamic;
-    public var browserLoad:Dynamic;
-    public var openFolder:Dynamic;
-    public var getSavePath:Dynamic;
-    public var setTextBorderFromString:Dynamic;
 
     inline public static function browserLoad(site:String) {
     		#if linux

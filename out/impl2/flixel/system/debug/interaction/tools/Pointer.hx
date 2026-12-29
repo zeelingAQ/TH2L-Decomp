@@ -2,17 +2,6 @@ package flixel.system.debug.interaction.tools;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Pointer {
-    // ---- 字段（成员表实证，10 个）----
-    public var init:Dynamic;
-    public var update:Dynamic;
-    public var calculateSelectionArea:Dynamic;
-    public var startSelection:Dynamic;
-    public var cancelSelection:Dynamic;
-    public var stopSelection:Dynamic;
-    public var stopSelectionAndFindItems:Dynamic;
-    public var updateConsoleSelection:Dynamic;
-    public var updateSelectedItems:Dynamic;
-    public var draw:Dynamic;
 
     public function calculateSelectionArea():Dynamic {
         throw new haxe.Exception("TODO flixel.system.debug.interaction.tools.Pointer.calculateSelectionArea");

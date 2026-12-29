@@ -2,55 +2,10 @@ package flixel.sound;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxSound {
-    // ---- 字段（成员表实证，48 个）----
+    // ---- 字段（成员表实证，3 个）----
     public var pan:Dynamic;
     public var volume:Dynamic;
     public var group:Dynamic;
-    public var reset:Dynamic;
-    public var destroy:Dynamic;
-    public var update:Dynamic;
-    public var kill:Dynamic;
-    public var loadEmbedded:Dynamic;
-    public var loadStream:Dynamic;
-    public var init:Dynamic;
-    public var proximity:Dynamic;
-    public var play:Dynamic;
-    public var resume:Dynamic;
-    public var pause:Dynamic;
-    public var stop:Dynamic;
-    public var fadeOut:Dynamic;
-    public var fadeIn:Dynamic;
-    public var volumeTween:Dynamic;
-    public var getActualVolume:Dynamic;
-    public var setPosition:Dynamic;
-    public var updateTransform:Dynamic;
-    public var startSound:Dynamic;
-    public var stopped:Dynamic;
-    public var cleanup:Dynamic;
-    public var gotID3:Dynamic;
-    public var onFocus:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var set_group:Dynamic;
-    public var get_playing:Dynamic;
-    public var get_volume:Dynamic;
-    public var set_volume:Dynamic;
-    public var get_pitch:Dynamic;
-    public var set_pitch:Dynamic;
-    public var get_pan:Dynamic;
-    public var set_pan:Dynamic;
-    public var get_time:Dynamic;
-    public var set_time:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var volume:Dynamic;
-    public var play:Dynamic;
-    public var pause:Dynamic;
-    public var resume:Dynamic;
-    public var destroy:Dynamic;
-    public var update:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var onFocus:Dynamic;
-    public var set_volume:Dynamic;
 
     function cleanup(destroySound:Bool, resetPosition:Bool = true):Void
     	{

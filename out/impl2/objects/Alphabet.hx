@@ -2,23 +2,11 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Alphabet {
-    // ---- 字段（成员表实证，16 个）----
+    // ---- 字段（成员表实证，4 个）----
     public var text:Dynamic;
     public var alignment:Dynamic;
     public var scaleX:Dynamic;
     public var scaleY:Dynamic;
-    public var setAlignmentFromString:Dynamic;
-    public var set_alignment:Dynamic;
-    public var updateAlignment:Dynamic;
-    public var set_text:Dynamic;
-    public var clearLetters:Dynamic;
-    public var setScale:Dynamic;
-    public var set_scaleX:Dynamic;
-    public var set_scaleY:Dynamic;
-    public var softReloadLetters:Dynamic;
-    public var update:Dynamic;
-    public var snapToPosition:Dynamic;
-    public var createLetters:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO objects.Alphabet.boot");

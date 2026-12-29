@@ -2,17 +2,6 @@ package flixel.addons.transition;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxTransitionableState {
-    // ---- 字段（成员表实证，10 个）----
-    public var destroy:Dynamic;
-    public var create:Dynamic;
-    public var startOutro:Dynamic;
-    public var transitionIn:Dynamic;
-    public var transitionOut:Dynamic;
-    public var get_hasTransIn:Dynamic;
-    public var get_hasTransOut:Dynamic;
-    public var createTransition:Dynamic;
-    public var finishTransIn:Dynamic;
-    public var finishTransOut:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flixel.addons.transition.FlxTransitionableState.boot");

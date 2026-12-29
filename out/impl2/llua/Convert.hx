@@ -2,25 +2,6 @@ package llua;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Convert {
-    // ---- 字段（成员表实证，18 个）----
-    public var resetProfiler:Dynamic;
-    public var profilerSnapshot:Dynamic;
-    public var acquireArgs:Dynamic;
-    public var releaseArgs:Dynamic;
-    public var getArgBuffer:Dynamic;
-    public var addCallbackResolver:Dynamic;
-    public var clearCallbackResolvers:Dynamic;
-    public var prepareResultBuffer:Dynamic;
-    public var ensureCallbackSlot:Dynamic;
-    public var removeCallbackSlot:Dynamic;
-    public var updateCallbackSlotIfPresent:Dynamic;
-    public var cacheResolved:Dynamic;
-    public var cacheUnresolved:Dynamic;
-    public var resetAllCallbacks:Dynamic;
-    public var resetResolutionCaches:Dynamic;
-    public var log:Dynamic;
-    public var exceptionDetails:Dynamic;
-    public var internString:Dynamic;
 
     public function absoluteIndex():Dynamic {
         throw new haxe.Exception("TODO llua.Convert.absoluteIndex");

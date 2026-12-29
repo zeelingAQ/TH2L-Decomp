@@ -2,13 +2,6 @@ package flixel.util;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxPool {
-    // ---- 字段（成员表实证，6 个）----
-    public var get:Dynamic;
-    public var put:Dynamic;
-    public var putUnsafe:Dynamic;
-    public var preAllocate:Dynamic;
-    public var clear:Dynamic;
-    public var get_length:Dynamic;
 
     public function clear():Array<T>
     	{

@@ -2,36 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class MovieClip {
-    // ---- 字段（成员表实证，29 个）----
-    public var addFrameScript:Dynamic;
-    public var attachTimeline:Dynamic;
-    public var gotoAndPlay:Dynamic;
-    public var gotoAndStop:Dynamic;
-    public var nextFrame:Dynamic;
-    public var nextScene:Dynamic;
-    public var play:Dynamic;
-    public var prevFrame:Dynamic;
-    public var prevScene:Dynamic;
-    public var stop:Dynamic;
-    public var __enterFrame:Dynamic;
-    public var __stopAllMovieClips:Dynamic;
-    public var __tabTest:Dynamic;
-    public var __onMouseDown:Dynamic;
-    public var __onMouseUp:Dynamic;
-    public var __onRollOut:Dynamic;
-    public var __onRollOver:Dynamic;
-    public var set_buttonMode:Dynamic;
-    public var get_currentFrame:Dynamic;
-    public var get_currentFrameLabel:Dynamic;
-    public var get_currentLabel:Dynamic;
-    public var get_currentLabels:Dynamic;
-    public var get_currentScene:Dynamic;
-    public var get_enabled:Dynamic;
-    public var set_enabled:Dynamic;
-    public var get_framesLoaded:Dynamic;
-    public var get_isPlaying:Dynamic;
-    public var get_scenes:Dynamic;
-    public var get_totalFrames:Dynamic;
 
     public function __enterFrame():Dynamic {
         throw new haxe.Exception("TODO openfl.display.MovieClip.__enterFrame");

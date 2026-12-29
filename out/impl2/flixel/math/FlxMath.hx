@@ -2,41 +2,6 @@ package flixel.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxMath {
-    // ---- 字段（成员表实证，34 个）----
-    public var roundDecimal:Dynamic;
-    public var bound:Dynamic;
-    public var lerp:Dynamic;
-    public var inBounds:Dynamic;
-    public var isOdd:Dynamic;
-    public var isEven:Dynamic;
-    public var numericComparison:Dynamic;
-    public var pointInCoordinates:Dynamic;
-    public var pointInFlxRect:Dynamic;
-    public var mouseInFlxRect:Dynamic;
-    public var pointInRectangle:Dynamic;
-    public var maxAdd:Dynamic;
-    public var wrap:Dynamic;
-    public var remapToRange:Dynamic;
-    public var dotProduct:Dynamic;
-    public var vectorLength:Dynamic;
-    public var distanceBetween:Dynamic;
-    public var isDistanceWithin:Dynamic;
-    public var distanceToPoint:Dynamic;
-    public var isDistanceToPointWithin:Dynamic;
-    public var distanceToMouse:Dynamic;
-    public var isDistanceToMouseWithin:Dynamic;
-    public var distanceToTouch:Dynamic;
-    public var isDistanceToTouchWithin:Dynamic;
-    public var getDecimals:Dynamic;
-    public var equal:Dynamic;
-    public var signOf:Dynamic;
-    public var sameSign:Dynamic;
-    public var fastSin:Dynamic;
-    public var fastCos:Dynamic;
-    public var sinh:Dynamic;
-    public var maxInt:Dynamic;
-    public var minInt:Dynamic;
-    public var absInt:Dynamic;
 
     public static inline function absInt(n:Int):Int
     	{

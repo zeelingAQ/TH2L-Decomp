@@ -2,22 +2,6 @@ package substates;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PauseSubState {
-    // ---- 字段（成员表实证，15 个）----
-    public var create:Dynamic;
-    public var getPauseSong:Dynamic;
-    public var update:Dynamic;
-    public var deleteSkipTimeText:Dynamic;
-    public var destroy:Dynamic;
-    public var changeSelection:Dynamic;
-    public var regenMenu:Dynamic;
-    public var updateSkipTextStuff:Dynamic;
-    public var updateSkipTimeText:Dynamic;
-    public var create:Dynamic;
-    public var destroy:Dynamic;
-    public var update:Dynamic;
-    public var create:Dynamic;
-    public var update:Dynamic;
-    public var destroy:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO substates.PauseSubState.boot");

@@ -2,26 +2,12 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUIBox {
-    // ---- 字段（成员表实证，19 个）----
+    // ---- 字段（成员表实证，5 个）----
     public var selectedTab:Dynamic;
     public var selectedIndex:Dynamic;
     public var selectedName:Dynamic;
     public var canMinimize:Dynamic;
     public var isMinimized:Dynamic;
-    public var update:Dynamic;
-    public var set_cameras:Dynamic;
-    public var set_camera:Dynamic;
-    public var draw:Dynamic;
-    public var destroy:Dynamic;
-    public var addTab:Dynamic;
-    public var updateTabs:Dynamic;
-    public var resize:Dynamic;
-    public var set_selectedTab:Dynamic;
-    public var set_selectedName:Dynamic;
-    public var set_selectedIndex:Dynamic;
-    public var getTab:Dynamic;
-    public var set_canMinimize:Dynamic;
-    public var set_isMinimized:Dynamic;
 
     public function addTab(name:String)
     	{

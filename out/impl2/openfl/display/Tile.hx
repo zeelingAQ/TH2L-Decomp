@@ -2,76 +2,14 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Tile {
-    // ---- 字段（成员表实证，69 个）----
+    // ---- 字段（成员表实证，7 个）----
     public var matrix:Dynamic;
     public var shader:Dynamic;
-    public var clone:Dynamic;
-    public var getBounds:Dynamic;
-    public var __getBounds:Dynamic;
-    public var hitTestTile:Dynamic;
-    public var invalidate:Dynamic;
-    public var __findTileRect:Dynamic;
-    public var __findTileset:Dynamic;
-    public var __getWorldTransform:Dynamic;
-    public var __setRenderDirty:Dynamic;
-    public var get_alpha:Dynamic;
-    public var set_alpha:Dynamic;
-    public var get_blendMode:Dynamic;
-    public var set_blendMode:Dynamic;
-    public var get_colorTransform:Dynamic;
-    public var set_colorTransform:Dynamic;
-    public var get_height:Dynamic;
-    public var set_height:Dynamic;
-    public var get_id:Dynamic;
-    public var set_id:Dynamic;
-    public var get_matrix:Dynamic;
-    public var set_matrix:Dynamic;
-    public var get_originX:Dynamic;
-    public var set_originX:Dynamic;
-    public var get_originY:Dynamic;
-    public var set_originY:Dynamic;
-    public var get_rect:Dynamic;
-    public var set_rect:Dynamic;
-    public var get_rotation:Dynamic;
-    public var set_rotation:Dynamic;
-    public var get_scaleX:Dynamic;
-    public var set_scaleX:Dynamic;
-    public var get_scaleY:Dynamic;
-    public var set_scaleY:Dynamic;
-    public var get_shader:Dynamic;
-    public var set_shader:Dynamic;
-    public var get_tileset:Dynamic;
-    public var set_tileset:Dynamic;
-    public var get_visible:Dynamic;
-    public var set_visible:Dynamic;
-    public var get_width:Dynamic;
-    public var set_width:Dynamic;
-    public var get_x:Dynamic;
-    public var set_x:Dynamic;
-    public var get_y:Dynamic;
-    public var set_y:Dynamic;
-    public var id:Dynamic;
-    public var clone:Dynamic;
-    public var id:Dynamic;
-    public var x:Dynamic;
-    public var y:Dynamic;
-    public var clone:Dynamic;
     public var id:Dynamic;
     public var x:Dynamic;
     public var y:Dynamic;
     public var width:Dynamic;
     public var height:Dynamic;
-    public var id:Dynamic;
-    public var x:Dynamic;
-    public var y:Dynamic;
-    public var clone:Dynamic;
-    public var id:Dynamic;
-    public var x:Dynamic;
-    public var y:Dynamic;
-    public var id:Dynamic;
-    public var x:Dynamic;
-    public var y:Dynamic;
-    public var clone:Dynamic;
 
     public function __findTileRect():Dynamic {
         throw new haxe.Exception("TODO openfl.display.Tile.__findTileRect");

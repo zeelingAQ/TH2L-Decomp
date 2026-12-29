@@ -2,31 +2,11 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Note {
-    // ---- 字段（成员表实证，24 个）----
+    // ---- 字段（成员表实证，4 个）----
     public var noteType:Dynamic;
     public var multSpeed:Dynamic;
     public var texture:Dynamic;
     public var hitsoundVolume:Dynamic;
-    public var get_hitsoundVolume:Dynamic;
-    public var set_multSpeed:Dynamic;
-    public var resizeByRatio:Dynamic;
-    public var set_texture:Dynamic;
-    public var defaultRGB:Dynamic;
-    public var set_noteType:Dynamic;
-    public var __apply:Dynamic;
-    public var isEndCap:Dynamic;
-    public var reloadNote:Dynamic;
-    public var loadNoteAnims:Dynamic;
-    public var loadPixelNoteAnims:Dynamic;
-    public var attemptToAddAnimationByPrefix:Dynamic;
-    public var update:Dynamic;
-    public var destroy:Dynamic;
-    public var followStrumNote:Dynamic;
-    public var clipToStrumNote:Dynamic;
-    public var set_clipRect:Dynamic;
-    public var clearSkinConfigCache:Dynamic;
-    public var initializeGlobalRGBShader:Dynamic;
-    public var getNoteSkinPostfix:Dynamic;
 
     public function __apply():Dynamic {
         throw new haxe.Exception("TODO objects.Note.__apply");

@@ -2,11 +2,6 @@ package lime.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ArrayBufferIO {
-    // ---- 字段（成员表实证，4 个）----
-    public var getInt16:Dynamic;
-    public var getInt16_BE:Dynamic;
-    public var setInt16:Dynamic;
-    public var setInt16_BE:Dynamic;
 
     public static function getInt16(buffer:ArrayBuffer, byteOffset:Int):Int
     	{

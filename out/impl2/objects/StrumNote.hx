@@ -2,13 +2,8 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class StrumNote {
-    // ---- 字段（成员表实证，6 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var texture:Dynamic;
-    public var set_texture:Dynamic;
-    public var reloadNote:Dynamic;
-    public var playerPosition:Dynamic;
-    public var update:Dynamic;
-    public var playAnim:Dynamic;
 
     public function new(x:Float, y:Float, leData:Int, player:Int) {
     		animation = new PsychAnimationController(this);

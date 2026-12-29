@@ -2,14 +2,6 @@ package flixel.util;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxTimerManager {
-    // ---- 字段（成员表实证，7 个）----
-    public var destroy:Dynamic;
-    public var update:Dynamic;
-    public var add:Dynamic;
-    public var remove:Dynamic;
-    public var completeAll:Dynamic;
-    public var clear:Dynamic;
-    public var forEach:Dynamic;
 
     function add(timer:FlxTimer):Void
     	{

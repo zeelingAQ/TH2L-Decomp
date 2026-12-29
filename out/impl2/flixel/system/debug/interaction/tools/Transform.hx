@@ -2,27 +2,6 @@ package flixel.system.debug.interaction.tools;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Transform {
-    // ---- 字段（成员表实证，20 个）----
-    public var init:Dynamic;
-    public var updateTargetArea:Dynamic;
-    public var startAction:Dynamic;
-    public var stopAction:Dynamic;
-    public var getCursorNameByMarker:Dynamic;
-    public var handleInteractionsWithMarkersUI:Dynamic;
-    public var formatFloat:Dynamic;
-    public var showTooltip:Dynamic;
-    public var updateScaleActionDirection:Dynamic;
-    public var updateScaleAction:Dynamic;
-    public var updateRotateAction:Dynamic;
-    public var updateAction:Dynamic;
-    public var updateMarkersPosition:Dynamic;
-    public var updateMarkersRotation:Dynamic;
-    public var update:Dynamic;
-    public var drawTargetAreaOutline:Dynamic;
-    public var drawMarkers:Dynamic;
-    public var draw:Dynamic;
-    public var activate:Dynamic;
-    public var deactivate:Dynamic;
 
     override function activate():Void
     	{

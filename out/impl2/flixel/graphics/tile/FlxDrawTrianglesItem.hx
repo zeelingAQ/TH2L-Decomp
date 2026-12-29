@@ -2,15 +2,6 @@ package flixel.graphics.tile;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxDrawTrianglesItem {
-    // ---- 字段（成员表实证，8 个）----
-    public var render:Dynamic;
-    public var reset:Dynamic;
-    public var dispose:Dynamic;
-    public var addTriangles:Dynamic;
-    public var setParameterValue:Dynamic;
-    public var addQuad:Dynamic;
-    public var get_numVertices:Dynamic;
-    public var get_numTriangles:Dynamic;
 
     override public function addQuad(frame:FlxFrame, matrix:FlxMatrix, ?transform:ColorTransform):Void
     	{

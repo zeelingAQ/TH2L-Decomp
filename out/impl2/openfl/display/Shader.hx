@@ -2,29 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Shader {
-    // ---- 字段（成员表实证，22 个）----
-    public var __clearUseArray:Dynamic;
-    public var __createGLShader:Dynamic;
-    public var __createGLProgram:Dynamic;
-    public var __disable:Dynamic;
-    public var __disableGL:Dynamic;
-    public var __enable:Dynamic;
-    public var __enableGL:Dynamic;
-    public var __init:Dynamic;
-    public var __initGL:Dynamic;
-    public var __processGLData:Dynamic;
-    public var __update:Dynamic;
-    public var __updateFromBuffer:Dynamic;
-    public var __updateGL:Dynamic;
-    public var __updateGLFromBuffer:Dynamic;
-    public var get_data:Dynamic;
-    public var set_data:Dynamic;
-    public var get_glFragmentSource:Dynamic;
-    public var set_glFragmentSource:Dynamic;
-    public var get_glVertexSource:Dynamic;
-    public var set_glVertexSource:Dynamic;
-    public var __disable:Dynamic;
-    public var __enable:Dynamic;
 
     public function __clearUseArray():Dynamic {
         throw new haxe.Exception("TODO openfl.display.Shader.__clearUseArray");

@@ -2,32 +2,7 @@ package flixel.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxBasePoint {
-    // ---- 字段（成员表实证，27 个）----
-    public var x:Dynamic;
-    public var y:Dynamic;
-    public var set:Dynamic;
-    public var put:Dynamic;
-    public var putWeak:Dynamic;
-    public var equals:Dynamic;
-    public var destroy:Dynamic;
-    public var toString:Dynamic;
-    public var set_x:Dynamic;
-    public var set_y:Dynamic;
-    public var x:Dynamic;
-    public var y:Dynamic;
-    public var toString:Dynamic;
-    public var set:Dynamic;
-    public var set_x:Dynamic;
-    public var set_y:Dynamic;
-    public var destroy:Dynamic;
-    public var put:Dynamic;
-    public var x:Dynamic;
-    public var y:Dynamic;
-    public var set:Dynamic;
-    public var equals:Dynamic;
-    public var toString:Dynamic;
-    public var get:Dynamic;
-    public var equals:Dynamic;
+    // ---- 字段（成员表实证，2 个）----
     public var x:Dynamic;
     public var y:Dynamic;
 

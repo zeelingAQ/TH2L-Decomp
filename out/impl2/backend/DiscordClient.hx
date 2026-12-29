@@ -2,16 +2,8 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class DiscordClient {
-    // ---- 字段（成员表实证，9 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var clientID:Dynamic;
-    public var check:Dynamic;
-    public var prepare:Dynamic;
-    public var initialize:Dynamic;
-    public var changePresence:Dynamic;
-    public var updatePresence:Dynamic;
-    public var resetClientID:Dynamic;
-    public var set_clientID:Dynamic;
-    public var loadModRPC:Dynamic;
 
     public function __default_shutdown():Dynamic {
         throw new haxe.Exception("TODO backend.DiscordClient.__default_shutdown");

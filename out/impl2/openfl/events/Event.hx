@@ -2,16 +2,6 @@ package openfl.events;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Event {
-    // ---- 字段（成员表实证，9 个）----
-    public var clone:Dynamic;
-    public var formatToString:Dynamic;
-    public var isDefaultPrevented:Dynamic;
-    public var preventDefault:Dynamic;
-    public var stopImmediatePropagation:Dynamic;
-    public var stopPropagation:Dynamic;
-    public var toString:Dynamic;
-    public var __formatToString:Dynamic;
-    public var __init:Dynamic;
 
     public function __formatToString():Dynamic {
         throw new haxe.Exception("TODO openfl.events.Event.__formatToString");

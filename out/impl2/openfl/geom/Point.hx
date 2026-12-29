@@ -2,18 +2,6 @@ package openfl.geom;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Point {
-    // ---- 字段（成员表实证，11 个）----
-    public var add:Dynamic;
-    public var clone:Dynamic;
-    public var copyFrom:Dynamic;
-    public var equals:Dynamic;
-    public var normalize:Dynamic;
-    public var offset:Dynamic;
-    public var setTo:Dynamic;
-    public var subtract:Dynamic;
-    public var toString:Dynamic;
-    public var __toLimeVector2:Dynamic;
-    public var get_length:Dynamic;
 
     public function __toLimeVector2():Dynamic {
         throw new haxe.Exception("TODO openfl.geom.Point.__toLimeVector2");

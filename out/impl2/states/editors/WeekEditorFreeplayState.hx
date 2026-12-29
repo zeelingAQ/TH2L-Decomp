@@ -2,13 +2,6 @@ package states.editors;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class WeekEditorFreeplayState {
-    // ---- 字段（成员表实证，6 个）----
-    public var create:Dynamic;
-    public var addEditorBox:Dynamic;
-    public var addFreeplayUI:Dynamic;
-    public var updateBG:Dynamic;
-    public var changeSelection:Dynamic;
-    public var update:Dynamic;
 
     function addEditorBox() {
     		UI_box = new PsychUIBox(FlxG.width, FlxG.height, 250, 375, ['Other', 'Week']);

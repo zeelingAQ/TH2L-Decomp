@@ -2,53 +2,6 @@ package editor;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ChartEditorState {
-    // ---- 字段（成员表实证，46 个）----
-    public var create:Dynamic;
-    public var destroy:Dynamic;
-    public var update:Dynamic;
-    public var applyZoomLerp:Dynamic;
-    public var setZoom:Dynamic;
-    public var applyScrollMode:Dynamic;
-    public var applyAudioSync:Dynamic;
-    public var buildLayout:Dynamic;
-    public var makeViewport:Dynamic;
-    public var applyLayout:Dynamic;
-    public var applyTimingRemap:Dynamic;
-    public var deriveSessionSectionMarkers:Dynamic;
-    public var _buildSectionMarkers:Dynamic;
-    public var _openLoadDialog:Dynamic;
-    public var _saveChart:Dynamic;
-    public var _resetEditor:Dynamic;
-    public var _playtestSong:Dynamic;
-    public var updateOverlays:Dynamic;
-    public var updateStepZeroMarker:Dynamic;
-    public var updateViewportBoundaryLines:Dynamic;
-    public var updateSplitVisuals:Dynamic;
-    public var updateLaneLabels:Dynamic;
-    public var updateDebugText:Dynamic;
-    public var createOverlaySprites:Dynamic;
-    public var createLaneLabels:Dynamic;
-    public var createDebugText:Dynamic;
-    public var computeStepSpanRect:Dynamic;
-    public var applyOutlineRect:Dynamic;
-    public var hideHoverPreview:Dynamic;
-    public var hideSelectedPreview:Dynamic;
-    public var hideSelectedOutlines:Dynamic;
-    public var _ensureSelPool:Dynamic;
-    public var _ensureSelOutlinePool:Dynamic;
-    public var setRect:Dynamic;
-    public var getOutlineSize:Dynamic;
-    public var isRectUsable:Dynamic;
-    public var makeRectSprite:Dynamic;
-    public var _makeOutlineSprite:Dynamic;
-    public var isDebugMode:Dynamic;
-    public var isDiagnosticMode:Dynamic;
-    public var _scrollModeName:Dynamic;
-    public var _overlayModeName:Dynamic;
-    public var _panelModeName:Dynamic;
-    public var _hitPartName:Dynamic;
-    public var _waveformTargetName:Dynamic;
-    public var _selectedNoteDebugText:Dynamic;
 
     public function _buildSectionMarkers():Dynamic {
         throw new haxe.Exception("TODO editor.ChartEditorState._buildSectionMarkers");

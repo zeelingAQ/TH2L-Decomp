@@ -2,17 +2,6 @@ package lime.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ObjectPool {
-    // ---- 字段（成员表实证，10 个）----
-    public var add:Dynamic;
-    public var clear:Dynamic;
-    public var get:Dynamic;
-    public var release:Dynamic;
-    public var remove:Dynamic;
-    public var __addInactive:Dynamic;
-    public var __getInactive:Dynamic;
-    public var __removeInactive:Dynamic;
-    public var get_size:Dynamic;
-    public var set_size:Dynamic;
 
     public function __addInactive():Dynamic {
         throw new haxe.Exception("TODO lime.utils.ObjectPool.__addInactive");

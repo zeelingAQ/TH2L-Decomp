@@ -2,27 +2,8 @@ package flixel.graphics.frames;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxFrame {
-    // ---- 字段（成员表实证，20 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var frame:Dynamic;
-    public var cacheFrameMatrix:Dynamic;
-    public var prepareBlitMatrix:Dynamic;
-    public var rotateAndFlip:Dynamic;
-    public var prepareTransformedBlitMatrix:Dynamic;
-    public var prepareMatrix:Dynamic;
-    public var fillBlitMatrix:Dynamic;
-    public var paint:Dynamic;
-    public var paintRotatedAndFlipped:Dynamic;
-    public var checkInputBitmap:Dynamic;
-    public var getDrawFrameRect:Dynamic;
-    public var subFrameTo:Dynamic;
-    public var setBorderTo:Dynamic;
-    public var clipTo:Dynamic;
-    public var copyTo:Dynamic;
-    public var destroy:Dynamic;
-    public var toString:Dynamic;
-    public var set_frame:Dynamic;
-    public var sort:Dynamic;
-    public var sortByName:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flixel.graphics.frames.FlxFrame.boot");

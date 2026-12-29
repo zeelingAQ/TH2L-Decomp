@@ -2,14 +2,6 @@ package lime.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Preloader {
-    // ---- 字段（成员表实证，7 个）----
-    public var addLibrary:Dynamic;
-    public var addLibraryName:Dynamic;
-    public var load:Dynamic;
-    public var loadedAssetLibrary:Dynamic;
-    public var start:Dynamic;
-    public var update:Dynamic;
-    public var updateProgress:Dynamic;
 
     public function addLibrary(library:#if !disable_preloader_assets AssetLibrary #else Dynamic #end):Void
     	{

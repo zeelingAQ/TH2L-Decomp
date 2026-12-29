@@ -2,15 +2,6 @@ package flixel.system;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxQuadTree {
-    // ---- 字段（成员表实证，8 个）----
-    public var reset:Dynamic;
-    public var destroy:Dynamic;
-    public var load:Dynamic;
-    public var add:Dynamic;
-    public var addObject:Dynamic;
-    public var addToList:Dynamic;
-    public var execute:Dynamic;
-    public var overlapNode:Dynamic;
 
     public function add(objectOrGroup:FlxBasic, list:Int):Void
     	{

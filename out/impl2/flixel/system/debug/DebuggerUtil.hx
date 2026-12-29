@@ -2,10 +2,6 @@ package flixel.system.debug;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class DebuggerUtil {
-    // ---- 字段（成员表实证，3 个）----
-    public var createTextField:Dynamic;
-    public var initTextField:Dynamic;
-    public var fixSize:Dynamic;
 
     public static function createTextField(X:Float = 0, Y:Float = 0, Color:FlxColor = FlxColor.WHITE, Size:Int = 12):TextField
     	{

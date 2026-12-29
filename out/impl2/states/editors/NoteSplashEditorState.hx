@@ -2,25 +2,6 @@ package states.editors;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class NoteSplashEditorState {
-    // ---- 字段（成员表实证，18 个）----
-    public var create:Dynamic;
-    public var addAnimTab:Dynamic;
-    public var addProperitiesTab:Dynamic;
-    public var addShadersTab:Dynamic;
-    public var update:Dynamic;
-    public var playStrumAnim:Dynamic;
-    public var resetRGB:Dynamic;
-    public var parseRGB:Dynamic;
-    public var setConfigRGB:Dynamic;
-    public var onSaveComplete:Dynamic;
-    public var onSaveCancel:Dynamic;
-    public var onSaveError:Dynamic;
-    public var saveSplash:Dynamic;
-    public var loadTxt:Dynamic;
-    public var onLoadComplete:Dynamic;
-    public var onLoadCancel:Dynamic;
-    public var onLoadError:Dynamic;
-    public var destroy:Dynamic;
 
     public function __default_reloadImage():Dynamic {
         throw new haxe.Exception("TODO states.editors.NoteSplashEditorState.__default_reloadImage");

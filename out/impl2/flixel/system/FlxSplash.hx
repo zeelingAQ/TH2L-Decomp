@@ -2,18 +2,6 @@ package flixel.system;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxSplash {
-    // ---- 字段（成员表实证，11 个）----
-    public var create:Dynamic;
-    public var destroy:Dynamic;
-    public var complete:Dynamic;
-    public var onResize:Dynamic;
-    public var timerCallback:Dynamic;
-    public var drawGreen:Dynamic;
-    public var drawYellow:Dynamic;
-    public var drawRed:Dynamic;
-    public var drawBlue:Dynamic;
-    public var drawLightBlue:Dynamic;
-    public var startOutro:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flixel.system.FlxSplash.boot");

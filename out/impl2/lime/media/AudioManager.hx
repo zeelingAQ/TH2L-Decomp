@@ -2,13 +2,6 @@ package lime.media;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AudioManager {
-    // ---- 字段（成员表实证，6 个）----
-    public var init:Dynamic;
-    public var update:Dynamic;
-    public var resume:Dynamic;
-    public var shutdown:Dynamic;
-    public var suspend:Dynamic;
-    public var __deviceEventCallback:Dynamic;
 
     public function __deviceEventCallback():Dynamic {
         throw new haxe.Exception("TODO lime.media.AudioManager.__deviceEventCallback");

@@ -2,16 +2,6 @@ package haxe.ds;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class GenericStack_crowplexus_hscript_Token {
-    // ---- 字段（成员表实证，9 个）----
-    public var iterator:Dynamic;
-    public var toString:Dynamic;
-    public var add:Dynamic;
-    public var first:Dynamic;
-    public var pop:Dynamic;
-    public var isEmpty:Dynamic;
-    public var remove:Dynamic;
-    public var iterator:Dynamic;
-    public var toString:Dynamic;
 
     public function add():Dynamic {
         throw new haxe.Exception("TODO haxe.ds.GenericStack_crowplexus_hscript_Token.add");

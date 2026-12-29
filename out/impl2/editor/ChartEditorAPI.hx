@@ -2,67 +2,11 @@ package editor;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ChartEditorAPI {
-    // ---- 字段（成员表实证，60 个）----
+    // ---- 字段（成员表实证，4 个）----
     public var bpm:Dynamic;
     public var speed:Dynamic;
     public var player1:Dynamic;
     public var player2:Dynamic;
-    public var loadChart:Dynamic;
-    public var loadChartFromFile:Dynamic;
-    public var saveChart:Dynamic;
-    public var saveChartAs:Dynamic;
-    public var newChart:Dynamic;
-    public var loadAudio:Dynamic;
-    public var play:Dynamic;
-    public var pause:Dynamic;
-    public var stop:Dynamic;
-    public var togglePlayback:Dynamic;
-    public var seekMs:Dynamic;
-    public var seekStep:Dynamic;
-    public var setPlaybackRate:Dynamic;
-    public var toggleMetronome:Dynamic;
-    public var toggleHitsounds:Dynamic;
-    public var setVolume:Dynamic;
-    public var setMuted:Dynamic;
-    public var get_isPlaying:Dynamic;
-    public var get_isSongLoaded:Dynamic;
-    public var get_songLengthMs:Dynamic;
-    public var get_positionMs:Dynamic;
-    public var get_playbackRate:Dynamic;
-    public var setZoom:Dynamic;
-    public var get_zoom:Dynamic;
-    public var setSnapDivision:Dynamic;
-    public var get_snapDivision:Dynamic;
-    public var scrollToStep:Dynamic;
-    public var scrollToStepSmooth:Dynamic;
-    public var scrollToTime:Dynamic;
-    public var get_scrollStep:Dynamic;
-    public var addNote:Dynamic;
-    public var removeNote:Dynamic;
-    public var get_noteCount:Dynamic;
-    public var get_allNotes:Dynamic;
-    public var selectAll:Dynamic;
-    public var clearSelection:Dynamic;
-    public var deleteSelected:Dynamic;
-    public var get_selectedCount:Dynamic;
-    public var copy:Dynamic;
-    public var cut:Dynamic;
-    public var paste:Dynamic;
-    public var undo:Dynamic;
-    public var redo:Dynamic;
-    public var get_canUndo:Dynamic;
-    public var get_canRedo:Dynamic;
-    public var get_songName:Dynamic;
-    public var get_difficulty:Dynamic;
-    public var get_bpm:Dynamic;
-    public var get_speed:Dynamic;
-    public var get_isDirty:Dynamic;
-    public var get_player1:Dynamic;
-    public var get_player2:Dynamic;
-    public var cycleWaveform:Dynamic;
-    public var setWaveformTrack:Dynamic;
-    public var _clearEditorState:Dynamic;
-    public var _applyLoadedChart:Dynamic;
 
     public function _applyLoadedChart():Dynamic {
         throw new haxe.Exception("TODO editor.ChartEditorAPI._applyLoadedChart");

@@ -2,20 +2,6 @@ package flixel.addons.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxBackdrop {
-    // ---- 字段（成员表实证，13 个）----
-    public var destroy:Dynamic;
-    public var draw:Dynamic;
-    public var isOnScreen:Dynamic;
-    public var drawToLargestCamera:Dynamic;
-    public var isSimpleRenderBlit:Dynamic;
-    public var drawSimple:Dynamic;
-    public var drawComplex:Dynamic;
-    public var getFrameScreenBounds:Dynamic;
-    public var modMin:Dynamic;
-    public var modMax:Dynamic;
-    public var regenGraphic:Dynamic;
-    public var matchPrevDrawParams:Dynamic;
-    public var setDrawParams:Dynamic;
 
     public function destroy():Dynamic {
         throw new haxe.Exception("TODO flixel.addons.display.FlxBackdrop.destroy");

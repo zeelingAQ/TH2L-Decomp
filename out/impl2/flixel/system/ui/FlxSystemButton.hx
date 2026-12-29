@@ -2,20 +2,8 @@ package flixel.system.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxSystemButton {
-    // ---- 字段（成员表实证，13 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var toggled:Dynamic;
-    public var changeIcon:Dynamic;
-    public var destroy:Dynamic;
-    public var onMouseUp:Dynamic;
-    public var onMouseDown:Dynamic;
-    public var onMouseOver:Dynamic;
-    public var onMouseOut:Dynamic;
-    public var set_toggled:Dynamic;
-    public var onMouseDown:Dynamic;
-    public var onMouseUp:Dynamic;
-    public var onMouseOver:Dynamic;
-    public var onMouseOut:Dynamic;
-    public var destroy:Dynamic;
 
     public function changeIcon(Icon:BitmapData):Void
     	{

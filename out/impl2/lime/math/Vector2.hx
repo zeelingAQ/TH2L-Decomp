@@ -2,23 +2,6 @@ package lime.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Vector2 {
-    // ---- 字段（成员表实证，16 个）----
-    public var add:Dynamic;
-    public var clone:Dynamic;
-    public var equals:Dynamic;
-    public var normalize:Dynamic;
-    public var offset:Dynamic;
-    public var setTo:Dynamic;
-    public var subtract:Dynamic;
-    public var __toFlashPoint:Dynamic;
-    public var get_length:Dynamic;
-    public var get_lengthSquared:Dynamic;
-    public var distance:Dynamic;
-    public var interpolate:Dynamic;
-    public var polar:Dynamic;
-    public var distance:Dynamic;
-    public var interpolate:Dynamic;
-    public var polar:Dynamic;
 
     public function __toFlashPoint():Dynamic {
         throw new haxe.Exception("TODO lime.math.Vector2.__toFlashPoint");

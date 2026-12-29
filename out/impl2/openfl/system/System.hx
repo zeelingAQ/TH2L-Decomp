@@ -2,15 +2,6 @@ package openfl.system;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class System {
-    // ---- 字段（成员表实证，8 个）----
-    public var disposeXML:Dynamic;
-    public var exit:Dynamic;
-    public var gc:Dynamic;
-    public var pause:Dynamic;
-    public var resume:Dynamic;
-    public var setClipboard:Dynamic;
-    public var get_totalMemory:Dynamic;
-    public var get_vmVersion:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO openfl.system.System.boot");

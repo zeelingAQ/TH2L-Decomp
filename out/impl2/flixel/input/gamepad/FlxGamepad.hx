@@ -2,57 +2,9 @@ package flixel.input.gamepad;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxGamepad {
-    // ---- 字段（成员表实证，50 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var model:Dynamic;
     public var attachment:Dynamic;
-    public var getButton:Dynamic;
-    public var applyAxisFlip:Dynamic;
-    public var update:Dynamic;
-    public var reset:Dynamic;
-    public var destroy:Dynamic;
-    public var checkStatus:Dynamic;
-    public var checkStatusRaw:Dynamic;
-    public var checkButtonArrayState:Dynamic;
-    public var checkButtonArrayStateRaw:Dynamic;
-    public var anyPressed:Dynamic;
-    public var anyPressedRaw:Dynamic;
-    public var anyJustPressed:Dynamic;
-    public var anyJustPressedRaw:Dynamic;
-    public var anyJustReleased:Dynamic;
-    public var anyJustReleasedRaw:Dynamic;
-    public var firstPressedID:Dynamic;
-    public var firstPressedRawID:Dynamic;
-    public var firstJustPressedID:Dynamic;
-    public var firstJustPressedRawID:Dynamic;
-    public var firstJustReleasedID:Dynamic;
-    public var firstJustReleasedRawID:Dynamic;
-    public var getAxis:Dynamic;
-    public var getAxisRaw:Dynamic;
-    public var isAxisForAnalogStick:Dynamic;
-    public var getAnalogStickByAxis:Dynamic;
-    public var getXAxis:Dynamic;
-    public var getXAxisRaw:Dynamic;
-    public var getYAxis:Dynamic;
-    public var getYAxisRaw:Dynamic;
-    public var getAnalogAxes:Dynamic;
-    public var anyButton:Dynamic;
-    public var anyInput:Dynamic;
-    public var getAxisValue:Dynamic;
-    public var getAnalogXAxisValue:Dynamic;
-    public var getAnalogYAxisValue:Dynamic;
-    public var getAnalogAxisValueCircular:Dynamic;
-    public var getAnalogAxisValueIndependent:Dynamic;
-    public var handleAxisMove:Dynamic;
-    public var handleAxisMoveSub:Dynamic;
-    public var createMappingForModel:Dynamic;
-    public var get_name:Dynamic;
-    public var set_model:Dynamic;
-    public var set_attachment:Dynamic;
-    public var get_deadZone:Dynamic;
-    public var set_deadZone:Dynamic;
-    public var getInputLabel:Dynamic;
-    public var toString:Dynamic;
-    public var rumble:Dynamic;
 
     public function anyButton(state:FlxInputState = PRESSED):Bool
     	{

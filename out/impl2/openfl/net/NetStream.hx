@@ -2,34 +2,6 @@ package openfl.net;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class NetStream {
-    // ---- 字段（成员表实证，27 个）----
-    public var close:Dynamic;
-    public var dispose:Dynamic;
-    public var pause:Dynamic;
-    public var play:Dynamic;
-    public var requestVideoStatus:Dynamic;
-    public var resume:Dynamic;
-    public var seek:Dynamic;
-    public var togglePause:Dynamic;
-    public var __dispatchStatus:Dynamic;
-    public var __playStatus:Dynamic;
-    public var video_onCanPlay:Dynamic;
-    public var video_onCanPlayThrough:Dynamic;
-    public var video_onDurationChanged:Dynamic;
-    public var video_onEnd:Dynamic;
-    public var video_onError:Dynamic;
-    public var video_onLoadMetaData:Dynamic;
-    public var video_onLoadStart:Dynamic;
-    public var video_onPause:Dynamic;
-    public var video_onPlaying:Dynamic;
-    public var video_onSeeking:Dynamic;
-    public var video_onStalled:Dynamic;
-    public var video_onTimeUpdate:Dynamic;
-    public var video_onWaiting:Dynamic;
-    public var get_soundTransform:Dynamic;
-    public var set_soundTransform:Dynamic;
-    public var get_speed:Dynamic;
-    public var set_speed:Dynamic;
 
     public function __dispatchStatus():Dynamic {
         throw new haxe.Exception("TODO openfl.net.NetStream.__dispatchStatus");

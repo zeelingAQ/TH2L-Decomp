@@ -2,13 +2,6 @@ package flixel.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxMatrix {
-    // ---- 字段（成员表实证，6 个）----
-    public var rotateWithTrig:Dynamic;
-    public var rotateBy180:Dynamic;
-    public var rotateByPositive90:Dynamic;
-    public var rotateByNegative90:Dynamic;
-    public var transformX:Dynamic;
-    public var transformY:Dynamic;
 
     public function new():Dynamic {
         throw new haxe.Exception("TODO flixel.math.FlxMatrix.new");

@@ -2,19 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Stage3D {
-    // ---- 字段（成员表实证，12 个）----
-    public var requestContext3D:Dynamic;
-    public var requestContext3DMatchingProfiles:Dynamic;
-    public var __createContext:Dynamic;
-    public var __dispatchError:Dynamic;
-    public var __dispatchCreate:Dynamic;
-    public var __lostContext:Dynamic;
-    public var __resize:Dynamic;
-    public var __restoreContext:Dynamic;
-    public var get_x:Dynamic;
-    public var set_x:Dynamic;
-    public var get_y:Dynamic;
-    public var set_y:Dynamic;
 
     public function __createContext():Dynamic {
         throw new haxe.Exception("TODO openfl.display.Stage3D.__createContext");

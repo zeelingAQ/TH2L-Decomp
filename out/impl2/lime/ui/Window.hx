@@ -2,87 +2,14 @@ package lime.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Window {
-    // ---- 字段（成员表实证，80 个）----
+    // ---- 字段（成员表实证，7 个）----
     public var display:Dynamic;
     public var hidden:Dynamic;
     public var scale:Dynamic;
-    public var alert:Dynamic;
-    public var close:Dynamic;
-    public var focus:Dynamic;
-    public var move:Dynamic;
-    public var readPixels:Dynamic;
-    public var resize:Dynamic;
-    public var setMinSize:Dynamic;
-    public var setMaxSize:Dynamic;
-    public var setIcon:Dynamic;
-    public var toString:Dynamic;
-    public var warpMouse:Dynamic;
-    public var get_cursor:Dynamic;
-    public var set_cursor:Dynamic;
-    public var get_display:Dynamic;
-    public var get_displayMode:Dynamic;
-    public var set_displayMode:Dynamic;
-    public var get_borderless:Dynamic;
-    public var set_borderless:Dynamic;
-    public var get_frameRate:Dynamic;
-    public var set_frameRate:Dynamic;
-    public var get_fullscreen:Dynamic;
-    public var set_fullscreen:Dynamic;
-    public var get_height:Dynamic;
-    public var set_height:Dynamic;
-    public var get_hidden:Dynamic;
-    public var get_maxHeight:Dynamic;
-    public var set_maxHeight:Dynamic;
-    public var get_maximized:Dynamic;
-    public var set_maximized:Dynamic;
-    public var get_maxWidth:Dynamic;
-    public var set_maxWidth:Dynamic;
-    public var get_minHeight:Dynamic;
-    public var set_minHeight:Dynamic;
-    public var get_minimized:Dynamic;
-    public var set_minimized:Dynamic;
-    public var get_minWidth:Dynamic;
-    public var set_minWidth:Dynamic;
-    public var get_mouseLock:Dynamic;
-    public var set_mouseLock:Dynamic;
-    public var get_opacity:Dynamic;
-    public var set_opacity:Dynamic;
-    public var get_resizable:Dynamic;
-    public var set_resizable:Dynamic;
-    public var get_scale:Dynamic;
-    public var get_textInputEnabled:Dynamic;
-    public var set_textInputEnabled:Dynamic;
-    public var setTextInputRect:Dynamic;
-    public var get_title:Dynamic;
-    public var set_title:Dynamic;
-    public var get_visible:Dynamic;
-    public var set_visible:Dynamic;
-    public var get_vsync:Dynamic;
-    public var set_vsync:Dynamic;
-    public var get_width:Dynamic;
-    public var set_width:Dynamic;
-    public var get_x:Dynamic;
-    public var set_x:Dynamic;
-    public var get_y:Dynamic;
-    public var set_y:Dynamic;
     public var cursor:Dynamic;
     public var displayMode:Dynamic;
     public var frameRate:Dynamic;
     public var mouseLock:Dynamic;
-    public var alert:Dynamic;
-    public var close:Dynamic;
-    public var focus:Dynamic;
-    public var move:Dynamic;
-    public var readPixels:Dynamic;
-    public var resize:Dynamic;
-    public var setMinSize:Dynamic;
-    public var setMaxSize:Dynamic;
-    public var setTextInputRect:Dynamic;
-    public var setIcon:Dynamic;
-    public var warpMouse:Dynamic;
-    public var get_x:Dynamic;
-    public var get_y:Dynamic;
-    public var toString:Dynamic;
 
     public function alert(message:String = null, title:String = null):Void
     	{

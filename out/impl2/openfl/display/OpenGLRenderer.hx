@@ -2,45 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class OpenGLRenderer {
-    // ---- 字段（成员表实证，38 个）----
-    public var applyAlpha:Dynamic;
-    public var applyBitmapData:Dynamic;
-    public var applyColorTransform:Dynamic;
-    public var applyHasColorTransform:Dynamic;
-    public var applyMatrix:Dynamic;
-    public var getMatrix:Dynamic;
-    public var setShader:Dynamic;
-    public var setViewport:Dynamic;
-    public var updateShader:Dynamic;
-    public var useAlphaArray:Dynamic;
-    public var useColorTransformArray:Dynamic;
-    public var __cleanup:Dynamic;
-    public var __clear:Dynamic;
-    public var __clearShader:Dynamic;
-    public var __copyShader:Dynamic;
-    public var __getMatrix:Dynamic;
-    public var __initShader:Dynamic;
-    public var __initDisplayShader:Dynamic;
-    public var __initGraphicsShader:Dynamic;
-    public var __initShaderBuffer:Dynamic;
-    public var __popMask:Dynamic;
-    public var __popMaskObject:Dynamic;
-    public var __popMaskRect:Dynamic;
-    public var __pushMask:Dynamic;
-    public var __pushMaskObject:Dynamic;
-    public var __pushMaskRect:Dynamic;
-    public var __render:Dynamic;
-    public var __renderDrawable:Dynamic;
-    public var __renderDrawableMask:Dynamic;
-    public var __renderFilterPass:Dynamic;
-    public var __resize:Dynamic;
-    public var __resumeClipAndMask:Dynamic;
-    public var __scissorRect:Dynamic;
-    public var __setBlendMode:Dynamic;
-    public var __setRenderTarget:Dynamic;
-    public var __setShaderBuffer:Dynamic;
-    public var __suspendClipAndMask:Dynamic;
-    public var __updateShaderBuffer:Dynamic;
 
     public function __cleanup():Dynamic {
         throw new haxe.Exception("TODO openfl.display.OpenGLRenderer.__cleanup");

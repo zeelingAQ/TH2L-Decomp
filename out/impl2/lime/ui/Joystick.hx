@@ -2,13 +2,6 @@ package lime.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Joystick {
-    // ---- 字段（成员表实证，6 个）----
-    public var get_guid:Dynamic;
-    public var get_name:Dynamic;
-    public var get_numAxes:Dynamic;
-    public var get_numButtons:Dynamic;
-    public var get_numHats:Dynamic;
-    public var get_numTrackballs:Dynamic;
 
     public function __connect():Dynamic {
         throw new haxe.Exception("TODO lime.ui.Joystick.__connect");

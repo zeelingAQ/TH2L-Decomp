@@ -2,48 +2,10 @@ package flxanimate.animate;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxAnim {
-    // ---- 字段（成员表实证，41 个）----
+    // ---- 字段（成员表实证，3 个）----
     public var curSymbol:Dynamic;
     public var finished:Dynamic;
     public var framerate:Dynamic;
-    public var _loadAtlas:Dynamic;
-    public var play:Dynamic;
-    public var playElement:Dynamic;
-    public var pause:Dynamic;
-    public var stop:Dynamic;
-    public var finish:Dynamic;
-    public var resume:Dynamic;
-    public var setSymbols:Dynamic;
-    public var update:Dynamic;
-    public var get_finished:Dynamic;
-    public var get_curFrame:Dynamic;
-    public var set_curFrame:Dynamic;
-    public var addBySymbol:Dynamic;
-    public var startsWith:Dynamic;
-    public var addByAnimIndices:Dynamic;
-    public var addByFrameLabel:Dynamic;
-    public var addBySymbolIndices:Dynamic;
-    public var set_framerate:Dynamic;
-    public var addByCustomTimeline:Dynamic;
-    public var get_length:Dynamic;
-    public var getFrameLabel:Dynamic;
-    public var toString:Dynamic;
-    public var goToFrameLabel:Dynamic;
-    public var getNextToFrameLabel:Dynamic;
-    public var addCallbackTo:Dynamic;
-    public var removeCallbackFrom:Dynamic;
-    public var removeAllCallbacksFrom:Dynamic;
-    public var getFrameLabels:Dynamic;
-    public var get_loopType:Dynamic;
-    public var set_loopType:Dynamic;
-    public var get_symbolType:Dynamic;
-    public var set_symbolType:Dynamic;
-    public var get_reversed:Dynamic;
-    public var set_reversed:Dynamic;
-    public var getByName:Dynamic;
-    public var getByInstance:Dynamic;
-    public var get_curSymbol:Dynamic;
-    public var destroy:Dynamic;
 
     public function _loadAtlas():Dynamic {
         throw new haxe.Exception("TODO flxanimate.animate.FlxAnim._loadAtlas");

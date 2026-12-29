@@ -2,11 +2,6 @@ package lime.system;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class JNIMethod {
-    // ---- 字段（成员表实证，4 个）----
-    public var callMember:Dynamic;
-    public var callStatic:Dynamic;
-    public var getMemberMethod:Dynamic;
-    public var getStaticMethod:Dynamic;
 
     public static function callMember(method:Dynamic, jobject:Dynamic, a:Array<Dynamic>):Dynamic
     	{

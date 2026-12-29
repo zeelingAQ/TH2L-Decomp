@@ -2,24 +2,11 @@ package flixel.addons.display.shapes;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxShape {
-    // ---- 字段（成员表实证，17 个）----
+    // ---- 字段（成员表实证，4 个）----
     public var lineStyle:Dynamic;
     public var fillColor:Dynamic;
     public var shapeWidth:Dynamic;
     public var shapeHeight:Dynamic;
-    public var destroy:Dynamic;
-    public var drawSpecificShape:Dynamic;
-    public var redrawShape:Dynamic;
-    public var draw:Dynamic;
-    public var fixBoundaries:Dynamic;
-    public var getStrokeOffsetX:Dynamic;
-    public var getStrokeOffsetY:Dynamic;
-    public var get_strokeBuffer:Dynamic;
-    public var getStrokeOffsetMatrix:Dynamic;
-    public var set_fillColor:Dynamic;
-    public var set_lineStyle:Dynamic;
-    public var set_shapeWidth:Dynamic;
-    public var set_shapeHeight:Dynamic;
 
     public function destroy():Dynamic {
         throw new haxe.Exception("TODO flixel.addons.display.shapes.FlxShape.destroy");

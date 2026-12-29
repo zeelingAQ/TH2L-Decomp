@@ -2,19 +2,6 @@ package openfl.media;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Sound {
-    // ---- 字段（成员表实证，12 个）----
-    public var close:Dynamic;
-    public var load:Dynamic;
-    public var loadCompressedDataFromByteArray:Dynamic;
-    public var loadPCMFromByteArray:Dynamic;
-    public var play:Dynamic;
-    public var get_sampleRate:Dynamic;
-    public var get_id3:Dynamic;
-    public var get_length:Dynamic;
-    public var fromAudioBuffer:Dynamic;
-    public var fromFile:Dynamic;
-    public var loadFromFile:Dynamic;
-    public var loadFromFiles:Dynamic;
 
     public function close():Dynamic {
         throw new haxe.Exception("TODO openfl.media.Sound.close");

@@ -2,69 +2,8 @@ package gameplay;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PlayState {
-    // ---- 字段（成员表实证，62 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var health:Dynamic;
-    public var create:Dynamic;
-    public var beginScriptLoadingPhase1:Dynamic;
-    public var buildScriptQueuePhase1:Dynamic;
-    public var computeInitialCamPos:Dynamic;
-    public var finishCreateAfterScriptsPhase1:Dynamic;
-    public var finishNoteGeneration:Dynamic;
-    public var buildScriptQueuePhase2:Dynamic;
-    public var finishCreateAfterScriptsPhase2:Dynamic;
-    public var buildScriptQueuePhase3:Dynamic;
-    public var getSongScriptFolders:Dynamic;
-    public var getScriptPathsFromFolder:Dynamic;
-    public var finishCreateAfterScriptsPhase3:Dynamic;
-    public var isFadeTransitionSubState:Dynamic;
-    public var openSubState:Dynamic;
-    public var update:Dynamic;
-    public var updateShadows:Dynamic;
-    public var updateStrumShake:Dynamic;
-    public var applyStrumShake:Dynamic;
-    public var returnStrum:Dynamic;
-    public var snapStrum:Dynamic;
-    public var onBeatHit:Dynamic;
-    public var set_health:Dynamic;
-    public var reloadHealthBarColors:Dynamic;
-    public var ensureBadAppleBG:Dynamic;
-    public var getAccuracyTag:Dynamic;
-    public var getAccuracyColor:Dynamic;
-    public var doScoreBop:Dynamic;
-    public var cachePopUpScore:Dynamic;
-    public var popUpScore:Dynamic;
-    public var goodNoteHit:Dynamic;
-    public var opponentNoteHit:Dynamic;
-    public var noteMiss:Dynamic;
-    public var noteMissPress:Dynamic;
-    public var noteMissCommon:Dynamic;
-    public var checkEventNote:Dynamic;
-    public var triggerEvent:Dynamic;
-    public var startVideo:Dynamic;
-    public var startDialogue:Dynamic;
-    public var startNextDialogue:Dynamic;
-    public var skipDialogue:Dynamic;
-    public var doDeathCheck:Dynamic;
-    public var openPauseMenu:Dynamic;
-    public var openChartEditor:Dynamic;
-    public var openCharacterEditor:Dynamic;
-    public var endSong:Dynamic;
-    public var onFocus:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var resetRPC:Dynamic;
-    public var onSongStart:Dynamic;
-    public var onResumeFromPause:Dynamic;
-    public var moveCamera:Dynamic;
-    public var dynamicCamera:Dynamic;
-    public var resetDynamicCamera:Dynamic;
-    public var quickRestart:Dynamic;
-    public var _triggerSongLoop:Dynamic;
-    public var _softLoopSong:Dynamic;
-    public var destroy:Dynamic;
-    public var get_isPixelStage:Dynamic;
-    public var sortByTime:Dynamic;
-    public var sortHitNotes:Dynamic;
-    public var getKeyFromEvent:Dynamic;
 
     public function __default_fullComboFunction():Dynamic {
         throw new haxe.Exception("TODO gameplay.PlayState.__default_fullComboFunction");

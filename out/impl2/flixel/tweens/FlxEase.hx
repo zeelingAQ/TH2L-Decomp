@@ -2,44 +2,6 @@ package flixel.tweens;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxEase {
-    // ---- 字段（成员表实证，37 个）----
-    public var linear:Dynamic;
-    public var quadIn:Dynamic;
-    public var quadOut:Dynamic;
-    public var quadInOut:Dynamic;
-    public var cubeIn:Dynamic;
-    public var cubeOut:Dynamic;
-    public var cubeInOut:Dynamic;
-    public var quartIn:Dynamic;
-    public var quartOut:Dynamic;
-    public var quartInOut:Dynamic;
-    public var quintIn:Dynamic;
-    public var quintOut:Dynamic;
-    public var quintInOut:Dynamic;
-    public var smoothStepIn:Dynamic;
-    public var smoothStepOut:Dynamic;
-    public var smoothStepInOut:Dynamic;
-    public var smootherStepIn:Dynamic;
-    public var smootherStepOut:Dynamic;
-    public var smootherStepInOut:Dynamic;
-    public var sineIn:Dynamic;
-    public var sineOut:Dynamic;
-    public var sineInOut:Dynamic;
-    public var bounceIn:Dynamic;
-    public var bounceOut:Dynamic;
-    public var bounceInOut:Dynamic;
-    public var circIn:Dynamic;
-    public var circOut:Dynamic;
-    public var circInOut:Dynamic;
-    public var expoIn:Dynamic;
-    public var expoOut:Dynamic;
-    public var expoInOut:Dynamic;
-    public var backIn:Dynamic;
-    public var backOut:Dynamic;
-    public var backInOut:Dynamic;
-    public var elasticIn:Dynamic;
-    public var elasticOut:Dynamic;
-    public var elasticInOut:Dynamic;
 
     public static inline function backIn(t:Float):Float
     	{

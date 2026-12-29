@@ -2,11 +2,8 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUIButton {
-    // ---- 字段（成员表实证，4 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var label:Dynamic;
-    public var update:Dynamic;
-    public var resize:Dynamic;
-    public var set_label:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO backend.ui.PsychUIButton.boot");

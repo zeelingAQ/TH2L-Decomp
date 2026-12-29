@@ -2,16 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class InteractiveObject {
-    // ---- 字段（成员表实证，9 个）----
-    public var requestSoftKeyboard:Dynamic;
-    public var __allowMouseFocus:Dynamic;
-    public var __getInteractive:Dynamic;
-    public var __hitTest:Dynamic;
-    public var __tabTest:Dynamic;
-    public var get_tabEnabled:Dynamic;
-    public var set_tabEnabled:Dynamic;
-    public var get_tabIndex:Dynamic;
-    public var set_tabIndex:Dynamic;
 
     public function __allowMouseFocus():Dynamic {
         throw new haxe.Exception("TODO openfl.display.InteractiveObject.__allowMouseFocus");

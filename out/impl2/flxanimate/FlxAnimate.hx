@@ -2,23 +2,8 @@ package flxanimate;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxAnimate {
-    // ---- 字段（成员表实证，16 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var showPivot:Dynamic;
-    public var loadAtlas:Dynamic;
-    public var loadSeparateAtlas:Dynamic;
-    public var draw:Dynamic;
-    public var parseElement:Dynamic;
-    public var renderLayer:Dynamic;
-    public var renderFilter:Dynamic;
-    public var setButtonFrames:Dynamic;
-    public var drawLimb:Dynamic;
-    public var limbOnScreen:Dynamic;
-    public var destroy:Dynamic;
-    public var updateAnimation:Dynamic;
-    public var setButtonPack:Dynamic;
-    public var set_showPivot:Dynamic;
-    public var setTheSettings:Dynamic;
-    public var atlasSetting:Dynamic;
 
     public function atlasSetting():Dynamic {
         throw new haxe.Exception("TODO flxanimate.FlxAnimate.atlasSetting");

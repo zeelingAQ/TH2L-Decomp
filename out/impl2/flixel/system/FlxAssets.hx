@@ -2,14 +2,6 @@ package flixel.system;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxAssets {
-    // ---- 字段（成员表实证，7 个）----
-    public var drawLogo:Dynamic;
-    public var getBitmapData:Dynamic;
-    public var getBitmapFromClass:Dynamic;
-    public var resolveBitmapData:Dynamic;
-    public var resolveKey:Dynamic;
-    public var getSound:Dynamic;
-    public var getVirtualInputFrames:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flixel.system.FlxAssets.boot");

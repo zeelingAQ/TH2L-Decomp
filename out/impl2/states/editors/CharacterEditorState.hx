@@ -2,35 +2,6 @@ package states.editors;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class CharacterEditorState {
-    // ---- 字段（成员表实证，28 个）----
-    public var create:Dynamic;
-    public var addHelpScreen:Dynamic;
-    public var addCharacter:Dynamic;
-    public var makeUIMenu:Dynamic;
-    public var addGhostUI:Dynamic;
-    public var addSettingsUI:Dynamic;
-    public var addAnimationsUI:Dynamic;
-    public var addCharacterUI:Dynamic;
-    public var addShadowUI:Dynamic;
-    public var reloadCharacterImage:Dynamic;
-    public var reloadCharacterOptions:Dynamic;
-    public var update:Dynamic;
-    public var loadBG:Dynamic;
-    public var updatePointerPos:Dynamic;
-    public var updateHealthBar:Dynamic;
-    public var updatePresence:Dynamic;
-    public var reloadAnimList:Dynamic;
-    public var updateText:Dynamic;
-    public var updateCharacterPositions:Dynamic;
-    public var predictCharacterIsNotPlayer:Dynamic;
-    public var addAnimation:Dynamic;
-    public var newAnim:Dynamic;
-    public var reloadCharacterDropDown:Dynamic;
-    public var reloadAnimationDropDown:Dynamic;
-    public var onSaveComplete:Dynamic;
-    public var onSaveCancel:Dynamic;
-    public var onSaveError:Dynamic;
-    public var saveCharacter:Dynamic;
 
     function addAnimation(anim:String, name:String, fps:Float, loop:Bool, indices:Array<Int>)
     	{

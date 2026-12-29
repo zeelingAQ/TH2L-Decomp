@@ -2,43 +2,6 @@ package flixel.input.gamepad;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxGamepadManager {
-    // ---- 字段（成员表实证，36 个）----
-    public var reset:Dynamic;
-    public var update:Dynamic;
-    public var onFocus:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var getByID:Dynamic;
-    public var removeByID:Dynamic;
-    public var createByID:Dynamic;
-    public var getActiveGamepadIDs:Dynamic;
-    public var getActiveGamepads:Dynamic;
-    public var getFirstActiveGamepadID:Dynamic;
-    public var getFirstActiveGamepad:Dynamic;
-    public var anyButton:Dynamic;
-    public var anyInput:Dynamic;
-    public var anyPressed:Dynamic;
-    public var anyJustPressed:Dynamic;
-    public var anyJustReleased:Dynamic;
-    public var anyHasState:Dynamic;
-    public var anyMovedXAxis:Dynamic;
-    public var anyMovedYAxis:Dynamic;
-    public var destroy:Dynamic;
-    public var reset:Dynamic;
-    public var onDeviceAdded:Dynamic;
-    public var onDeviceRemoved:Dynamic;
-    public var findGamepadIndex:Dynamic;
-    public var addGamepad:Dynamic;
-    public var getModelFromDeviceName:Dynamic;
-    public var removeGamepad:Dynamic;
-    public var update:Dynamic;
-    public var onFocus:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var get_numActiveGamepads:Dynamic;
-    public var reset:Dynamic;
-    public var update:Dynamic;
-    public var onFocus:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var destroy:Dynamic;
 
     function addGamepad(Device:GameInputDevice):Void
     	{

@@ -2,35 +2,6 @@ package lime.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Assets {
-    // ---- 字段（成员表实证，28 个）----
-    public var isLocal:Dynamic;
-    public var exists:Dynamic;
-    public var exists:Dynamic;
-    public var getAsset:Dynamic;
-    public var getAudioBuffer:Dynamic;
-    public var getBytes:Dynamic;
-    public var getFont:Dynamic;
-    public var getImage:Dynamic;
-    public var getLibrary:Dynamic;
-    public var getPath:Dynamic;
-    public var getText:Dynamic;
-    public var hasLibrary:Dynamic;
-    public var isLocal:Dynamic;
-    public var isValidAudio:Dynamic;
-    public var isValidImage:Dynamic;
-    public var list:Dynamic;
-    public var loadAsset:Dynamic;
-    public var loadAudioBuffer:Dynamic;
-    public var loadBytes:Dynamic;
-    public var loadFont:Dynamic;
-    public var loadImage:Dynamic;
-    public var loadLibrary:Dynamic;
-    public var loadText:Dynamic;
-    public var registerLibrary:Dynamic;
-    public var unloadLibrary:Dynamic;
-    public var __cacheBreak:Dynamic;
-    public var __libraryNotFound:Dynamic;
-    public var library_onChange:Dynamic;
 
     public function __cacheBreak():Dynamic {
         throw new haxe.Exception("TODO lime.utils.Assets.__cacheBreak");

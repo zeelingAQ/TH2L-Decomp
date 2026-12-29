@@ -2,32 +2,10 @@ package lime.media;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AudioSource {
-    // ---- 字段（成员表实证，25 个）----
-    public var dispose:Dynamic;
-    public var init:Dynamic;
-    public var play:Dynamic;
-    public var pause:Dynamic;
-    public var stop:Dynamic;
-    public var get_currentTime:Dynamic;
-    public var set_currentTime:Dynamic;
-    public var get_gain:Dynamic;
-    public var set_gain:Dynamic;
-    public var get_length:Dynamic;
-    public var set_length:Dynamic;
-    public var get_loops:Dynamic;
-    public var set_loops:Dynamic;
-    public var get_pitch:Dynamic;
-    public var set_pitch:Dynamic;
-    public var get_position:Dynamic;
-    public var set_position:Dynamic;
+    // ---- 字段（成员表实证，3 个）----
     public var length:Dynamic;
     public var loops:Dynamic;
     public var position:Dynamic;
-    public var dispose:Dynamic;
-    public var init:Dynamic;
-    public var play:Dynamic;
-    public var pause:Dynamic;
-    public var stop:Dynamic;
 
     public function dispose():Dynamic {
         throw new haxe.Exception("TODO lime.media.AudioSource.dispose");

@@ -2,20 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class CairoRenderer {
-    // ---- 字段（成员表实证，13 个）----
-    public var applyMatrix:Dynamic;
-    public var __clear:Dynamic;
-    public var __popMask:Dynamic;
-    public var __popMaskObject:Dynamic;
-    public var __popMaskRect:Dynamic;
-    public var __pushMask:Dynamic;
-    public var __pushMaskObject:Dynamic;
-    public var __pushMaskRect:Dynamic;
-    public var __render:Dynamic;
-    public var __renderDrawable:Dynamic;
-    public var __renderDrawableMask:Dynamic;
-    public var __setBlendMode:Dynamic;
-    public var __setBlendModeCairo:Dynamic;
 
     public function __clear():Dynamic {
         throw new haxe.Exception("TODO openfl.display.CairoRenderer.__clear");

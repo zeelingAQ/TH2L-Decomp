@@ -2,30 +2,9 @@ package backend.mobile;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class TouchInput {
-    // ---- 字段（成员表实证，23 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var debugMode:Dynamic;
     public var cursorIdleEnabled:Dynamic;
-    public var get_heldMask:Dynamic;
-    public var get_justPressedMask:Dynamic;
-    public var get_justReleasedMask:Dynamic;
-    public var addCustomButton:Dynamic;
-    public var removeCustomButton:Dynamic;
-    public var getCustomButton:Dynamic;
-    public var getButton:Dynamic;
-    public var hasButton:Dynamic;
-    public var registerButton:Dynamic;
-    public var unregisterButton:Dynamic;
-    public var isCustomButtonPressed:Dynamic;
-    public var isCustomButtonJustPressed:Dynamic;
-    public var isCustomButtonJustReleased:Dynamic;
-    public var update:Dynamic;
-    public var set_cursorIdleEnabled:Dynamic;
-    public var _updateCursorIdle:Dynamic;
-    public var _resolveGameplayMasks:Dynamic;
-    public var set_debugMode:Dynamic;
-    public var _updateDebug:Dynamic;
-    public var set_cameras:Dynamic;
-    public var destroy:Dynamic;
 
     public function _resolveGameplayMasks():Dynamic {
         throw new haxe.Exception("TODO backend.mobile.TouchInput._resolveGameplayMasks");

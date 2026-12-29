@@ -2,45 +2,9 @@ package openfl.geom;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Rectangle {
-    // ---- 字段（成员表实证，38 个）----
-    public var clone:Dynamic;
-    public var contains:Dynamic;
-    public var containsPoint:Dynamic;
-    public var containsRect:Dynamic;
-    public var copyFrom:Dynamic;
-    public var equals:Dynamic;
-    public var inflate:Dynamic;
-    public var inflatePoint:Dynamic;
-    public var intersection:Dynamic;
-    public var intersects:Dynamic;
-    public var isEmpty:Dynamic;
-    public var offset:Dynamic;
-    public var offsetPoint:Dynamic;
-    public var setEmpty:Dynamic;
-    public var setTo:Dynamic;
-    public var toString:Dynamic;
-    public var union:Dynamic;
-    public var __contract:Dynamic;
-    public var __expand:Dynamic;
-    public var __toLimeRectangle:Dynamic;
-    public var __transform:Dynamic;
-    public var get_bottom:Dynamic;
-    public var set_bottom:Dynamic;
-    public var get_bottomRight:Dynamic;
-    public var set_bottomRight:Dynamic;
-    public var get_left:Dynamic;
-    public var set_left:Dynamic;
-    public var get_right:Dynamic;
-    public var set_right:Dynamic;
-    public var get_size:Dynamic;
-    public var set_size:Dynamic;
-    public var get_top:Dynamic;
-    public var set_top:Dynamic;
-    public var get_topLeft:Dynamic;
-    public var set_topLeft:Dynamic;
+    // ---- 字段（成员表实证，2 个）----
     public var left:Dynamic;
     public var right:Dynamic;
-    public var toString:Dynamic;
 
     public function __contract():Dynamic {
         throw new haxe.Exception("TODO openfl.geom.Rectangle.__contract");

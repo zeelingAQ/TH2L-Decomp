@@ -2,16 +2,9 @@ package states.editors.content;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ChartingGridSprite {
-    // ---- 字段（成员表实证，9 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var rows:Dynamic;
     public var spacing:Dynamic;
-    public var loadGrid:Dynamic;
-    public var draw:Dynamic;
-    public var _drawStripes:Dynamic;
-    public var updateStripes:Dynamic;
-    public var set_rows:Dynamic;
-    public var set_spacing:Dynamic;
-    public var recalcHeight:Dynamic;
 
     function _drawStripes()
     	{

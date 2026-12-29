@@ -2,24 +2,6 @@ package flixel.addons.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxRuntimeShader {
-    // ---- 字段（成员表实证，17 个）----
-    public var setFloat:Dynamic;
-    public var getFloat:Dynamic;
-    public var setFloatArray:Dynamic;
-    public var getFloatArray:Dynamic;
-    public var setInt:Dynamic;
-    public var getInt:Dynamic;
-    public var setIntArray:Dynamic;
-    public var getIntArray:Dynamic;
-    public var setBool:Dynamic;
-    public var getBool:Dynamic;
-    public var setBoolArray:Dynamic;
-    public var getBoolArray:Dynamic;
-    public var setSampler2D:Dynamic;
-    public var getSampler2D:Dynamic;
-    public var __processGLData:Dynamic;
-    public var set_glFragmentSource:Dynamic;
-    public var set_glVertexSource:Dynamic;
 
     public function __processGLData():Dynamic {
         throw new haxe.Exception("TODO flixel.addons.display.FlxRuntimeShader.__processGLData");

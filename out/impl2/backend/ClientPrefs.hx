@@ -2,15 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ClientPrefs {
-    // ---- 字段（成员表实证，8 个）----
-    public var resetKeys:Dynamic;
-    public var clearInvalidKeys:Dynamic;
-    public var loadDefaultKeys:Dynamic;
-    public var saveSettings:Dynamic;
-    public var loadPrefs:Dynamic;
-    public var getGameplaySetting:Dynamic;
-    public var reloadVolumeKeys:Dynamic;
-    public var toggleVolumeKeys:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO backend.ClientPrefs.boot");

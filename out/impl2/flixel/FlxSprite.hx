@@ -2,7 +2,7 @@ package flixel;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxSprite {
-    // ---- 字段（成员表实证，78 个）----
+    // ---- 字段（成员表实证，12 个）----
     public var alpha:Dynamic;
     public var color:Dynamic;
     public var useFramePixels:Dynamic;
@@ -10,77 +10,11 @@ class FlxSprite {
     public var frame:Dynamic;
     public var frames:Dynamic;
     public var graphic:Dynamic;
-    public var alpha:Dynamic;
     public var facing:Dynamic;
     public var flipX:Dynamic;
     public var flipY:Dynamic;
     public var blend:Dynamic;
-    public var color:Dynamic;
     public var clipRect:Dynamic;
-    public var initVars:Dynamic;
-    public var destroy:Dynamic;
-    public var clone:Dynamic;
-    public var loadGraphicFromSprite:Dynamic;
-    public var loadGraphic:Dynamic;
-    public var loadRotatedGraphic:Dynamic;
-    public var loadRotatedFrame:Dynamic;
-    public var makeGraphic:Dynamic;
-    public var graphicLoaded:Dynamic;
-    public var resetSize:Dynamic;
-    public var resetFrameSize:Dynamic;
-    public var resetSizeFromFrame:Dynamic;
-    public var resetFrame:Dynamic;
-    public var setGraphicSize:Dynamic;
-    public var updateHitbox:Dynamic;
-    public var resetHelpers:Dynamic;
-    public var update:Dynamic;
-    public var updateAnimation:Dynamic;
-    public var checkEmptyFrame:Dynamic;
-    public var draw:Dynamic;
-    public var drawSimple:Dynamic;
-    public var drawComplex:Dynamic;
-    public var stamp:Dynamic;
-    public var drawFrame:Dynamic;
-    public var centerOffsets:Dynamic;
-    public var centerOrigin:Dynamic;
-    public var replaceColor:Dynamic;
-    public var setColorTransform:Dynamic;
-    public var updateColorTransform:Dynamic;
-    public var pixelsOverlapPoint:Dynamic;
-    public var getPixelAt:Dynamic;
-    public var getPixelAtScreen:Dynamic;
-    public var transformWorldToPixels:Dynamic;
-    public var transformWorldToPixelsSimple:Dynamic;
-    public var transformScreenToPixels:Dynamic;
-    public var calcFrame:Dynamic;
-    public var updateFramePixels:Dynamic;
-    public var getGraphicMidpoint:Dynamic;
-    public var isOnScreen:Dynamic;
-    public var isSimpleRender:Dynamic;
-    public var isSimpleRenderBlit:Dynamic;
-    public var getRotatedBounds:Dynamic;
-    public var getScreenBounds:Dynamic;
-    public var setFacingFlip:Dynamic;
-    public var setFrames:Dynamic;
-    public var get_pixels:Dynamic;
-    public var set_pixels:Dynamic;
-    public var set_frame:Dynamic;
-    public var set_facing:Dynamic;
-    public var set_alpha:Dynamic;
-    public var set_color:Dynamic;
-    public var set_angle:Dynamic;
-    public var updateTrig:Dynamic;
-    public var set_blend:Dynamic;
-    public var set_graphic:Dynamic;
-    public var set_clipRect:Dynamic;
-    public var set_frames:Dynamic;
-    public var get_numFrames:Dynamic;
-    public var set_flipX:Dynamic;
-    public var set_flipY:Dynamic;
-    public var set_antialiasing:Dynamic;
-    public var set_useFramePixels:Dynamic;
-    public var checkFlipX:Dynamic;
-    public var checkFlipY:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flixel.FlxSprite.boot");

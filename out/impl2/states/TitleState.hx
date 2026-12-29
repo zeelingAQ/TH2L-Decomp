@@ -2,18 +2,6 @@ package states;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class TitleState {
-    // ---- 字段（成员表实证，11 个）----
-    public var create:Dynamic;
-    public var startIntro:Dynamic;
-    public var loadJsonData:Dynamic;
-    public var easterEggData:Dynamic;
-    public var getIntroTextShit:Dynamic;
-    public var update:Dynamic;
-    public var createCoolText:Dynamic;
-    public var addMoreText:Dynamic;
-    public var deleteCoolText:Dynamic;
-    public var beatHit:Dynamic;
-    public var skipIntro:Dynamic;
 
     function addMoreText(text:String, ?offset:Float = 0)
     	{

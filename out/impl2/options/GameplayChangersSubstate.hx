@@ -2,15 +2,6 @@ package options;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class GameplayChangersSubstate {
-    // ---- 字段（成员表实证，8 个）----
-    public var get_curOption:Dynamic;
-    public var getOptions:Dynamic;
-    public var getOptionByName:Dynamic;
-    public var update:Dynamic;
-    public var updateTextFrom:Dynamic;
-    public var clearHold:Dynamic;
-    public var changeSelection:Dynamic;
-    public var reloadCheckboxes:Dynamic;
 
     function changeSelection(change:Int = 0)
     	{

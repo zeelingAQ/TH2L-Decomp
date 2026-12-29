@@ -2,38 +2,6 @@ package states.loading;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class LoadingState {
-    // ---- 字段（成员表实证，31 个）----
-    public var create:Dynamic;
-    public var update:Dynamic;
-    public var onLoad:Dynamic;
-    public var loadPreloadList:Dynamic;
-    public var loadCoolListFile:Dynamic;
-    public var loadAndSwitchState:Dynamic;
-    public var loadNextDirectory:Dynamic;
-    public var getNextState:Dynamic;
-    public var prepareToChartEditor:Dynamic;
-    public var prepareToSong:Dynamic;
-    public var _reset:Dynamic;
-    public var _parsePreloadJson:Dynamic;
-    public var _queueAssetByPrefix:Dynamic;
-    public var _queueImage:Dynamic;
-    public var _queueSound:Dynamic;
-    public var _queueMusic:Dynamic;
-    public var _queueSong:Dynamic;
-    public var _queueVideo:Dynamic;
-    public var _queueEvent:Dynamic;
-    public var _queueCharacter:Dynamic;
-    public var _queueScriptsAndCharts:Dynamic;
-    public var _loadImage:Dynamic;
-    public var _loadSound:Dynamic;
-    public var _loadVideo:Dynamic;
-    public var _loadEvent:Dynamic;
-    public var _loadScriptContent:Dynamic;
-    public var isLuaBytecode:Dynamic;
-    public var _ensureLuaBytecodeEmbedded:Dynamic;
-    public var _closeBytecodeCompiler:Dynamic;
-    public var _runScriptsAndCharts:Dynamic;
-    public var _loadFileByExt:Dynamic;
 
     public function _closeBytecodeCompiler():Dynamic {
         throw new haxe.Exception("TODO states.loading.LoadingState._closeBytecodeCompiler");

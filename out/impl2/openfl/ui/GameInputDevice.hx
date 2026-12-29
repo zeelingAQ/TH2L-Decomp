@@ -2,14 +2,6 @@ package openfl.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class GameInputDevice {
-    // ---- 字段（成员表实证，7 个）----
-    public var getCachedSamples:Dynamic;
-    public var getControlAt:Dynamic;
-    public var startCachingSamples:Dynamic;
-    public var stopCachingSamples:Dynamic;
-    public var get_numControls:Dynamic;
-    public var set_gamepad:Dynamic;
-    public var rumble:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO openfl.ui.GameInputDevice.boot");

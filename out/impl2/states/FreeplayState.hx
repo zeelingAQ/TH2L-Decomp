@@ -2,19 +2,6 @@ package states;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FreeplayState {
-    // ---- 字段（成员表实证，12 个）----
-    public var create:Dynamic;
-    public var closeSubState:Dynamic;
-    public var addSong:Dynamic;
-    public var weekIsLocked:Dynamic;
-    public var update:Dynamic;
-    public var getVocalFromCharacter:Dynamic;
-    public var changeDiff:Dynamic;
-    public var changeSelection:Dynamic;
-    public var _updateSongLastDifficulty:Dynamic;
-    public var positionHighscore:Dynamic;
-    public var updateTexts:Dynamic;
-    public var destroy:Dynamic;
 
     inline private function _updateSongLastDifficulty()
     		songs[curSelected].lastDifficulty = Difficulty.getString(curDifficulty, false);

@@ -2,20 +2,11 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Bar {
-    // ---- 字段（成员表实证，13 个）----
+    // ---- 字段（成员表实证，4 个）----
     public var percent:Dynamic;
     public var leftToRight:Dynamic;
     public var barWidth:Dynamic;
     public var barHeight:Dynamic;
-    public var update:Dynamic;
-    public var setBounds:Dynamic;
-    public var setColors:Dynamic;
-    public var updateBar:Dynamic;
-    public var regenerateClips:Dynamic;
-    public var set_percent:Dynamic;
-    public var set_leftToRight:Dynamic;
-    public var set_barWidth:Dynamic;
-    public var set_barHeight:Dynamic;
 
     public function new(x:Float, y:Float, image:String = 'healthBar', valueFunction:Void->Float = null, boundX:Float = 0, boundY:Float = 1)
     	{

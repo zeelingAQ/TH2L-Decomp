@@ -2,24 +2,8 @@ package flixel.system.debug.completion;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class CompletionList {
-    // ---- 字段（成员表实证，17 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var filter:Dynamic;
-    public var show:Dynamic;
-    public var setY:Dynamic;
-    public var close:Dynamic;
-    public var createPopupEntries:Dynamic;
-    public var createScrollBar:Dynamic;
-    public var onKeyDown:Dynamic;
-    public var updateIndices:Dynamic;
-    public var bound:Dynamic;
-    public var updateEntries:Dynamic;
-    public var updateLabels:Dynamic;
-    public var updateSelectedItem:Dynamic;
-    public var setItems:Dynamic;
-    public var filterItems:Dynamic;
-    public var sortItems:Dynamic;
-    public var startsWithExt:Dynamic;
-    public var set_filter:Dynamic;
 
     function bound(index:Int)
     	{

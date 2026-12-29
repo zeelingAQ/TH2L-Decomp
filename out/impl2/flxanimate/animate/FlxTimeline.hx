@@ -2,20 +2,9 @@ package flxanimate.animate;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxTimeline {
-    // ---- 字段（成员表实证，13 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var length:Dynamic;
     public var totalFrames:Dynamic;
-    public var getListNames:Dynamic;
-    public var getList:Dynamic;
-    public var get:Dynamic;
-    public var hide:Dynamic;
-    public var show:Dynamic;
-    public var add:Dynamic;
-    public var remove:Dynamic;
-    public var updateRender:Dynamic;
-    public var get_length:Dynamic;
-    public var get_totalFrames:Dynamic;
-    public var destroy:Dynamic;
 
     public function add():Dynamic {
         throw new haxe.Exception("TODO flxanimate.animate.FlxTimeline.add");

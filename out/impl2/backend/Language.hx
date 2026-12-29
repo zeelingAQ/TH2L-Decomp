@@ -2,23 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Language {
-    // ---- 字段（成员表实证，16 个）----
-    public var readText:Dynamic;
-    public var loadCSV:Dynamic;
-    public var get:Dynamic;
-    public var exists:Dynamic;
-    public var getAvailableLanguages:Dynamic;
-    public var clear:Dynamic;
-    public var reloadPhrases:Dynamic;
-    public var loadFromGameLanguageFile:Dynamic;
-    public var getPhrase:Dynamic;
-    public var getFileTranslation:Dynamic;
-    public var detectDelimiter:Dynamic;
-    public var parseCSVLine:Dynamic;
-    public var resolveCSVPath:Dynamic;
-    public var getCSVTable:Dynamic;
-    public var normalizeLangCode:Dynamic;
-    public var stripUtfBom:Dynamic;
 
     public static function addLuaCallbacks(lua:State) {
     		Lua_helper.add_callback(lua, "getTranslationPhrase", function(key:String, ?defaultPhrase:String, ?values:Array<Dynamic> = null) {

@@ -2,15 +2,6 @@ package lime.media;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AudioBuffer {
-    // ---- 字段（成员表实证，8 个）----
-    public var fromBase64:Dynamic;
-    public var fromBytes:Dynamic;
-    public var fromFile:Dynamic;
-    public var fromFiles:Dynamic;
-    public var fromVorbisFile:Dynamic;
-    public var loadFromFile:Dynamic;
-    public var loadFromFiles:Dynamic;
-    public var __getCodec:Dynamic;
 
     private static function __getCodec(bytes:Bytes):String
     	{

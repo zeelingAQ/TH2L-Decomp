@@ -2,28 +2,8 @@ package flixel.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxRandom {
-    // ---- 字段（成员表实证，21 个）----
-    public var getObject_Array_String:Dynamic;
-    public var getObject_flixel_group_FlxTypedGroup_T:Dynamic;
-    public var getObject_flixel_sound_FlxSound:Dynamic;
+    // ---- 字段（成员表实证，1 个）----
     public var initialSeed:Dynamic;
-    public var resetInitialSeed:Dynamic;
-    public var int:Dynamic;
-    public var float:Dynamic;
-    public var floatNormal:Dynamic;
-    public var bool:Dynamic;
-    public var sign:Dynamic;
-    public var weightedPick:Dynamic;
-    public var color:Dynamic;
-    public var generate:Dynamic;
-    public var set_initialSeed:Dynamic;
-    public var get_currentSeed:Dynamic;
-    public var set_currentSeed:Dynamic;
-    public var bool:Dynamic;
-    public var float:Dynamic;
-    public var int:Dynamic;
-    public var int:Dynamic;
-    public var bool:Dynamic;
 
     public inline function bool(Chance:Float = 50):Bool
     	{

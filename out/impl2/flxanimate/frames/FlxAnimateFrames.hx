@@ -2,19 +2,6 @@ package flxanimate.frames;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxAnimateFrames {
-    // ---- 字段（成员表实证，12 个）----
-    public var fromTextureAtlas:Dynamic;
-    public var fromSpriteMap:Dynamic;
-    public var fromSparrow:Dynamic;
-    public var fromSparrowDirect:Dynamic;
-    public var fromJson:Dynamic;
-    public var fromSequence:Dynamic;
-    public var fromEdgeAnimate:Dynamic;
-    public var fromStarling:Dynamic;
-    public var fromCocos2D:Dynamic;
-    public var fromEaselJS:Dynamic;
-    public var sliceFrame:Dynamic;
-    public var findImage:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flxanimate.frames.FlxAnimateFrames.boot");

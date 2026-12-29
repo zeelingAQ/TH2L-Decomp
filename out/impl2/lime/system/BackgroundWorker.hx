@@ -2,14 +2,6 @@ package lime.system;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class BackgroundWorker {
-    // ---- 字段（成员表实证，7 个）----
-    public var cancel:Dynamic;
-    public var run:Dynamic;
-    public var sendComplete:Dynamic;
-    public var sendError:Dynamic;
-    public var sendProgress:Dynamic;
-    public var __doWork:Dynamic;
-    public var __update:Dynamic;
 
     public function __doWork():Dynamic {
         throw new haxe.Exception("TODO lime.system.BackgroundWorker.__doWork");

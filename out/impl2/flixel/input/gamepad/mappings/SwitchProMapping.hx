@@ -2,37 +2,6 @@ package flixel.input.gamepad.mappings;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class SwitchProMapping {
-    // ---- 字段（成员表实证，30 个）----
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var getInputLabel:Dynamic;
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var getInputLabel:Dynamic;
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var getInputLabel:Dynamic;
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var getInputLabel:Dynamic;
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var getInputLabel:Dynamic;
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var getInputLabel:Dynamic;
 
     override function getID(rawID:SwitchProID):FlxGamepadInputID
     	{

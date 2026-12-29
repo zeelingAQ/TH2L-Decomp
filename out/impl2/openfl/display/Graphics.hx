@@ -2,67 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Graphics {
-    // ---- 字段（成员表实证，60 个）----
-    public var beginBitmapFill:Dynamic;
-    public var beginFill:Dynamic;
-    public var beginGradientFill:Dynamic;
-    public var beginShaderFill:Dynamic;
-    public var clear:Dynamic;
-    public var cubicCurveTo:Dynamic;
-    public var curveTo:Dynamic;
-    public var drawCircle:Dynamic;
-    public var drawEllipse:Dynamic;
-    public var drawQuads:Dynamic;
-    public var drawRect:Dynamic;
-    public var drawRoundRect:Dynamic;
-    public var drawTriangles:Dynamic;
-    public var endFill:Dynamic;
-    public var lineBitmapStyle:Dynamic;
-    public var lineGradientStyle:Dynamic;
-    public var lineStyle:Dynamic;
-    public var lineTo:Dynamic;
-    public var moveTo:Dynamic;
-    public var overrideBlendMode:Dynamic;
-    public var __dirty:Dynamic;
-    public var beginBitmapFill:Dynamic;
-    public var beginFill:Dynamic;
-    public var beginGradientFill:Dynamic;
-    public var beginShaderFill:Dynamic;
-    public var clear:Dynamic;
-    public var copyFrom:Dynamic;
-    public var cubicCurveTo:Dynamic;
-    public var curveTo:Dynamic;
-    public var drawCircle:Dynamic;
-    public var drawEllipse:Dynamic;
-    public var drawGraphicsData:Dynamic;
-    public var drawPath:Dynamic;
-    public var drawQuads:Dynamic;
-    public var drawRect:Dynamic;
-    public var drawRoundRect:Dynamic;
-    public var drawRoundRectComplex:Dynamic;
-    public var drawTriangles:Dynamic;
-    public var endFill:Dynamic;
-    public var lineBitmapStyle:Dynamic;
-    public var lineGradientStyle:Dynamic;
-    public var lineStyle:Dynamic;
-    public var lineTo:Dynamic;
-    public var moveTo:Dynamic;
-    public var overrideBlendMode:Dynamic;
-    public var readGraphicsData:Dynamic;
-    public var __calculateBezierCubicPoint:Dynamic;
-    public var __calculateBezierQuadPoint:Dynamic;
-    public var __cleanup:Dynamic;
-    public var __getBounds:Dynamic;
-    public var __hitTest:Dynamic;
-    public var __findExtrema:Dynamic;
-    public var __inflateBounds:Dynamic;
-    public var __readGraphicsData:Dynamic;
-    public var __update:Dynamic;
-    public var set___dirty:Dynamic;
-    public var drawRoundRect:Dynamic;
-    public var endFill:Dynamic;
-    public var drawRoundRect:Dynamic;
-    public var endFill:Dynamic;
 
     public function __calculateBezierCubicPoint():Dynamic {
         throw new haxe.Exception("TODO openfl.display.Graphics.__calculateBezierCubicPoint");

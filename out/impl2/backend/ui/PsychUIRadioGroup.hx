@@ -2,7 +2,7 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUIRadioGroup {
-    // ---- 字段（成员表实证，23 个）----
+    // ---- 字段（成员表实证，8 个）----
     public var labels:Dynamic;
     public var space:Dynamic;
     public var textWidth:Dynamic;
@@ -10,22 +10,7 @@ class PsychUIRadioGroup {
     public var stackHorizontal:Dynamic;
     public var checked:Dynamic;
     public var checkedRadio:Dynamic;
-    public var update:Dynamic;
-    public var draw:Dynamic;
-    public var destroy:Dynamic;
     public var curScroll:Dynamic;
-    public var set_curScroll:Dynamic;
-    public var set_stackHorizontal:Dynamic;
-    public var set_checked:Dynamic;
-    public var set_labels:Dynamic;
-    public var set_checkedRadio:Dynamic;
-    public var set_space:Dynamic;
-    public var set_textWidth:Dynamic;
-    public var set_maxItems:Dynamic;
-    public var updateRadioItems:Dynamic;
-    public var set_cameras:Dynamic;
-    public var set_camera:Dynamic;
-    public var _addNewRadio:Dynamic;
 
     function _addNewRadio()
     	{

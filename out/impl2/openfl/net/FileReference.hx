@@ -2,40 +2,13 @@ package openfl.net;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FileReference {
-    // ---- 字段（成员表实证，33 个）----
-    public var cancel:Dynamic;
-    public var load:Dynamic;
+    // ---- 字段（成员表实证，6 个）----
     public var creationDate:Dynamic;
     public var modificationDate:Dynamic;
     public var name:Dynamic;
     public var size:Dynamic;
     public var type:Dynamic;
     public var extension:Dynamic;
-    public var browse:Dynamic;
-    public var cancel:Dynamic;
-    public var download:Dynamic;
-    public var load:Dynamic;
-    public var save:Dynamic;
-    public var upload:Dynamic;
-    public var openFileDialog_onCancel:Dynamic;
-    public var openFileDialog_onComplete:Dynamic;
-    public var openFileDialog_onSelect:Dynamic;
-    public var saveFileDialog_onCancel:Dynamic;
-    public var saveFileDialog_onSave:Dynamic;
-    public var saveFileDialog_onSelect:Dynamic;
-    public var urlLoader_download_onComplete:Dynamic;
-    public var urlLoader_upload_onHttpResponseStatus:Dynamic;
-    public var urlLoader_upload_onHttpStatus:Dynamic;
-    public var urlLoader_upload_onComplete:Dynamic;
-    public var urlLoader_onIOError:Dynamic;
-    public var urlLoader_onProgress:Dynamic;
-    public var urlLoader_onOpen:Dynamic;
-    public var get_creationDate:Dynamic;
-    public var get_modificationDate:Dynamic;
-    public var get_name:Dynamic;
-    public var get_size:Dynamic;
-    public var get_type:Dynamic;
-    public var get_extension:Dynamic;
 
     public function browse():Dynamic {
         throw new haxe.Exception("TODO openfl.net.FileReference.browse");

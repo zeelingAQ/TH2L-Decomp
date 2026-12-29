@@ -2,58 +2,6 @@ package flixel.input.mouse;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxMouseEventManager {
-    // ---- 字段（成员表实证，51 个）----
-    public var add:Dynamic;
-    public var remove:Dynamic;
-    public var removeAll:Dynamic;
-    public var destroy:Dynamic;
-    public var add:Dynamic;
-    public var remove:Dynamic;
-    public var removeAll:Dynamic;
-    public var destroy:Dynamic;
-    public var destroy:Dynamic;
-    public var update:Dynamic;
-    public var addEvent:Dynamic;
-    public var add:Dynamic;
-    public var remove:Dynamic;
-    public var removeAll:Dynamic;
-    public var reorder:Dynamic;
-    public var setMouseDownCallback:Dynamic;
-    public var setMouseUpCallback:Dynamic;
-    public var setMouseClickCallback:Dynamic;
-    public var setMouseDoubleClickCallback:Dynamic;
-    public var setMouseOverCallback:Dynamic;
-    public var setMouseOutCallback:Dynamic;
-    public var setMouseMoveCallback:Dynamic;
-    public var setMouseWheelCallback:Dynamic;
-    public var setObjectMouseEnabled:Dynamic;
-    public var isObjectMouseEnabled:Dynamic;
-    public var setObjectMouseChildren:Dynamic;
-    public var isObjectMouseChildren:Dynamic;
-    public var setObjectMouseButtons:Dynamic;
-    public var traverseFlxGroup:Dynamic;
-    public var get:Dynamic;
-    public var sortByMouseChildren:Dynamic;
-    public var clearRegistry:Dynamic;
-    public var checkOverlap:Dynamic;
-    public var checkOverlapWithPoint:Dynamic;
-    public var add:Dynamic;
-    public var remove:Dynamic;
-    public var removeAll:Dynamic;
-    public var reorder:Dynamic;
-    public var setMouseDownCallback:Dynamic;
-    public var setMouseUpCallback:Dynamic;
-    public var setMouseClickCallback:Dynamic;
-    public var setMouseDoubleClickCallback:Dynamic;
-    public var setMouseOverCallback:Dynamic;
-    public var setMouseOutCallback:Dynamic;
-    public var setMouseMoveCallback:Dynamic;
-    public var setMouseWheelCallback:Dynamic;
-    public var setObjectMouseEnabled:Dynamic;
-    public var isObjectMouseEnabled:Dynamic;
-    public var setObjectMouseChildren:Dynamic;
-    public var isObjectMouseChildren:Dynamic;
-    public var setObjectMouseButtons:Dynamic;
 
     public function add():Dynamic {
         throw new haxe.Exception("TODO flixel.input.mouse.FlxMouseEventManager.add");

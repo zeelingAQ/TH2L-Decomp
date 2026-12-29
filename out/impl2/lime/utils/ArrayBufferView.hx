@@ -2,25 +2,6 @@ package lime.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ArrayBufferView {
-    // ---- 字段（成员表实证，18 个）----
-    public var subarray_lime_utils_Int16Array:Dynamic;
-    public var subarray_lime_utils_Float64Array:Dynamic;
-    public var subarray_lime_utils_Int8Array:Dynamic;
-    public var subarray_lime_utils_UInt8ClampedArray:Dynamic;
-    public var subarray_lime_utils_UInt16Array:Dynamic;
-    public var subarray_lime_utils_UInt8Array:Dynamic;
-    public var subarray_lime_utils_UInt32Array:Dynamic;
-    public var subarray_lime_utils_Int32Array:Dynamic;
-    public var subarray_lime_utils_Float32Array:Dynamic;
-    public var initTypedArray:Dynamic;
-    public var initBuffer:Dynamic;
-    public var initArray:Dynamic;
-    public var set:Dynamic;
-    public var cloneBuffer:Dynamic;
-    public var bytesForType:Dynamic;
-    public var toString:Dynamic;
-    public var toByteLength:Dynamic;
-    public var copyFromArray:Dynamic;
 
     function bytesForType(type:TypedArrayType):Int
     	{

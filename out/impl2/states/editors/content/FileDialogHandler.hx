@@ -2,18 +2,6 @@ package states.editors.content;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FileDialogHandler {
-    // ---- 字段（成员表实证，11 个）----
-    public var save:Dynamic;
-    public var open:Dynamic;
-    public var openDirectory:Dynamic;
-    public var onSaveComplete:Dynamic;
-    public var onLoadComplete:Dynamic;
-    public var onLoadDirectoryComplete:Dynamic;
-    public var onCancelFn:Dynamic;
-    public var onErrorFn:Dynamic;
-    public var _startUp:Dynamic;
-    public var removeEvents:Dynamic;
-    public var destroy:Dynamic;
 
     function _startUp(onComplete:Void->Void, onCancel:Void->Void, onError:Void->Void)
     	{

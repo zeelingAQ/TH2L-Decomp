@@ -2,43 +2,6 @@ package openfl.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Assets {
-    // ---- 字段（成员表实证，36 个）----
-    public var addEventListener:Dynamic;
-    public var removeEventListener:Dynamic;
-    public var addEventListener:Dynamic;
-    public var dispatchEvent:Dynamic;
-    public var exists:Dynamic;
-    public var getBitmapData:Dynamic;
-    public var getBytes:Dynamic;
-    public var getFont:Dynamic;
-    public var getLibrary:Dynamic;
-    public var getMovieClip:Dynamic;
-    public var getMusic:Dynamic;
-    public var getPath:Dynamic;
-    public var getSound:Dynamic;
-    public var getText:Dynamic;
-    public var hasEventListener:Dynamic;
-    public var hasLibrary:Dynamic;
-    public var initBinding:Dynamic;
-    public var isLocal:Dynamic;
-    public var isValidBitmapData:Dynamic;
-    public var isValidSound:Dynamic;
-    public var list:Dynamic;
-    public var loadBitmapData:Dynamic;
-    public var loadBytes:Dynamic;
-    public var loadFont:Dynamic;
-    public var loadLibrary:Dynamic;
-    public var loadMusic:Dynamic;
-    public var loadMovieClip:Dynamic;
-    public var loadSound:Dynamic;
-    public var loadText:Dynamic;
-    public var registerBinding:Dynamic;
-    public var registerLibrary:Dynamic;
-    public var removeEventListener:Dynamic;
-    public var resolveClass:Dynamic;
-    public var resolveEnum:Dynamic;
-    public var unloadLibrary:Dynamic;
-    public var unregisterBinding:Dynamic;
 
     public function addEventListener():Dynamic {
         throw new haxe.Exception("TODO openfl.utils.Assets.addEventListener");

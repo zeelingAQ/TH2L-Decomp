@@ -2,13 +2,6 @@ package flixel.util;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxGradient {
-    // ---- 字段（成员表实证，6 个）----
-    public var createGradientMatrix:Dynamic;
-    public var createGradientArray:Dynamic;
-    public var createGradientFlxSprite:Dynamic;
-    public var createGradientBitmapData:Dynamic;
-    public var overlayGradientOnFlxSprite:Dynamic;
-    public var overlayGradientOnBitmapData:Dynamic;
 
     public static function createGradientArray(width:Int, height:Int, colors:Array<FlxColor>, chunkSize:UInt = 1, rotation:Int = 90,
     			interpolate:Bool = true):Array<FlxColor>

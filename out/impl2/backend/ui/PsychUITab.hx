@@ -2,18 +2,8 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUITab {
-    // ---- 字段（成员表实证，11 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var name:Dynamic;
-    public var destroy:Dynamic;
-    public var name:Dynamic;
-    public var draw:Dynamic;
-    public var destroy:Dynamic;
-    public var updateMenu:Dynamic;
-    public var drawMenu:Dynamic;
-    public var resize:Dynamic;
-    public var set_name:Dynamic;
-    public var set_cameras:Dynamic;
-    public var set_camera:Dynamic;
 
     override function destroy()
     	{

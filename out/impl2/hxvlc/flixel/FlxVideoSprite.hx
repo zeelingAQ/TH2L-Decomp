@@ -2,26 +2,8 @@ package hxvlc.flixel;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxVideoSprite {
-    // ---- 字段（成员表实证，19 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var volumeAdjust:Dynamic;
-    public var load:Dynamic;
-    public var loadFromSubItem:Dynamic;
-    public var parseWithOptions:Dynamic;
-    public var parseStop:Dynamic;
-    public var play:Dynamic;
-    public var stop:Dynamic;
-    public var pause:Dynamic;
-    public var resume:Dynamic;
-    public var togglePaused:Dynamic;
-    public var destroy:Dynamic;
-    public var kill:Dynamic;
-    public var revive:Dynamic;
-    public var onFocusGained:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var onVolumeUpdate:Dynamic;
-    public var onVolumeChange:Dynamic;
-    public var set_antialiasing:Dynamic;
-    public var set_volumeAdjust:Dynamic;
 
     public function destroy():Dynamic {
         throw new haxe.Exception("TODO hxvlc.flixel.FlxVideoSprite.destroy");

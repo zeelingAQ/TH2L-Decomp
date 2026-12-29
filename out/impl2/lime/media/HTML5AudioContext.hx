@@ -2,42 +2,6 @@ package lime.media;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class HTML5AudioContext {
-    // ---- 字段（成员表实证，35 个）----
-    public var canPlayType:Dynamic;
-    public var createBuffer:Dynamic;
-    public var getAutoplay:Dynamic;
-    public var getBuffered:Dynamic;
-    public var getCurrentSrc:Dynamic;
-    public var getCurrentTime:Dynamic;
-    public var getDefaultPlaybackRate:Dynamic;
-    public var getDuration:Dynamic;
-    public var getEnded:Dynamic;
-    public var getError:Dynamic;
-    public var getLoop:Dynamic;
-    public var getMuted:Dynamic;
-    public var getNetworkState:Dynamic;
-    public var getPaused:Dynamic;
-    public var getPlaybackRate:Dynamic;
-    public var getPlayed:Dynamic;
-    public var getPreload:Dynamic;
-    public var getReadyState:Dynamic;
-    public var getSeekable:Dynamic;
-    public var getSeeking:Dynamic;
-    public var getSrc:Dynamic;
-    public var getStartTime:Dynamic;
-    public var getVolume:Dynamic;
-    public var load:Dynamic;
-    public var pause:Dynamic;
-    public var play:Dynamic;
-    public var setAutoplay:Dynamic;
-    public var setCurrentTime:Dynamic;
-    public var setDefaultPlaybackRate:Dynamic;
-    public var setLoop:Dynamic;
-    public var setMuted:Dynamic;
-    public var setPlaybackRate:Dynamic;
-    public var setPreload:Dynamic;
-    public var setSrc:Dynamic;
-    public var setVolume:Dynamic;
 
     public function canPlayType(buffer:AudioBuffer, type:String):String
     	{

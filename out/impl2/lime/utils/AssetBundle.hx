@@ -2,12 +2,6 @@ package lime.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AssetBundle {
-    // ---- 字段（成员表实证，5 个）----
-    public var fromBytes:Dynamic;
-    public var fromFile:Dynamic;
-    public var loadFromBytes:Dynamic;
-    public var loadFromFile:Dynamic;
-    public var __extractBundle:Dynamic;
 
     public function __extractBundle():Dynamic {
         throw new haxe.Exception("TODO lime.utils.AssetBundle.__extractBundle");

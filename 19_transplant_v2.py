@@ -65,7 +65,9 @@ for l in open('out/class_members.tsv',encoding='utf-8'):
     if len(p)>=3 and p[2]: members[p[0]]=p[2].split(',')
 def is_field(c,m):
     ms=methods.get(c,set())
-    return m in ms or ('get_'+m) in ms or ('set_'+m) in ms
+    if not m or not m[0].islower(): return False          # 大写开头=常量/枚举，不算字段
+    if ('get_'+m) in ms or ('set_'+m) in ms: return True   # 有访问器 → 属性
+    return False                                          # 否则只认真正带 get/set 的
 os.makedirs('out/impl2',exist_ok=True)
 rows=[];hit=0;miss=0;files=0
 for c,mset in methods.items():
@@ -73,7 +75,9 @@ for c,mset in methods.items():
     pool={}
     if c in full: pool.update(full[c])
     pool.update(index.get(short,{}))
-    fs=[m for m in members.get(c,[]) if is_field(c,m)]
+    seen=set(); fs=[]
+    for m in members.get(c,[]):
+        if is_field(c,m) and m not in seen: seen.add(m); fs.append(m)
     ms=order.get(c) or sorted(mset)
     pkg,name=(c.rsplit('.',1) if '.' in c else ('',c))
     d='out/impl2/'+pkg.replace('.','/') if pkg else 'out/impl2'

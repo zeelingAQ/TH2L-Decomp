@@ -2,15 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Camera {
-    // ---- 字段（成员表实证，8 个）----
-    public var tag:Dynamic;
-    public var destroy:Dynamic;
-    public var toString:Dynamic;
-    public var get:Dynamic;
-    public var clearAll:Dynamic;
-    public var getName:Dynamic;
-    public var applyShaderToCameras:Dynamic;
-    public var removeShaderFromCameras:Dynamic;
 
     public function applyShaderToCameras():Dynamic {
         throw new haxe.Exception("TODO backend.Camera.applyShaderToCameras");

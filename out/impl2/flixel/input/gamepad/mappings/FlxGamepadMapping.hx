@@ -2,21 +2,8 @@ package flixel.input.gamepad.mappings;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxGamepadMapping {
-    // ---- 字段（成员表实证，14 个）----
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var getInputLabel:Dynamic;
-    public var isAxisFlipped:Dynamic;
+    // ---- 字段（成员表实证，1 个）----
     public var attachment:Dynamic;
-    public var initValues:Dynamic;
-    public var getAnalogStick:Dynamic;
-    public var getID:Dynamic;
-    public var getRawID:Dynamic;
-    public var isAxisFlipped:Dynamic;
-    public var isAxisForMotion:Dynamic;
-    public var set_attachment:Dynamic;
-    public var getInputLabel:Dynamic;
 
     public function getAnalogStick():Dynamic {
         throw new haxe.Exception("TODO flixel.input.gamepad.mappings.FlxGamepadMapping.getAnalogStick");

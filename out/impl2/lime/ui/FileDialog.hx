@@ -2,10 +2,6 @@ package lime.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FileDialog {
-    // ---- 字段（成员表实证，3 个）----
-    public var browse:Dynamic;
-    public var open:Dynamic;
-    public var save:Dynamic;
 
     public function browse(type:FileDialogType = null, filter:String = null, defaultPath:String = null, title:String = null):Bool
     	{

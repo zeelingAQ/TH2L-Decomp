@@ -2,19 +2,6 @@ package psychlua;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ExtraFunctions {
-    // ---- 字段（成员表实证，12 个）----
-    public var resolveActiveScript:Dynamic;
-    public var withLuaPrefix:Dynamic;
-    public var logLuaInfo:Dynamic;
-    public var logLuaError:Dynamic;
-    public var implement:Dynamic;
-    public var getSaveIfExists:Dynamic;
-    public var normalizeSaveField:Dynamic;
-    public var toLegacySaveField:Dynamic;
-    public var getSaveFieldFallback:Dynamic;
-    public var _resolveFlxObject:Dynamic;
-    public var _resolveCamera:Dynamic;
-    public var migrateLegacySaveKeys:Dynamic;
 
     public function _resolveCamera():Dynamic {
         throw new haxe.Exception("TODO psychlua.ExtraFunctions._resolveCamera");

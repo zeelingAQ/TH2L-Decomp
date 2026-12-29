@@ -2,16 +2,6 @@ package flixel.input;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxInput {
-    // ---- 字段（成员表实证，9 个）----
-    public var press:Dynamic;
-    public var release:Dynamic;
-    public var update:Dynamic;
-    public var reset:Dynamic;
-    public var hasState:Dynamic;
-    public var get_justReleased:Dynamic;
-    public var get_released:Dynamic;
-    public var get_pressed:Dynamic;
-    public var get_justPressed:Dynamic;
 
     inline function get_justPressed():Bool
     	{

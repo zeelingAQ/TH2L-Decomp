@@ -2,43 +2,6 @@ package psychlua;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FunkinLua {
-    // ---- 字段（成员表实证，36 个）----
-    public var markCallbackMissing:Dynamic;
-    public var markCallbackFound:Dynamic;
-    public var canCallCallback:Dynamic;
-    public var call:Dynamic;
-    public var set:Dynamic;
-    public var setFloat:Dynamic;
-    public var setInt:Dynamic;
-    public var setBool:Dynamic;
-    public var setString:Dynamic;
-    public var stop:Dynamic;
-    public var oldTweenFunction:Dynamic;
-    public var noteTweenFunction:Dynamic;
-    public var isTweenTargetValid:Dynamic;
-    public var makeAutoTweenTag:Dynamic;
-    public var getTraceOnceFlag:Dynamic;
-    public var enableLineTrace:Dynamic;
-    public var disableLineTrace:Dynamic;
-    public var normalizeTraceSource:Dynamic;
-    public var formatLuaDebugPrint:Dynamic;
-    public var withCurrentLinePrefix:Dynamic;
-    public var startsWithLuaLocationPrefix:Dynamic;
-    public var stripLuaErrorLocationPrefix:Dynamic;
-    public var formatCurrentLineLocation:Dynamic;
-    public var formatCurrentLineTrace:Dynamic;
-    public var findScript:Dynamic;
-    public var getErrorMessage:Dynamic;
-    public var addLocalCallback:Dynamic;
-    public var initLuaShader:Dynamic;
-    public var track:Dynamic;
-    public var traceInfo:Dynamic;
-    public var traceSuccess:Dynamic;
-    public var traceWarning:Dynamic;
-    public var traceError:Dynamic;
-    public var luaTrace:Dynamic;
-    public var getBool:Dynamic;
-    public var getFallbackVarValue:Dynamic;
 
     public function addLocalCallback(name:String, myFunction:Dynamic)
     	{

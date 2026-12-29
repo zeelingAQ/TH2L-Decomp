@@ -2,31 +2,9 @@ package openfl;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Lib {
-    // ---- 字段（成员表实证，24 个）----
-    public var as:Dynamic;
-    public var attach:Dynamic;
-    public var clearInterval:Dynamic;
-    public var clearTimeout:Dynamic;
-    public var getDefinitionByName:Dynamic;
-    public var getQualifiedClassName:Dynamic;
-    public var getQualifiedSuperclassName:Dynamic;
-    public var getTimer:Dynamic;
-    public var getURL:Dynamic;
-    public var navigateToURL:Dynamic;
-    public var notImplemented:Dynamic;
-    public var preventDefaultTouchMove:Dynamic;
-    public var sendToURL:Dynamic;
-    public var setInterval:Dynamic;
-    public var setTimeout:Dynamic;
-    public var trace:Dynamic;
-    public var isXMLName:Dynamic;
-    public var getClassByAlias:Dynamic;
-    public var registerClassAlias:Dynamic;
-    public var get_application:Dynamic;
-    public var get_current:Dynamic;
+    // ---- 字段（成员表实证，2 个）----
     public var application:Dynamic;
     public var current:Dynamic;
-    public var notImplemented:Dynamic;
 
     public function as():Dynamic {
         throw new haxe.Exception("TODO openfl.Lib.as");

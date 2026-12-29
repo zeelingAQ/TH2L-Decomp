@@ -2,54 +2,6 @@ package lime.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AssetLibrary {
-    // ---- 字段（成员表实证，47 个）----
-    public var getPath:Dynamic;
-    public var exists:Dynamic;
-    public var fromBundle:Dynamic;
-    public var fromBytes:Dynamic;
-    public var fromFile:Dynamic;
-    public var fromManifest:Dynamic;
-    public var loadFromBytes:Dynamic;
-    public var loadFromFile:Dynamic;
-    public var loadFromManifest:Dynamic;
-    public var exists:Dynamic;
-    public var getAsset:Dynamic;
-    public var getAudioBuffer:Dynamic;
-    public var getBytes:Dynamic;
-    public var getFont:Dynamic;
-    public var getImage:Dynamic;
-    public var getPath:Dynamic;
-    public var getText:Dynamic;
-    public var isLocal:Dynamic;
-    public var list:Dynamic;
-    public var loadAsset:Dynamic;
-    public var load:Dynamic;
-    public var loadAudioBuffer:Dynamic;
-    public var loadBytes:Dynamic;
-    public var loadFont:Dynamic;
-    public var loadImage:Dynamic;
-    public var loadText:Dynamic;
-    public var unload:Dynamic;
-    public var __assetLoaded:Dynamic;
-    public var __cacheBreak:Dynamic;
-    public var __fromBundle:Dynamic;
-    public var __fromManifest:Dynamic;
-    public var __resolvePath:Dynamic;
-    public var loadAudioBuffer_onComplete:Dynamic;
-    public var loadAudioBuffer_onError:Dynamic;
-    public var loadBytes_onComplete:Dynamic;
-    public var loadFont_onComplete:Dynamic;
-    public var loadImage_onComplete:Dynamic;
-    public var loadText_onComplete:Dynamic;
-    public var load_onError:Dynamic;
-    public var load_onProgress:Dynamic;
-    public var fromBytes:Dynamic;
-    public var fromFile:Dynamic;
-    public var fromBundle:Dynamic;
-    public var fromManifest:Dynamic;
-    public var loadFromBytes:Dynamic;
-    public var loadFromFile:Dynamic;
-    public var loadFromManifest:Dynamic;
 
     public function __assetLoaded():Dynamic {
         throw new haxe.Exception("TODO lime.utils.AssetLibrary.__assetLoaded");

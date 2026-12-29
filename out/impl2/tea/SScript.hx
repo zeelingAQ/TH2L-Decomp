@@ -2,39 +2,12 @@ package tea;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class SScript {
-    // ---- 字段（成员表实证，32 个）----
+    // ---- 字段（成员表实证，5 个）----
     public var variables:Dynamic;
-    public var toString:Dynamic;
     public var customOrigin:Dynamic;
     public var packagePath:Dynamic;
-    public var execute:Dynamic;
-    public var set:Dynamic;
-    public var setClass:Dynamic;
-    public var setClassString:Dynamic;
-    public var setSpecialObject:Dynamic;
-    public var locals:Dynamic;
-    public var unset:Dynamic;
-    public var get:Dynamic;
-    public var call:Dynamic;
-    public var clear:Dynamic;
-    public var exists:Dynamic;
-    public var preset:Dynamic;
-    public var resetInterp:Dynamic;
-    public var doFile:Dynamic;
-    public var doString:Dynamic;
-    public var toString:Dynamic;
-    public var destroy:Dynamic;
-    public var get_variables:Dynamic;
-    public var setPackagePath:Dynamic;
-    public var get_packagePath:Dynamic;
-    public var set_customOrigin:Dynamic;
-    public var get_parsingExceptions:Dynamic;
     public var defaultTypeCheck:Dynamic;
     public var defaultDebug:Dynamic;
-    public var listScripts:Dynamic;
-    public var get_BlankReg:Dynamic;
-    public var set_defaultTypeCheck:Dynamic;
-    public var set_defaultDebug:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO tea.SScript.boot");

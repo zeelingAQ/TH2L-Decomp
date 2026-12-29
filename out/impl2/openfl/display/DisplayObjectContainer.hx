@@ -2,41 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class DisplayObjectContainer {
-    // ---- 字段（成员表实证，34 个）----
-    public var addChild:Dynamic;
-    public var addChildAt:Dynamic;
-    public var areInaccessibleObjectsUnderPoint:Dynamic;
-    public var contains:Dynamic;
-    public var getChildAt:Dynamic;
-    public var getChildByName:Dynamic;
-    public var getChildIndex:Dynamic;
-    public var getObjectsUnderPoint:Dynamic;
-    public var removeChild:Dynamic;
-    public var removeChildAt:Dynamic;
-    public var removeChildren:Dynamic;
-    public var resolve:Dynamic;
-    public var setChildIndex:Dynamic;
-    public var stopAllMovieClips:Dynamic;
-    public var swapChildren:Dynamic;
-    public var swapChildrenAt:Dynamic;
-    public var __cleanup:Dynamic;
-    public var __cleanupRemovedChildren:Dynamic;
-    public var __dispatchChildren:Dynamic;
-    public var __enterFrame:Dynamic;
-    public var __getBounds:Dynamic;
-    public var __getFilterBounds:Dynamic;
-    public var __getRenderBounds:Dynamic;
-    public var __hitTest:Dynamic;
-    public var __hitTestMask:Dynamic;
-    public var __readGraphicsData:Dynamic;
-    public var __setStageReference:Dynamic;
-    public var __setWorldTransformInvalid:Dynamic;
-    public var __stopAllMovieClips:Dynamic;
-    public var __tabTest:Dynamic;
-    public var __update:Dynamic;
-    public var get_numChildren:Dynamic;
-    public var get_tabChildren:Dynamic;
-    public var set_tabChildren:Dynamic;
 
     public function __cleanup():Dynamic {
         throw new haxe.Exception("TODO openfl.display.DisplayObjectContainer.__cleanup");

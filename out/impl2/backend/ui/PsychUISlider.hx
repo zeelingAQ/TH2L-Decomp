@@ -2,24 +2,11 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUISlider {
-    // ---- 字段（成员表实证，17 个）----
+    // ---- 字段（成员表实证，4 个）----
     public var value:Dynamic;
     public var min:Dynamic;
     public var max:Dynamic;
     public var decimals:Dynamic;
-    public var update:Dynamic;
-    public var _updatePositions:Dynamic;
-    public var _updateHandleX:Dynamic;
-    public var set_decimals:Dynamic;
-    public var set_min:Dynamic;
-    public var set_max:Dynamic;
-    public var set_value:Dynamic;
-    public var set_label:Dynamic;
-    public var get_label:Dynamic;
-    public var min:Dynamic;
-    public var max:Dynamic;
-    public var min:Dynamic;
-    public var max:Dynamic;
 
     function _updateHandleX()
     		handle.x = bar.x - handle.width/2 + FlxMath.remapToRange(FlxMath.roundDecimal(value, decimals), min, max, 0, bar.width);

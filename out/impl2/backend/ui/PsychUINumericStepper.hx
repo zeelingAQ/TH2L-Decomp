@@ -2,22 +2,12 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUINumericStepper {
-    // ---- 字段（成员表实证，15 个）----
+    // ---- 字段（成员表实证，5 个）----
     public var min:Dynamic;
     public var max:Dynamic;
     public var decimals:Dynamic;
     public var isPercent:Dynamic;
     public var value:Dynamic;
-    public var update:Dynamic;
-    public var set_value:Dynamic;
-    public var set_min:Dynamic;
-    public var set_max:Dynamic;
-    public var set_decimals:Dynamic;
-    public var set_isPercent:Dynamic;
-    public var _updateValue:Dynamic;
-    public var _updateFilter:Dynamic;
-    public var _internalOnChange:Dynamic;
-    public var setGraphicSize:Dynamic;
 
     function _internalOnChange()
     	{

@@ -2,20 +2,6 @@ package flixel.graphics.frames;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxImageFrame {
-    // ---- 字段（成员表实证，13 个）----
-    public var equals:Dynamic;
-    public var addBorder:Dynamic;
-    public var destroy:Dynamic;
-    public var get_frame:Dynamic;
-    public var fromEmptyFrame:Dynamic;
-    public var fromFrame:Dynamic;
-    public var fromImage:Dynamic;
-    public var fromGraphic:Dynamic;
-    public var fromRectangle:Dynamic;
-    public var fromBitmapAddSpacesAndBorders:Dynamic;
-    public var fromFrameAddSpacesAndBorders:Dynamic;
-    public var findFrame:Dynamic;
-    public var findEmptyFrame:Dynamic;
 
     override public function addBorder(border:FlxPoint):FlxImageFrame
     	{

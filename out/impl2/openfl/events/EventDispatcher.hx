@@ -2,21 +2,6 @@ package openfl.events;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class EventDispatcher {
-    // ---- 字段（成员表实证，14 个）----
-    public var addEventListener:Dynamic;
-    public var dispatchEvent:Dynamic;
-    public var hasEventListener:Dynamic;
-    public var removeEventListener:Dynamic;
-    public var willTrigger:Dynamic;
-    public var addEventListener:Dynamic;
-    public var dispatchEvent:Dynamic;
-    public var hasEventListener:Dynamic;
-    public var removeEventListener:Dynamic;
-    public var toString:Dynamic;
-    public var willTrigger:Dynamic;
-    public var __dispatchEvent:Dynamic;
-    public var __removeAllListeners:Dynamic;
-    public var __addListenerByPriority:Dynamic;
 
     public function __addListenerByPriority():Dynamic {
         throw new haxe.Exception("TODO openfl.events.EventDispatcher.__addListenerByPriority");

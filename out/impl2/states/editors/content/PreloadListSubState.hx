@@ -2,14 +2,6 @@ package states.editors.content;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PreloadListSubState {
-    // ---- 字段（成员表实证，7 个）----
-    public var create:Dynamic;
-    public var update:Dynamic;
-    public var updateButtons:Dynamic;
-    public var getCurLoadFilters:Dynamic;
-    public var getCurCheckedName:Dynamic;
-    public var showOutput:Dynamic;
-    public var destroy:Dynamic;
 
     override function create()
     	{

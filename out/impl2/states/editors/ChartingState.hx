@@ -2,86 +2,8 @@ package states.editors;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ChartingState {
-    // ---- 字段（成员表实证，79 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var curQuant:Dynamic;
-    public var set_curQuant:Dynamic;
-    public var updateVortexColor:Dynamic;
-    public var create:Dynamic;
-    public var changeTheme:Dynamic;
-    public var openNewChart:Dynamic;
-    public var prepareReload:Dynamic;
-    public var onChartLoaded:Dynamic;
-    public var update:Dynamic;
-    public var moveSelectedNotes:Dynamic;
-    public var stopMovingNotes:Dynamic;
-    public var makeNoteDataCopy:Dynamic;
-    public var updateScrollY:Dynamic;
-    public var updateSelectionBox:Dynamic;
-    public var showOutput:Dynamic;
-    public var resetSelectedNotes:Dynamic;
-    public var onSelectNote:Dynamic;
-    public var updateSelectedEventText:Dynamic;
-    public var setEventUIValues:Dynamic;
-    public var createGrids:Dynamic;
-    public var loadChart:Dynamic;
-    public var loadMusic:Dynamic;
-    public var onSongComplete:Dynamic;
-    public var updateAudioVolume:Dynamic;
-    public var setPitch:Dynamic;
-    public var setSongPlaying:Dynamic;
-    public var reloadNotes:Dynamic;
-    public var createNote:Dynamic;
-    public var createEvent:Dynamic;
-    public var _cacheSections:Dynamic;
-    public var loadSection:Dynamic;
-    public var softReloadNotes:Dynamic;
-    public var getMinNoteTime:Dynamic;
-    public var getMaxNoteTime:Dynamic;
-    public var positionNoteXByData:Dynamic;
-    public var positionNoteYOnTime:Dynamic;
-    public var updateJsonData:Dynamic;
-    public var updateHeads:Dynamic;
-    public var addChartingTab:Dynamic;
-    public var addDataTab:Dynamic;
-    public var getEventsTabGroup:Dynamic;
-    public var addValueUIElement:Dynamic;
-    public var removeValueUIElement:Dynamic;
-    public var addEventsTab:Dynamic;
-    public var regenerateParamUI:Dynamic;
-    public var destroyEventValueUI:Dynamic;
-    public var changeEventValue:Dynamic;
-    public var getEventValue:Dynamic;
-    public var addNoteTab:Dynamic;
-    public var addSectionTab:Dynamic;
-    public var reloadNotesDropdowns:Dynamic;
-    public var pasteCopiedNotesToSection:Dynamic;
-    public var addSongTab:Dynamic;
-    public var addFileTab:Dynamic;
-    public var addEditTab:Dynamic;
-    public var addViewTab:Dynamic;
-    public var updateChartData:Dynamic;
-    public var saveChart:Dynamic;
-    public var getCurChartSection:Dynamic;
-    public var updateNotesRGB:Dynamic;
-    public var updateGridVisibility:Dynamic;
-    public var adaptNotesToNewTimes:Dynamic;
-    public var updateUpperBoxBg:Dynamic;
-    public var openEditorPlayState:Dynamic;
-    public var goToPlayState:Dynamic;
-    public var openSubState:Dynamic;
-    public var closeSubState:Dynamic;
-    public var destroy:Dynamic;
-    public var loadFileList:Dynamic;
-    public var loadCharacterFile:Dynamic;
-    public var overwriteCheck:Dynamic;
-    public var addUndoAction:Dynamic;
-    public var undo:Dynamic;
-    public var redo:Dynamic;
-    public var actionPushNotes:Dynamic;
-    public var actionRemoveNotes:Dynamic;
-    public var actionReplaceNotes:Dynamic;
-    public var updateWaveform:Dynamic;
-    public var waveformData:Dynamic;
 
     function _cacheSections()
     	{

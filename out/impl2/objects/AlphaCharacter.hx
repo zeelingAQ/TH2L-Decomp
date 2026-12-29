@@ -2,14 +2,8 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AlphaCharacter {
-    // ---- 字段（成员表实证，7 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var image:Dynamic;
-    public var setupAlphaCharacter:Dynamic;
-    public var set_image:Dynamic;
-    public var updateLetterOffset:Dynamic;
-    public var updateHitbox:Dynamic;
-    public var loadAlphabetData:Dynamic;
-    public var isTypeAlphabet:Dynamic;
 
     public static function isTypeAlphabet(c:String) // thanks kade
     	{

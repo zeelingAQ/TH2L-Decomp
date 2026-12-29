@@ -2,29 +2,6 @@ package flixel.input;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxKeyManager {
-    // ---- 字段（成员表实证，22 个）----
-    public var anyPressed:Dynamic;
-    public var anyJustPressed:Dynamic;
-    public var anyJustReleased:Dynamic;
-    public var firstPressed:Dynamic;
-    public var firstJustPressed:Dynamic;
-    public var firstJustReleased:Dynamic;
-    public var checkStatus:Dynamic;
-    public var checkStatusUnsafe:Dynamic;
-    public var getIsDown:Dynamic;
-    public var destroy:Dynamic;
-    public var reset:Dynamic;
-    public var update:Dynamic;
-    public var checkKeyArrayState:Dynamic;
-    public var onKeyUp:Dynamic;
-    public var onKeyDown:Dynamic;
-    public var handlePreventDefaultKeys:Dynamic;
-    public var inKeyArray:Dynamic;
-    public var resolveKeyCode:Dynamic;
-    public var updateKeyStates:Dynamic;
-    public var onFocus:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var getKey:Dynamic;
 
     public inline function anyJustPressed(KeyArray:Array<Key>):Bool
     	{

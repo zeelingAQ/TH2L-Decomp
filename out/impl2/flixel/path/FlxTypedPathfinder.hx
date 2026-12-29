@@ -2,23 +2,6 @@ package flixel.path;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxTypedPathfinder {
-    // ---- 字段（成员表实证，16 个）----
-    public var findPath:Dynamic;
-    public var findPathIndices:Dynamic;
-    public var findPathIndicesHelper:Dynamic;
-    public var getPathPointsFromIndices:Dynamic;
-    public var simplifyPath:Dynamic;
-    public var simplifyLine:Dynamic;
-    public var simplifyRay:Dynamic;
-    public var simplifyRayBox:Dynamic;
-    public var simplifyRayStep:Dynamic;
-    public var computePathData:Dynamic;
-    public var compute:Dynamic;
-    public var getNeighbors:Dynamic;
-    public var getDistance:Dynamic;
-    public var isComplete:Dynamic;
-    public var isTileSolved:Dynamic;
-    public var hasValidInitialData:Dynamic;
 
     function compute(data:Data, stopOnEnd:Bool = true):Data
     	{

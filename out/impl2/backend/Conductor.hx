@@ -2,21 +2,8 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Conductor {
-    // ---- 字段（成员表实证，14 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var bpm:Dynamic;
-    public var judgeNote:Dynamic;
-    public var getCrotchetAtTime:Dynamic;
-    public var getBPMFromSeconds:Dynamic;
-    public var getBPMFromStep:Dynamic;
-    public var beatToSeconds:Dynamic;
-    public var getStep:Dynamic;
-    public var getStepRounded:Dynamic;
-    public var getBeat:Dynamic;
-    public var getBeatRounded:Dynamic;
-    public var mapBPMChanges:Dynamic;
-    public var getSectionBeats:Dynamic;
-    public var calculateCrochet:Dynamic;
-    public var set_bpm:Dynamic;
 
     public static function beatToSeconds(beat:Float): Float{
     		var step = beat * 4;

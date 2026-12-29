@@ -2,16 +2,8 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class NoteSplash {
-    // ---- 字段（成员表实证，9 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var config:Dynamic;
-    public var loadSplash:Dynamic;
-    public var spawnSplashNote:Dynamic;
-    public var playDefaultAnim:Dynamic;
-    public var update:Dynamic;
-    public var set_config:Dynamic;
-    public var getSplashSkinPostfix:Dynamic;
-    public var createConfig:Dynamic;
-    public var addAnimationToConfig:Dynamic;
 
     public static function addAnimationToConfig(config:NoteSplashConfig, scale:Float, name:String, prefix:String, fps:Array<Int>, offsets:Array<Float>, indices:Array<Int>, noteData:Int):NoteSplashConfig
     	{

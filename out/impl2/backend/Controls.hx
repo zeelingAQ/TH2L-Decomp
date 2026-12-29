@@ -2,41 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Controls {
-    // ---- 字段（成员表实证，34 个）----
-    public var get_UI_UP_P:Dynamic;
-    public var get_UI_DOWN_P:Dynamic;
-    public var get_UI_LEFT_P:Dynamic;
-    public var get_UI_RIGHT_P:Dynamic;
-    public var get_NOTE_UP_P:Dynamic;
-    public var get_NOTE_DOWN_P:Dynamic;
-    public var get_NOTE_LEFT_P:Dynamic;
-    public var get_NOTE_RIGHT_P:Dynamic;
-    public var get_UI_UP:Dynamic;
-    public var get_UI_DOWN:Dynamic;
-    public var get_UI_LEFT:Dynamic;
-    public var get_UI_RIGHT:Dynamic;
-    public var get_NOTE_UP:Dynamic;
-    public var get_NOTE_DOWN:Dynamic;
-    public var get_NOTE_LEFT:Dynamic;
-    public var get_NOTE_RIGHT:Dynamic;
-    public var get_UI_UP_R:Dynamic;
-    public var get_UI_DOWN_R:Dynamic;
-    public var get_UI_LEFT_R:Dynamic;
-    public var get_UI_RIGHT_R:Dynamic;
-    public var get_NOTE_UP_R:Dynamic;
-    public var get_NOTE_DOWN_R:Dynamic;
-    public var get_NOTE_LEFT_R:Dynamic;
-    public var get_NOTE_RIGHT_R:Dynamic;
-    public var get_ACCEPT:Dynamic;
-    public var get_BACK:Dynamic;
-    public var get_PAUSE:Dynamic;
-    public var get_RESET:Dynamic;
-    public var justPressed:Dynamic;
-    public var pressed:Dynamic;
-    public var justReleased:Dynamic;
-    public var _myGamepadJustPressed:Dynamic;
-    public var _myGamepadPressed:Dynamic;
-    public var _myGamepadJustReleased:Dynamic;
 
     private function _myGamepadJustPressed(keys:Array<FlxGamepadInputID>):Bool
     	{

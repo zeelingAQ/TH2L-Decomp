@@ -2,30 +2,9 @@ package flxanimate.animate;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxSymbol {
-    // ---- 字段（成员表实证，23 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var length:Dynamic;
     public var layers:Dynamic;
-    public var hideLayer:Dynamic;
-    public var showLayer:Dynamic;
-    public var addCallbackTo:Dynamic;
-    public var getCallbackFrom:Dynamic;
-    public var removeCallbackFrom:Dynamic;
-    public var removeAllCallbacksFrom:Dynamic;
-    public var destroy:Dynamic;
-    public var getNextToFrameLabel:Dynamic;
-    public var getFrameLabel:Dynamic;
-    public var updateRender:Dynamic;
-    public var getElement:Dynamic;
-    public var getFrameLabels:Dynamic;
-    public var getFrameLabelNames:Dynamic;
-    public var getElementByName:Dynamic;
-    public var getElementIndex:Dynamic;
-    public var swapElements:Dynamic;
-    public var fireCallbacks:Dynamic;
-    public var get_length:Dynamic;
-    public var get_layers:Dynamic;
-    public var get_curFrame:Dynamic;
-    public var set_curFrame:Dynamic;
 
     public function addCallbackTo():Dynamic {
         throw new haxe.Exception("TODO flxanimate.animate.FlxSymbol.addCallbackTo");

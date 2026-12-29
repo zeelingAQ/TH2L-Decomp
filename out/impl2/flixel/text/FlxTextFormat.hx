@@ -2,9 +2,8 @@ package flixel.text;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxTextFormat {
-    // ---- 字段（成员表实证，2 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var leading:Dynamic;
-    public var set_leading:Dynamic;
 
     public function new(x = 0.0, y = 0.0, fieldWidth = 0.0, ?text:String, size = 8, embeddedFont = true)
     	{

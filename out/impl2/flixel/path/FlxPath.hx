@@ -2,30 +2,8 @@ package flixel.path;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxPath {
-    // ---- 字段（成员表实证，23 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var immovable:Dynamic;
-    public var reset:Dynamic;
-    public var setProperties:Dynamic;
-    public var start:Dynamic;
-    public var restart:Dynamic;
-    public var setNode:Dynamic;
-    public var update:Dynamic;
-    public var calculateVelocity:Dynamic;
-    public var advancePath:Dynamic;
-    public var cancel:Dynamic;
-    public var onEnd:Dynamic;
-    public var destroy:Dynamic;
-    public var add:Dynamic;
-    public var addAt:Dynamic;
-    public var addPoint:Dynamic;
-    public var addPointAt:Dynamic;
-    public var remove:Dynamic;
-    public var removeAt:Dynamic;
-    public var head:Dynamic;
-    public var tail:Dynamic;
-    public var get_nodes:Dynamic;
-    public var set_nodes:Dynamic;
-    public var set_immovable:Dynamic;
 
     public function add(x:Float, y:Float):FlxPath
     	{

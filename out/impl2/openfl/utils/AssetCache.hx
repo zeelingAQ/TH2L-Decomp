@@ -2,37 +2,6 @@ package openfl.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AssetCache {
-    // ---- 字段（成员表实证，30 个）----
-    public var clear:Dynamic;
-    public var getBitmapData:Dynamic;
-    public var getFont:Dynamic;
-    public var getSound:Dynamic;
-    public var hasBitmapData:Dynamic;
-    public var hasFont:Dynamic;
-    public var hasSound:Dynamic;
-    public var removeBitmapData:Dynamic;
-    public var removeFont:Dynamic;
-    public var removeSound:Dynamic;
-    public var setBitmapData:Dynamic;
-    public var setFont:Dynamic;
-    public var setSound:Dynamic;
-    public var get_enabled:Dynamic;
-    public var set_enabled:Dynamic;
-    public var get_enabled:Dynamic;
-    public var set_enabled:Dynamic;
-    public var clear:Dynamic;
-    public var getBitmapData:Dynamic;
-    public var getFont:Dynamic;
-    public var getSound:Dynamic;
-    public var hasBitmapData:Dynamic;
-    public var hasFont:Dynamic;
-    public var hasSound:Dynamic;
-    public var removeBitmapData:Dynamic;
-    public var removeFont:Dynamic;
-    public var removeSound:Dynamic;
-    public var setBitmapData:Dynamic;
-    public var setFont:Dynamic;
-    public var setSound:Dynamic;
 
     public function clear(prefix:String = null):Void
     	{

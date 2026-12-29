@@ -2,14 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class WeekData {
-    // ---- 字段（成员表实证，7 个）----
-    public var createWeekFile:Dynamic;
-    public var reloadWeekFiles:Dynamic;
-    public var addWeek:Dynamic;
-    public var getWeekFile:Dynamic;
-    public var getWeekFileName:Dynamic;
-    public var getCurrentWeek:Dynamic;
-    public var setDirectoryFromWeek:Dynamic;
 
     private static function addWeek(weekToCheck:String, path:String, directory:String, i:Int, originalLength:Int)
     	{

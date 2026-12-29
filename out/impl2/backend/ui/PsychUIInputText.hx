@@ -2,7 +2,7 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUIInputText {
-    // ---- 字段（成员表实证，29 个）----
+    // ---- 字段（成员表实证，9 个）----
     public var fieldWidth:Dynamic;
     public var maxLength:Dynamic;
     public var passwordMask:Dynamic;
@@ -11,27 +11,7 @@ class PsychUIInputText {
     public var filterMode:Dynamic;
     public var customFilterPattern:Dynamic;
     public var caretIndex:Dynamic;
-    public var onKeyDown:Dynamic;
-    public var update:Dynamic;
-    public var resetCaret:Dynamic;
-    public var updateCaret:Dynamic;
-    public var deleteSelection:Dynamic;
-    public var destroy:Dynamic;
-    public var set_caretIndex:Dynamic;
-    public var setGraphicSize:Dynamic;
-    public var updateHitbox:Dynamic;
-    public var set_fieldWidth:Dynamic;
-    public var set_maxLength:Dynamic;
-    public var set_passwordMask:Dynamic;
-    public var set_text:Dynamic;
-    public var _typeLetter:Dynamic;
-    public var set_forceCase:Dynamic;
-    public var set_filterMode:Dynamic;
-    public var set_customFilterPattern:Dynamic;
-    public var filter:Dynamic;
     public var focusOn:Dynamic;
-    public var set_focusOn:Dynamic;
-    public var getAccentCharCode:Dynamic;
 
     public function __default_onPressEnter():Dynamic {
         throw new haxe.Exception("TODO backend.ui.PsychUIInputText.__default_onPressEnter");

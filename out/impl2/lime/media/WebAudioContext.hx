@@ -2,27 +2,6 @@ package lime.media;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class WebAudioContext {
-    // ---- 字段（成员表实证，20 个）----
-    public var resume:Dynamic;
-    public var createAnalyser:Dynamic;
-    public var createBiquadFilter:Dynamic;
-    public var createBuffer:Dynamic;
-    public var createBufferSource:Dynamic;
-    public var createChannelMerger:Dynamic;
-    public var createChannelSplitter:Dynamic;
-    public var createConvolver:Dynamic;
-    public var createDelay:Dynamic;
-    public var createDynamicsCompressor:Dynamic;
-    public var createGain:Dynamic;
-    public var createMediaElementSource:Dynamic;
-    public var createMediaStreamSource:Dynamic;
-    public var createOscillator:Dynamic;
-    public var createPanner:Dynamic;
-    public var createScriptProcessor:Dynamic;
-    public var createWaveShaper:Dynamic;
-    public var createWaveTable:Dynamic;
-    public var decodeAudioData:Dynamic;
-    public var startRendering:Dynamic;
 
     public function createAnalyser():Dynamic /*AnalyserNode*/
     	{

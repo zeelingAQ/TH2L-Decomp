@@ -2,18 +2,6 @@ package states;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ModsMenuState {
-    // ---- 字段（成员表实证，11 个）----
-    public var create:Dynamic;
-    public var update:Dynamic;
-    public var changeSelectedButton:Dynamic;
-    public var getButton:Dynamic;
-    public var changeSelectedMod:Dynamic;
-    public var updateModDisplayData:Dynamic;
-    public var updateItemPositions:Dynamic;
-    public var moveModToPosition:Dynamic;
-    public var checkToggleButtons:Dynamic;
-    public var reload:Dynamic;
-    public var saveTxt:Dynamic;
 
     function changeSelectedButton(add:Int = 0)
     	{

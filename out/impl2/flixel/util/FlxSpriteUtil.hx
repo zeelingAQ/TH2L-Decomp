@@ -2,38 +2,6 @@ package flixel.util;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxSpriteUtil {
-    // ---- 字段（成员表实证，31 个）----
-    public var alphaMask:Dynamic;
-    public var alphaMaskFlxSprite:Dynamic;
-    public var screenWrap:Dynamic;
-    public var bound:Dynamic;
-    public var cameraWrap:Dynamic;
-    public var cameraBound:Dynamic;
-    public var space:Dynamic;
-    public var drawLine:Dynamic;
-    public var drawCurve:Dynamic;
-    public var drawRect:Dynamic;
-    public var drawRoundRect:Dynamic;
-    public var drawRoundRectComplex:Dynamic;
-    public var drawCircle:Dynamic;
-    public var drawEllipse:Dynamic;
-    public var drawTriangle:Dynamic;
-    public var drawPolygon:Dynamic;
-    public var beginDraw:Dynamic;
-    public var endDraw:Dynamic;
-    public var updateSpriteGraphic:Dynamic;
-    public var setLineStyle:Dynamic;
-    public var getDefaultLineStyle:Dynamic;
-    public var fill:Dynamic;
-    public var flicker:Dynamic;
-    public var isFlickering:Dynamic;
-    public var stopFlickering:Dynamic;
-    public var fadeIn:Dynamic;
-    public var fadeOut:Dynamic;
-    public var alphaTween:Dynamic;
-    public var setTint:Dynamic;
-    public var flashTint:Dynamic;
-    public var setBrightness:Dynamic;
 
     public static function alphaMask(output:FlxSprite, source:FlxGraphicAsset, mask:FlxGraphicAsset):FlxSprite
     	{

@@ -2,25 +2,6 @@ package states.editors;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class WeekEditorState {
-    // ---- 字段（成员表实证，18 个）----
-    public var create:Dynamic;
-    public var addEditorBox:Dynamic;
-    public var addWeekUI:Dynamic;
-    public var addOtherUI:Dynamic;
-    public var reloadAllShit:Dynamic;
-    public var updateText:Dynamic;
-    public var reloadBG:Dynamic;
-    public var reloadWeekThing:Dynamic;
-    public var update:Dynamic;
-    public var recalculateStuffPosition:Dynamic;
-    public var loadWeek:Dynamic;
-    public var onLoadComplete:Dynamic;
-    public var onLoadCancel:Dynamic;
-    public var onLoadError:Dynamic;
-    public var saveWeek:Dynamic;
-    public var onSaveComplete:Dynamic;
-    public var onSaveCancel:Dynamic;
-    public var onSaveError:Dynamic;
 
     function addEditorBox() {
     		UI_box = new PsychUIBox(FlxG.width, FlxG.height, 250, 375, ['Other', 'Week']);

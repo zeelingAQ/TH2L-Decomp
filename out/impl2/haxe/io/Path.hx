@@ -2,16 +2,6 @@ package haxe.io;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Path {
-    // ---- 字段（成员表实证，9 个）----
-    public var withoutExtension:Dynamic;
-    public var withoutDirectory:Dynamic;
-    public var directory:Dynamic;
-    public var extension:Dynamic;
-    public var join:Dynamic;
-    public var normalize:Dynamic;
-    public var addTrailingSlash:Dynamic;
-    public var removeTrailingSlashes:Dynamic;
-    public var isAbsolute:Dynamic;
 
     public function addTrailingSlash():Dynamic {
         throw new haxe.Exception("TODO haxe.io.Path.addTrailingSlash");

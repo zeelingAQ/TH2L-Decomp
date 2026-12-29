@@ -2,46 +2,12 @@ package shaders;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class RGBShaderReference {
-    // ---- 字段（成员表实证，39 个）----
-    public var r:Dynamic;
-    public var g:Dynamic;
-    public var b:Dynamic;
-    public var mult:Dynamic;
-    public var set_r:Dynamic;
-    public var set_g:Dynamic;
-    public var set_b:Dynamic;
-    public var set_mult:Dynamic;
-    public var set_b:Dynamic;
-    public var set_g:Dynamic;
-    public var set_r:Dynamic;
+    // ---- 字段（成员表实证，5 个）----
     public var r:Dynamic;
     public var g:Dynamic;
     public var b:Dynamic;
     public var mult:Dynamic;
     public var enabled:Dynamic;
-    public var set_r:Dynamic;
-    public var set_g:Dynamic;
-    public var set_b:Dynamic;
-    public var set_mult:Dynamic;
-    public var set_enabled:Dynamic;
-    public var cloneOriginal:Dynamic;
-    public var r:Dynamic;
-    public var g:Dynamic;
-    public var b:Dynamic;
-    public var set_b:Dynamic;
-    public var set_g:Dynamic;
-    public var set_r:Dynamic;
-    public var set_b:Dynamic;
-    public var set_g:Dynamic;
-    public var set_r:Dynamic;
-    public var r:Dynamic;
-    public var g:Dynamic;
-    public var b:Dynamic;
-    public var mult:Dynamic;
-    public var r:Dynamic;
-    public var g:Dynamic;
-    public var b:Dynamic;
-    public var mult:Dynamic;
 
     private function cloneOriginal()
     	{

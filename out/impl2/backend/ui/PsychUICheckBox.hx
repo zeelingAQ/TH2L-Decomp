@@ -2,16 +2,9 @@ package backend.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychUICheckBox {
-    // ---- 字段（成员表实证，9 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var checked:Dynamic;
-    public var boxGraphic:Dynamic;
-    public var update:Dynamic;
-    public var set_checked:Dynamic;
-    public var get_label:Dynamic;
-    public var set_label:Dynamic;
-    public var update:Dynamic;
     public var label:Dynamic;
-    public var set_label:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO backend.ui.PsychUICheckBox.boot");

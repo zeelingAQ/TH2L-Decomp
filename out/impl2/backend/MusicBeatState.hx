@@ -2,27 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class MusicBeatState {
-    // ---- 字段（成员表实证，20 个）----
-    public var get_controls:Dynamic;
-    public var create:Dynamic;
-    public var initPsychCamera:Dynamic;
-    public var update:Dynamic;
-    public var updateSection:Dynamic;
-    public var rollbackSection:Dynamic;
-    public var updateBeat:Dynamic;
-    public var updateCurStep:Dynamic;
-    public var stepHit:Dynamic;
-    public var beatHit:Dynamic;
-    public var sectionHit:Dynamic;
-    public var stagesFunc:Dynamic;
-    public var getBeatsOnSection:Dynamic;
-    public var destroy:Dynamic;
-    public var cleanupVariables:Dynamic;
-    public var getVariables:Dynamic;
-    public var switchState:Dynamic;
-    public var resetState:Dynamic;
-    public var startTransition:Dynamic;
-    public var getState:Dynamic;
 
     public function beatHit():Void
     	{

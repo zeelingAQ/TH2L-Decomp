@@ -2,13 +2,9 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PixelSplashShaderRef {
-    // ---- 字段（成员表实证，6 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var enabled:Dynamic;
     public var pixelAmount:Dynamic;
-    public var copyValues:Dynamic;
-    public var set_enabled:Dynamic;
-    public var set_pixelAmount:Dynamic;
-    public var reset:Dynamic;
 
     public function copyValues(tempShader:RGBPalette)
     	{

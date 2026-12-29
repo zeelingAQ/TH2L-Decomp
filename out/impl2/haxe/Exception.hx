@@ -2,19 +2,8 @@ package haxe;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Exception {
-    // ---- 字段（成员表实证，12 个）----
-    public var toString:Dynamic;
-    public var details:Dynamic;
-    public var get_message:Dynamic;
-    public var toString:Dynamic;
-    public var details:Dynamic;
-    public var __shiftStack:Dynamic;
-    public var __unshiftStack:Dynamic;
-    public var get_message:Dynamic;
-    public var get_previous:Dynamic;
-    public var get_stack:Dynamic;
+    // ---- 字段（成员表实证，1 个）----
     public var message:Dynamic;
-    public var toString:Dynamic;
 
     public function __shiftStack():Dynamic {
         throw new haxe.Exception("TODO haxe.Exception.__shiftStack");

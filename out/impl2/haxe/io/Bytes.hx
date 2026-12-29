@@ -2,37 +2,6 @@ package haxe.io;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Bytes {
-    // ---- 字段（成员表实证，30 个）----
-    public var alloc:Dynamic;
-    public var fastGet:Dynamic;
-    public var ofData:Dynamic;
-    public var ofString:Dynamic;
-    public var get:Dynamic;
-    public var set:Dynamic;
-    public var blit:Dynamic;
-    public var fill:Dynamic;
-    public var sub:Dynamic;
-    public var compare:Dynamic;
-    public var getDouble:Dynamic;
-    public var getFloat:Dynamic;
-    public var setDouble:Dynamic;
-    public var setFloat:Dynamic;
-    public var getUInt16:Dynamic;
-    public var setUInt16:Dynamic;
-    public var getInt32:Dynamic;
-    public var getInt64:Dynamic;
-    public var setInt32:Dynamic;
-    public var setInt64:Dynamic;
-    public var getString:Dynamic;
-    public var readString:Dynamic;
-    public var toString:Dynamic;
-    public var toHex:Dynamic;
-    public var getData:Dynamic;
-    public var alloc:Dynamic;
-    public var ofString:Dynamic;
-    public var ofData:Dynamic;
-    public var ofHex:Dynamic;
-    public var fastGet:Dynamic;
 
     public static function alloc(length:Int):Bytes
     	{

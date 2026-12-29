@@ -2,50 +2,8 @@ package flixel.group;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxTypedGroup {
-    // ---- 字段（成员表实证，43 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var maxSize:Dynamic;
-    public var destroy:Dynamic;
-    public var update:Dynamic;
-    public var draw:Dynamic;
-    public var add:Dynamic;
-    public var insert:Dynamic;
-    public var recycle:Dynamic;
-    public var remove:Dynamic;
-    public var replace:Dynamic;
-    public var sort:Dynamic;
-    public var getFirst:Dynamic;
-    public var getFirstHelper:Dynamic;
-    public var getLast:Dynamic;
-    public var getFirstIndex:Dynamic;
-    public var getLastIndex:Dynamic;
-    public var any:Dynamic;
-    public var every:Dynamic;
-    public var getFirstAvailable:Dynamic;
-    public var getFirstNull:Dynamic;
-    public var getFirstExisting:Dynamic;
-    public var getFirstAlive:Dynamic;
-    public var getFirstDead:Dynamic;
-    public var countLiving:Dynamic;
-    public var countDead:Dynamic;
-    public var getRandom:Dynamic;
-    public var clear:Dynamic;
-    public var killMembers:Dynamic;
-    public var kill:Dynamic;
-    public var reviveMembers:Dynamic;
-    public var revive:Dynamic;
-    public var iterator:Dynamic;
-    public var keyValueIterator:Dynamic;
-    public var forEach:Dynamic;
-    public var forEachAlive:Dynamic;
-    public var forEachDead:Dynamic;
-    public var forEachExists:Dynamic;
-    public var forEachOfType:Dynamic;
-    public var set_maxSize:Dynamic;
-    public var get_memberAdded:Dynamic;
-    public var get_memberRemoved:Dynamic;
-    public var replace:Dynamic;
-    public var iterator:Dynamic;
-    public var keyValueIterator:Dynamic;
 
     public function add(basic:T):T
     	{

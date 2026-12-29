@@ -2,39 +2,6 @@ package psychlua;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class CustomFlxColor {
-    // ---- 字段（成员表实证，32 个）----
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromRGB:Dynamic;
-    public var fromRGBFloat:Dynamic;
-    public var fromCMYK:Dynamic;
-    public var fromHSB:Dynamic;
-    public var fromHSL:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromRGB:Dynamic;
-    public var fromRGBFloat:Dynamic;
-    public var fromCMYK:Dynamic;
-    public var fromHSB:Dynamic;
-    public var fromHSL:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
-    public var fromInt:Dynamic;
-    public var fromString:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO psychlua.CustomFlxColor.boot");

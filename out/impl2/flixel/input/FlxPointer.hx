@@ -2,15 +2,6 @@ package flixel.input;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxPointer {
-    // ---- 字段（成员表实证，8 个）----
-    public var getWorldPosition:Dynamic;
-    public var getScreenPosition:Dynamic;
-    public var getPositionInCameraView:Dynamic;
-    public var getPosition:Dynamic;
-    public var overlaps:Dynamic;
-    public var setGlobalScreenPositionUnsafe:Dynamic;
-    public var toString:Dynamic;
-    public var updatePositions:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flixel.input.FlxPointer.boot");

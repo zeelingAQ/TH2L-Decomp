@@ -2,28 +2,6 @@ package openfl.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AssetLibrary {
-    // ---- 字段（成员表实证，21 个）----
-    public var bind:Dynamic;
-    public var exists:Dynamic;
-    public var getAsset:Dynamic;
-    public var getAudioBuffer:Dynamic;
-    public var getBytes:Dynamic;
-    public var getFont:Dynamic;
-    public var getImage:Dynamic;
-    public var getMovieClip:Dynamic;
-    public var getPath:Dynamic;
-    public var getText:Dynamic;
-    public var isLocal:Dynamic;
-    public var list:Dynamic;
-    public var loadAsset:Dynamic;
-    public var load:Dynamic;
-    public var loadAudioBuffer:Dynamic;
-    public var loadBytes:Dynamic;
-    public var loadFont:Dynamic;
-    public var loadImage:Dynamic;
-    public var loadMovieClip:Dynamic;
-    public var loadText:Dynamic;
-    public var unload:Dynamic;
 
     public function bind():Dynamic {
         throw new haxe.Exception("TODO openfl.utils.AssetLibrary.bind");

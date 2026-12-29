@@ -2,17 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class GraphicsPath {
-    // ---- 字段（成员表实证，10 个）----
-    public var cubicCurveTo:Dynamic;
-    public var curveTo:Dynamic;
-    public var lineTo:Dynamic;
-    public var moveTo:Dynamic;
-    public var wideLineTo:Dynamic;
-    public var wideMoveTo:Dynamic;
-    public var __drawCircle:Dynamic;
-    public var __drawEllipse:Dynamic;
-    public var __drawRect:Dynamic;
-    public var __drawRoundRect:Dynamic;
 
     public function __drawCircle():Dynamic {
         throw new haxe.Exception("TODO openfl.display.GraphicsPath.__drawCircle");

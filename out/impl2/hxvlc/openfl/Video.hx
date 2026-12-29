@@ -2,51 +2,6 @@ package hxvlc.openfl;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Video {
-    // ---- 字段（成员表实证，44 个）----
-    public var load:Dynamic;
-    public var loadFromSubItem:Dynamic;
-    public var parseWithOptions:Dynamic;
-    public var parseStop:Dynamic;
-    public var play:Dynamic;
-    public var stop:Dynamic;
-    public var pause:Dynamic;
-    public var resume:Dynamic;
-    public var togglePaused:Dynamic;
-    public var previousChapter:Dynamic;
-    public var nextChapter:Dynamic;
-    public var getMeta:Dynamic;
-    public var setMeta:Dynamic;
-    public var saveMeta:Dynamic;
-    public var dispose:Dynamic;
-    public var get_mrl:Dynamic;
-    public var get_duration:Dynamic;
-    public var get_isPlaying:Dynamic;
-    public var get_length:Dynamic;
-    public var get_time:Dynamic;
-    public var set_time:Dynamic;
-    public var get_position:Dynamic;
-    public var set_position:Dynamic;
-    public var get_chapter:Dynamic;
-    public var set_chapter:Dynamic;
-    public var get_chapterCount:Dynamic;
-    public var get_willPlay:Dynamic;
-    public var get_rate:Dynamic;
-    public var set_rate:Dynamic;
-    public var get_isSeekable:Dynamic;
-    public var get_canPause:Dynamic;
-    public var get_volume:Dynamic;
-    public var set_volume:Dynamic;
-    public var get_trackCount:Dynamic;
-    public var get_track:Dynamic;
-    public var set_track:Dynamic;
-    public var get_channel:Dynamic;
-    public var set_channel:Dynamic;
-    public var get_delay:Dynamic;
-    public var set_delay:Dynamic;
-    public var get_role:Dynamic;
-    public var set_role:Dynamic;
-    public var __enterFrame:Dynamic;
-    public var set_bitmapData:Dynamic;
 
     public function __enterFrame():Dynamic {
         throw new haxe.Exception("TODO hxvlc.openfl.Video.__enterFrame");

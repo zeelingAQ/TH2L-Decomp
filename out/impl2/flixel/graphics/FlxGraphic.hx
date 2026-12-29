@@ -2,44 +2,10 @@ package flixel.graphics;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxGraphic {
-    // ---- 字段（成员表实证，37 个）----
+    // ---- 字段（成员表实证，3 个）----
     public var bitmap:Dynamic;
     public var destroyOnNoUse:Dynamic;
     public var imageFrame:Dynamic;
-    public var get__imageFrame:Dynamic;
-    public var set__imageFrame:Dynamic;
-    public var get__useCount:Dynamic;
-    public var set__useCount:Dynamic;
-    public var get__destroyOnNoUse:Dynamic;
-    public var set__destroyOnNoUse:Dynamic;
-    public var dump:Dynamic;
-    public var undump:Dynamic;
-    public var onContext:Dynamic;
-    public var onAssetsReload:Dynamic;
-    public var destroy:Dynamic;
-    public var addFrameCollection:Dynamic;
-    public var getFramesCollections:Dynamic;
-    public var getEmptyFrame:Dynamic;
-    public var getBitmapFromSystem:Dynamic;
-    public var get_isLoaded:Dynamic;
-    public var get_isDestroyed:Dynamic;
-    public var get_canBeDumped:Dynamic;
-    public var incrementUseCount:Dynamic;
-    public var decrementUseCount:Dynamic;
-    public var checkUseCount:Dynamic;
-    public var set_destroyOnNoUse:Dynamic;
-    public var get_imageFrame:Dynamic;
-    public var get_atlasFrames:Dynamic;
-    public var set_bitmap:Dynamic;
-    public var fromAssetKey:Dynamic;
-    public var fromClass:Dynamic;
-    public var fromBitmapData:Dynamic;
-    public var fromFrame:Dynamic;
-    public var fromFrames:Dynamic;
-    public var fromGraphic:Dynamic;
-    public var fromRectangle:Dynamic;
-    public var getBitmap:Dynamic;
-    public var createGraphic:Dynamic;
 
     public function addFrameCollection(collection:FlxFramesCollection):Void
     	{

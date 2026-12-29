@@ -2,19 +2,6 @@ package flixel.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxVelocity {
-    // ---- 字段（成员表实证，12 个）----
-    public var moveTowardsObject:Dynamic;
-    public var accelerateTowardsObject:Dynamic;
-    public var moveTowardsMouse:Dynamic;
-    public var moveTowardsTouch:Dynamic;
-    public var accelerateTowardsMouse:Dynamic;
-    public var accelerateTowardsTouch:Dynamic;
-    public var moveTowardsPoint:Dynamic;
-    public var accelerateTowardsPoint:Dynamic;
-    public var velocityFromAngle:Dynamic;
-    public var velocityFromFacing:Dynamic;
-    public var computeVelocity:Dynamic;
-    public var accelerateFromAngle:Dynamic;
 
     public static inline function accelerateFromAngle(source:FlxSprite, radians:Float, acceleration:Float, maxSpeed:Float, resetVelocity:Bool = true):Void
     	{

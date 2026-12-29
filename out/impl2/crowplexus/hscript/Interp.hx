@@ -2,64 +2,6 @@ package crowplexus.hscript;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Interp {
-    // ---- 字段（成员表实证，57 个）----
-    public var resetVariables:Dynamic;
-    public var posInfos:Dynamic;
-    public var initOps:Dynamic;
-    public var setVar:Dynamic;
-    public var assign:Dynamic;
-    public var assignOp:Dynamic;
-    public var evalAssignOp:Dynamic;
-    public var increment:Dynamic;
-    public var execute:Dynamic;
-    public var exprReturn:Dynamic;
-    public var duplicate:Dynamic;
-    public var restore:Dynamic;
-    public var error:Dynamic;
-    public var warn:Dynamic;
-    public var rethrow:Dynamic;
-    public var resolve:Dynamic;
-    public var getOrImportClass:Dynamic;
-    public var expr:Dynamic;
-    public var doWhileLoop:Dynamic;
-    public var whileLoop:Dynamic;
-    public var makeIterator:Dynamic;
-    public var forLoop:Dynamic;
-    public var isMap:Dynamic;
-    public var getMapValue:Dynamic;
-    public var setMapValue:Dynamic;
-    public var get:Dynamic;
-    public var set:Dynamic;
-    public var fcall:Dynamic;
-    public var call:Dynamic;
-    public var cnew:Dynamic;
-    public var resetVariables:Dynamic;
-    public var posInfos:Dynamic;
-    public var initOps:Dynamic;
-    public var setVar:Dynamic;
-    public var assign:Dynamic;
-    public var assignOp:Dynamic;
-    public var evalAssignOp:Dynamic;
-    public var increment:Dynamic;
-    public var execute:Dynamic;
-    public var exprReturn:Dynamic;
-    public var duplicate:Dynamic;
-    public var restore:Dynamic;
-    public var error:Dynamic;
-    public var rethrow:Dynamic;
-    public var resolve:Dynamic;
-    public var expr:Dynamic;
-    public var doWhileLoop:Dynamic;
-    public var whileLoop:Dynamic;
-    public var makeIterator:Dynamic;
-    public var forLoop:Dynamic;
-    public var getMapValue:Dynamic;
-    public var setMapValue:Dynamic;
-    public var get:Dynamic;
-    public var set:Dynamic;
-    public var fcall:Dynamic;
-    public var call:Dynamic;
-    public var cnew:Dynamic;
 
     public function assign():Dynamic {
         throw new haxe.Exception("TODO crowplexus.hscript.Interp.assign");

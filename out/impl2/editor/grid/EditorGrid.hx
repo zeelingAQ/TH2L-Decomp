@@ -2,58 +2,9 @@ package editor.grid;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class EditorGrid {
-    // ---- 字段（成员表实证，51 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var measureSteps:Dynamic;
     public var snapDivision:Dynamic;
-    public var update:Dynamic;
-    public var draw:Dynamic;
-    public var setViewport:Dynamic;
-    public var setTiming:Dynamic;
-    public var setStyle:Dynamic;
-    public var setLaneCount:Dynamic;
-    public var setLaneWidth:Dynamic;
-    public var fitLaneWidthToViewport:Dynamic;
-    public var setBasePixelsPerStep:Dynamic;
-    public var set_measureSteps:Dynamic;
-    public var set_snapDivision:Dynamic;
-    public var setZoom:Dynamic;
-    public var setScroll:Dynamic;
-    public var addScroll:Dynamic;
-    public var setSectionMarkers:Dynamic;
-    public var refreshGrid:Dynamic;
-    public var getPixelsPerStep:Dynamic;
-    public var laneToX:Dynamic;
-    public var laneCenterX:Dynamic;
-    public var getGridWidth:Dynamic;
-    public var getGridHeight:Dynamic;
-    public var containsScreenPoint:Dynamic;
-    public var clampStepToStart:Dynamic;
-    public var originScreenY:Dynamic;
-    public var stepToLocalY:Dynamic;
-    public var stepToY:Dynamic;
-    public var beatToY:Dynamic;
-    public var timeToY:Dynamic;
-    public var screenToStep:Dynamic;
-    public var screenToTime:Dynamic;
-    public var screenToLane:Dynamic;
-    public var getVisibleStepRange:Dynamic;
-    public var stepToSectionIndex:Dynamic;
-    public var rebuildStaticBackground:Dynamic;
-    public var updateLaneDividers:Dynamic;
-    public var updateStepLines:Dynamic;
-    public var getStepDivisionLevel:Dynamic;
-    public var _getStepDiv:Dynamic;
-    public var applySnapColor:Dynamic;
-    public var updateSectionLines:Dynamic;
-    public var ensureStepLineCapacity:Dynamic;
-    public var ensureLaneDividerCapacity:Dynamic;
-    public var raiseLaneDividers:Dynamic;
-    public var ensureSectionLineCapacity:Dynamic;
-    public var makePooledLine:Dynamic;
-    public var applyArgb:Dynamic;
-    public var _clampLineY:Dynamic;
-    public var alignToStepSize:Dynamic;
-    public var lowerBound:Dynamic;
 
     public function _clampLineY():Dynamic {
         throw new haxe.Exception("TODO editor.grid.EditorGrid._clampLineY");

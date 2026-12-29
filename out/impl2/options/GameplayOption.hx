@@ -2,18 +2,6 @@ package options;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class GameplayOption {
-    // ---- 字段（成员表实证，11 个）----
-    public var change:Dynamic;
-    public var getValue:Dynamic;
-    public var setValue:Dynamic;
-    public var setChild:Dynamic;
-    public var get_text:Dynamic;
-    public var set_text:Dynamic;
-    public var change:Dynamic;
-    public var getValue:Dynamic;
-    public var setValue:Dynamic;
-    public var get_text:Dynamic;
-    public var set_text:Dynamic;
 
     public function change()
     	{

@@ -2,23 +2,6 @@ package flixel;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxState {
-    // ---- 字段（成员表实证，16 个）----
-    public var create:Dynamic;
-    public var draw:Dynamic;
-    public var openSubState:Dynamic;
-    public var closeSubState:Dynamic;
-    public var resetSubState:Dynamic;
-    public var destroy:Dynamic;
-    public var switchTo:Dynamic;
-    public var startOutro:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var onFocus:Dynamic;
-    public var onResize:Dynamic;
-    public var tryUpdate:Dynamic;
-    public var get_bgColor:Dynamic;
-    public var set_bgColor:Dynamic;
-    public var get_subStateOpened:Dynamic;
-    public var get_subStateClosed:Dynamic;
 
     public function closeSubState():Void
     	{

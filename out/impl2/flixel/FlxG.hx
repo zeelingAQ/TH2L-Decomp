@@ -2,38 +2,11 @@ package flixel;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxG {
-    // ---- 字段（成员表实证，31 个）----
+    // ---- 字段（成员表实证，4 个）----
     public var updateFramerate:Dynamic;
     public var drawFramerate:Dynamic;
     public var scaleMode:Dynamic;
     public var mouse:Dynamic;
-    public var resizeGame:Dynamic;
-    public var resizeWindow:Dynamic;
-    public var resetGame:Dynamic;
-    public var switchState:Dynamic;
-    public var canSwitchTo:Dynamic;
-    public var resetState:Dynamic;
-    public var overlap:Dynamic;
-    public var pixelPerfectOverlap:Dynamic;
-    public var collide:Dynamic;
-    public var addChildBelowMouse:Dynamic;
-    public var removeChild:Dynamic;
-    public var addPostProcess:Dynamic;
-    public var removePostProcess:Dynamic;
-    public var openURL:Dynamic;
-    public var init:Dynamic;
-    public var initRenderMethod:Dynamic;
-    public var initSave:Dynamic;
-    public var reset:Dynamic;
-    public var set_scaleMode:Dynamic;
-    public var set_mouse:Dynamic;
-    public var set_updateFramerate:Dynamic;
-    public var set_drawFramerate:Dynamic;
-    public var get_fullscreen:Dynamic;
-    public var set_fullscreen:Dynamic;
-    public var get_stage:Dynamic;
-    public var get_state:Dynamic;
-    public var get_onMobile:Dynamic;
 
     public function addChildBelowMouse():Dynamic {
         throw new haxe.Exception("TODO flixel.FlxG.addChildBelowMouse");

@@ -2,11 +2,8 @@ package objects;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class CheckboxThingie {
-    // ---- 字段（成员表实证，4 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var daValue:Dynamic;
-    public var update:Dynamic;
-    public var set_daValue:Dynamic;
-    public var animationFinished:Dynamic;
 
     private function animationFinished(name:String)
     	{

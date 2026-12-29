@@ -2,25 +2,6 @@ package states.editors;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class DialogueEditorState {
-    // ---- 字段（成员表实证，18 个）----
-    public var create:Dynamic;
-    public var addEditorBox:Dynamic;
-    public var addDialogueLineUI:Dynamic;
-    public var copyDefaultLine:Dynamic;
-    public var updateTextBox:Dynamic;
-    public var reloadCharacter:Dynamic;
-    public var reloadText:Dynamic;
-    public var update:Dynamic;
-    public var changeText:Dynamic;
-    public var characterAnimSpeed:Dynamic;
-    public var loadDialogue:Dynamic;
-    public var onLoadComplete:Dynamic;
-    public var onLoadCancel:Dynamic;
-    public var onLoadError:Dynamic;
-    public var saveDialogue:Dynamic;
-    public var onSaveComplete:Dynamic;
-    public var onSaveCancel:Dynamic;
-    public var onSaveError:Dynamic;
 
     function addDialogueLineUI() {
     		var tab_group = UI_box.getTab('Dialogue Line').menu;

@@ -2,22 +2,6 @@ package crowplexus.iris;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Iris {
-    // ---- 字段（成员表实证，15 个）----
-    public var get_name:Dynamic;
-    public var execute:Dynamic;
-    public var parse:Dynamic;
-    public var preset:Dynamic;
-    public var get:Dynamic;
-    public var set:Dynamic;
-    public var call:Dynamic;
-    public var exists:Dynamic;
-    public var destroy:Dynamic;
-    public var addBlocklistImport:Dynamic;
-    public var addProxyImport:Dynamic;
-    public var getProxiedImport:Dynamic;
-    public var getDefaultPos:Dynamic;
-    public var fixScriptName:Dynamic;
-    public var destroyAll:Dynamic;
 
     public function __default_error():Dynamic {
         throw new haxe.Exception("TODO crowplexus.iris.Iris.__default_error");

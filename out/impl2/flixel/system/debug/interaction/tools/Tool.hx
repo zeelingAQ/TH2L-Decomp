@@ -2,20 +2,6 @@ package flixel.system.debug.interaction.tools;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Tool {
-    // ---- 字段（成员表实证，13 个）----
-    public var init:Dynamic;
-    public var update:Dynamic;
-    public var draw:Dynamic;
-    public var activate:Dynamic;
-    public var deactivate:Dynamic;
-    public var destroy:Dynamic;
-    public var isActive:Dynamic;
-    public var setButton:Dynamic;
-    public var setCursor:Dynamic;
-    public var setCursorInUse:Dynamic;
-    public var useDefaultCursor:Dynamic;
-    public var onButtonClicked:Dynamic;
-    public var getName:Dynamic;
 
     public function activate():Dynamic {
         throw new haxe.Exception("TODO flixel.system.debug.interaction.tools.Tool.activate");

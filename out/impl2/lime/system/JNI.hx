@@ -2,18 +2,6 @@ package lime.system;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class JNI {
-    // ---- 字段（成员表实证，11 个）----
-    public var transformClassName:Dynamic;
-    public var callMember:Dynamic;
-    public var callStatic:Dynamic;
-    public var createMemberField:Dynamic;
-    public var createMemberMethod:Dynamic;
-    public var createStaticField:Dynamic;
-    public var createStaticMethod:Dynamic;
-    public var getEnv:Dynamic;
-    public var init:Dynamic;
-    public var onCallback:Dynamic;
-    public var postUICallback:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO lime.system.JNI.boot");

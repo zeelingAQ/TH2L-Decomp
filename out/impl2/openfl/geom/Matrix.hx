@@ -2,46 +2,6 @@ package openfl.geom;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Matrix {
-    // ---- 字段（成员表实证，39 个）----
-    public var clone:Dynamic;
-    public var toString:Dynamic;
-    public var clone:Dynamic;
-    public var copyFrom:Dynamic;
-    public var equals:Dynamic;
-    public var clone:Dynamic;
-    public var concat:Dynamic;
-    public var copyColumnFrom:Dynamic;
-    public var copyColumnTo:Dynamic;
-    public var copyFrom:Dynamic;
-    public var copyRowFrom:Dynamic;
-    public var copyRowTo:Dynamic;
-    public var createBox:Dynamic;
-    public var createGradientBox:Dynamic;
-    public var deltaTransformPoint:Dynamic;
-    public var equals:Dynamic;
-    public var identity:Dynamic;
-    public var invert:Dynamic;
-    public var rotate:Dynamic;
-    public var scale:Dynamic;
-    public var setRotation:Dynamic;
-    public var setTo:Dynamic;
-    public var to3DString:Dynamic;
-    public var toMozString:Dynamic;
-    public var toString:Dynamic;
-    public var transformPoint:Dynamic;
-    public var translate:Dynamic;
-    public var toArray:Dynamic;
-    public var __cleanValues:Dynamic;
-    public var __toMatrix3:Dynamic;
-    public var __transformInversePoint:Dynamic;
-    public var __transformInverseX:Dynamic;
-    public var __transformInverseY:Dynamic;
-    public var __transformPoint:Dynamic;
-    public var __transformX:Dynamic;
-    public var __transformY:Dynamic;
-    public var __translateTransformed:Dynamic;
-    public var clone:Dynamic;
-    public var toString:Dynamic;
 
     public function __cleanValues():Dynamic {
         throw new haxe.Exception("TODO openfl.geom.Matrix.__cleanValues");

@@ -2,30 +2,6 @@ package flixel.graphics.frames;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxFramesCollection {
-    // ---- 字段（成员表实证，23 个）----
-    public var getByName:Dynamic;
-    public var exists:Dynamic;
-    public var getByIndex:Dynamic;
-    public var getIndexByName:Dynamic;
-    public var getFrameIndex:Dynamic;
-    public var destroy:Dynamic;
-    public var addEmptyFrame:Dynamic;
-    public var addSpriteSheetFrame:Dynamic;
-    public var addAtlasFrame:Dynamic;
-    public var getAllByPrefix:Dynamic;
-    public var forEachByPrefix:Dynamic;
-    public var setFrameOffset:Dynamic;
-    public var addFrameOffset:Dynamic;
-    public var setFramesOffsetByPrefix:Dynamic;
-    public var addFramesOffsetByPrefix:Dynamic;
-    public var setFrameDuration:Dynamic;
-    public var checkFrame:Dynamic;
-    public var pushFrame:Dynamic;
-    public var addBorder:Dynamic;
-    public var toString:Dynamic;
-    public var get_numFrames:Dynamic;
-    public var get_framesHash:Dynamic;
-    public var set_framesHash:Dynamic;
 
     public function addAtlasFrame(frame:FlxRect, sourceSize:FlxPoint, offset:FlxPoint, ?name:String, angle:FlxFrameAngle = 0, flipX = false, flipY = false,
     			duration = 0.0):FlxFrame

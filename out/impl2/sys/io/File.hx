@@ -2,14 +2,6 @@ package sys.io;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class File {
-    // ---- 字段（成员表实证，7 个）----
-    public var getContent:Dynamic;
-    public var getBytes:Dynamic;
-    public var saveContent:Dynamic;
-    public var saveBytes:Dynamic;
-    public var read:Dynamic;
-    public var write:Dynamic;
-    public var copy:Dynamic;
 
     public static function copy(srcPath:String, dstPath:String):Void {}
     public static function getBytes(path:String):haxe.io.Bytes

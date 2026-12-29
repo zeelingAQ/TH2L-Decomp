@@ -2,21 +2,9 @@ package editor.controllers;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class HistoryController {
-    // ---- 字段（成员表实证，14 个）----
-    public var push:Dynamic;
-    public var undo:Dynamic;
-    public var redo:Dynamic;
-    public var clear:Dynamic;
-    public var get_canUndo:Dynamic;
-    public var get_canRedo:Dynamic;
-    public var _apply:Dynamic;
-    public var _addWithSustain:Dynamic;
-    public var push:Dynamic;
-    public var undo:Dynamic;
-    public var redo:Dynamic;
+    // ---- 字段（成员表实证，2 个）----
     public var canUndo:Dynamic;
     public var canRedo:Dynamic;
-    public var clear:Dynamic;
 
     public function _addWithSustain():Dynamic {
         throw new haxe.Exception("TODO editor.controllers.HistoryController._addWithSustain");

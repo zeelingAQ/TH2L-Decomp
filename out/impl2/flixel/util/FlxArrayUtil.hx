@@ -2,22 +2,6 @@ package flixel.util;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxArrayUtil {
-    // ---- 字段（成员表实证，15 个）----
-    public var setLength_Int:Dynamic;
-    public var flatten2DArray_Int:Dynamic;
-    public var fastSplice_flixel_tweens_FlxTween:Dynamic;
-    public var fastSplice_flixel_util_FlxTimer:Dynamic;
-    public var swapAndPop_fastSplice_T:Dynamic;
-    public var swapByIndex:Dynamic;
-    public var safeSwapByIndex:Dynamic;
-    public var swap:Dynamic;
-    public var safeSwap:Dynamic;
-    public var clearArray:Dynamic;
-    public var equals:Dynamic;
-    public var last:Dynamic;
-    public var safePush:Dynamic;
-    public var contains:Dynamic;
-    public var safeContains:Dynamic;
 
     public function clearArray():Dynamic {
         throw new haxe.Exception("TODO flixel.util.FlxArrayUtil.clearArray");

@@ -2,23 +2,6 @@ package options;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class NotesColorSubState {
-    // ---- 字段（成员表实证，16 个）----
-    public var updateTip:Dynamic;
-    public var update:Dynamic;
-    public var pointerOverlaps:Dynamic;
-    public var pointerX:Dynamic;
-    public var pointerY:Dynamic;
-    public var pointerFlxPoint:Dynamic;
-    public var centerHexTypeLine:Dynamic;
-    public var changeSelectionMode:Dynamic;
-    public var changeSelectionNote:Dynamic;
-    public var makeColorAlphabet:Dynamic;
-    public var spawnNotes:Dynamic;
-    public var updateNotes:Dynamic;
-    public var updateColors:Dynamic;
-    public var setShaderColor:Dynamic;
-    public var getShaderColor:Dynamic;
-    public var getShader:Dynamic;
 
     function centerHexTypeLine()
     	{

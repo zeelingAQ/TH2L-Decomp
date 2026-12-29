@@ -2,22 +2,6 @@ package flixel.util;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxSave {
-    // ---- 字段（成员表实证，15 个）----
-    public var destroy:Dynamic;
-    public var bind:Dynamic;
-    public var mergeDataFrom:Dynamic;
-    public var mergeData:Dynamic;
-    public var close:Dynamic;
-    public var flush:Dynamic;
-    public var erase:Dynamic;
-    public var checkStatus:Dynamic;
-    public var get_name:Dynamic;
-    public var get_path:Dynamic;
-    public var get_isBound:Dynamic;
-    public var isEmpty:Dynamic;
-    public var hasInvalidChars:Dynamic;
-    public var validate:Dynamic;
-    public var validateAndWarn:Dynamic;
 
     public function bind(name:String, ?path:String, ?backupParser:(String, Exception)->Null<Any>):Bool
     	{

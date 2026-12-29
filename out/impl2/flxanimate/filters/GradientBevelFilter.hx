@@ -2,73 +2,11 @@ package flxanimate.filters;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class GradientBevelFilter {
-    // ---- 字段（成员表实证，66 个）----
-    public var get_type:Dynamic;
-    public var get_colors:Dynamic;
-    public var get_alphas:Dynamic;
-    public var get_ratios:Dynamic;
-    public var get_type:Dynamic;
-    public var get_colors:Dynamic;
-    public var get_alphas:Dynamic;
-    public var get_ratios:Dynamic;
+    // ---- 字段（成员表实证，4 个）----
     public var alphas:Dynamic;
     public var colors:Dynamic;
     public var ratios:Dynamic;
     public var type:Dynamic;
-    public var clone:Dynamic;
-    public var __initShader:Dynamic;
-    public var __updateSize:Dynamic;
-    public var __calculateNumShaderPasses:Dynamic;
-    public var __setColorBitmap:Dynamic;
-    public var get_alphas:Dynamic;
-    public var set_alphas:Dynamic;
-    public var get_angle:Dynamic;
-    public var set_angle:Dynamic;
-    public var get_blurX:Dynamic;
-    public var set_blurX:Dynamic;
-    public var get_blurY:Dynamic;
-    public var set_blurY:Dynamic;
-    public var get_colors:Dynamic;
-    public var set_colors:Dynamic;
-    public var get_distance:Dynamic;
-    public var set_distance:Dynamic;
-    public var get_knockout:Dynamic;
-    public var set_knockout:Dynamic;
-    public var get_quality:Dynamic;
-    public var set_quality:Dynamic;
-    public var get_ratios:Dynamic;
-    public var set_ratios:Dynamic;
-    public var get_strength:Dynamic;
-    public var set_strength:Dynamic;
-    public var get_type:Dynamic;
-    public var set_type:Dynamic;
-    public var clone:Dynamic;
-    public var __initShader:Dynamic;
-    public var __updateSize:Dynamic;
-    public var __calculateNumShaderPasses:Dynamic;
-    public var __setColorBitmap:Dynamic;
-    public var get_alphas:Dynamic;
-    public var set_alphas:Dynamic;
-    public var get_angle:Dynamic;
-    public var set_angle:Dynamic;
-    public var get_blurX:Dynamic;
-    public var set_blurX:Dynamic;
-    public var get_blurY:Dynamic;
-    public var set_blurY:Dynamic;
-    public var get_colors:Dynamic;
-    public var set_colors:Dynamic;
-    public var get_distance:Dynamic;
-    public var set_distance:Dynamic;
-    public var get_knockout:Dynamic;
-    public var set_knockout:Dynamic;
-    public var get_quality:Dynamic;
-    public var set_quality:Dynamic;
-    public var get_ratios:Dynamic;
-    public var set_ratios:Dynamic;
-    public var get_strength:Dynamic;
-    public var set_strength:Dynamic;
-    public var get_type:Dynamic;
-    public var set_type:Dynamic;
 
     public function __calculateNumShaderPasses():Dynamic {
         throw new haxe.Exception("TODO flxanimate.filters.GradientBevelFilter.__calculateNumShaderPasses");

@@ -2,15 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Tileset {
-    // ---- 字段（成员表实证，8 个）----
-    public var addRect:Dynamic;
-    public var clone:Dynamic;
-    public var hasRect:Dynamic;
-    public var getRect:Dynamic;
-    public var getRectID:Dynamic;
-    public var get_bitmapData:Dynamic;
-    public var set_bitmapData:Dynamic;
-    public var get_numRects:Dynamic;
 
     public function addRect():Dynamic {
         throw new haxe.Exception("TODO openfl.display.Tileset.addRect");

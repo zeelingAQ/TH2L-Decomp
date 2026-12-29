@@ -2,18 +2,6 @@ package openfl.filters;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ShaderFilter {
-    // ---- 字段（成员表实证，11 个）----
-    public var clone:Dynamic;
-    public var invalidate:Dynamic;
-    public var get_topExtension:Dynamic;
-    public var set_topExtension:Dynamic;
-    public var get_bottomExtension:Dynamic;
-    public var set_bottomExtension:Dynamic;
-    public var get_leftExtension:Dynamic;
-    public var set_leftExtension:Dynamic;
-    public var get_rightExtension:Dynamic;
-    public var set_rightExtension:Dynamic;
-    public var __initShader:Dynamic;
 
     public function __initShader():Dynamic {
         throw new haxe.Exception("TODO openfl.filters.ShaderFilter.__initShader");

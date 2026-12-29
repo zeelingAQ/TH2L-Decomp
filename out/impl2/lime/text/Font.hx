@@ -2,24 +2,6 @@ package lime.text;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Font {
-    // ---- 字段（成员表实证，17 个）----
-    public var decompose:Dynamic;
-    public var getGlyph:Dynamic;
-    public var getGlyphs:Dynamic;
-    public var getGlyphMetrics:Dynamic;
-    public var renderGlyph:Dynamic;
-    public var renderGlyphs:Dynamic;
-    public var __copyFrom:Dynamic;
-    public var __fromBytes:Dynamic;
-    public var __fromFile:Dynamic;
-    public var __initializeSource:Dynamic;
-    public var __loadFromName:Dynamic;
-    public var __setSize:Dynamic;
-    public var fromBytes:Dynamic;
-    public var fromFile:Dynamic;
-    public var loadFromBytes:Dynamic;
-    public var loadFromFile:Dynamic;
-    public var loadFromName:Dynamic;
 
     public function __copyFrom():Dynamic {
         throw new haxe.Exception("TODO lime.text.Font.__copyFrom");

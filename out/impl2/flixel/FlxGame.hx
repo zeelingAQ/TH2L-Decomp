@@ -2,24 +2,6 @@ package flixel;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxGame {
-    // ---- 字段（成员表实证，17 个）----
-    public var setFilters:Dynamic;
-    public var create:Dynamic;
-    public var onFocus:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var onResize:Dynamic;
-    public var resizeGame:Dynamic;
-    public var onEnterFrame:Dynamic;
-    public var resetGame:Dynamic;
-    public var switchState:Dynamic;
-    public var gameStart:Dynamic;
-    public var step:Dynamic;
-    public var handleReplayRequests:Dynamic;
-    public var update:Dynamic;
-    public var updateElapsed:Dynamic;
-    public var updateInput:Dynamic;
-    public var draw:Dynamic;
-    public var getTicks:Dynamic;
 
     public function __default_getTimer():Dynamic {
         throw new haxe.Exception("TODO flixel.FlxGame.__default_getTimer");

@@ -2,44 +2,6 @@ package flixel.system.debug.interaction;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Interaction {
-    // ---- 字段（成员表实证，37 个）----
-    public var handleDebuggerVisibilityChanged:Dynamic;
-    public var updateMouse:Dynamic;
-    public var handleMouseClick:Dynamic;
-    public var belongsToDebugger:Dynamic;
-    public var handleMouseInDebugger:Dynamic;
-    public var handleKeyEvent:Dynamic;
-    public var countToolsWithUIButton:Dynamic;
-    public var addTool:Dynamic;
-    public var removeTool:Dynamic;
-    public var autoResize:Dynamic;
-    public var resizeByTotal:Dynamic;
-    public var destroy:Dynamic;
-    public var isActive:Dynamic;
-    public var update:Dynamic;
-    public var postDraw:Dynamic;
-    public var getDebugGraphics:Dynamic;
-    public var drawItemsSelection:Dynamic;
-    public var getTool:Dynamic;
-    public var toggleVisible:Dynamic;
-    public var registerCustomCursor:Dynamic;
-    public var updateCustomCursors:Dynamic;
-    public var saveSystemCursorInfo:Dynamic;
-    public var restoreSystemCursor:Dynamic;
-    public var setActiveTool:Dynamic;
-    public var setSystemCursorVisibility:Dynamic;
-    public var setToolsCursorVisibility:Dynamic;
-    public var clearSelection:Dynamic;
-    public var keyPressed:Dynamic;
-    public var keyJustPressed:Dynamic;
-    public var isInUse:Dynamic;
-    public var getItemsWithinState:Dynamic;
-    public var findItemsWithinState:Dynamic;
-    public var addItemsWithinState:Dynamic;
-    public var getTopItemWithinState:Dynamic;
-    public var findItemsWithinArea:Dynamic;
-    public var addItemsWithinArea:Dynamic;
-    public var getTopItemWithinArea:Dynamic;
 
     public function addItemsWithinArea(items:Array<FlxObject>, members:Array<FlxBasic>, area:FlxRect):Void
     	{

@@ -2,21 +2,6 @@ package openfl.desktop;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class NativeApplication {
-    // ---- 字段（成员表实证，14 个）----
-    public var get_activeWindow:Dynamic;
-    public var get_applicationID:Dynamic;
-    public var get_isCompiledAOT:Dynamic;
-    public var get_openedWindows:Dynamic;
-    public var exit:Dynamic;
-    public var isSetAsDefaultApplication:Dynamic;
-    public var removeAsDefaultApplication:Dynamic;
-    public var setAsDefaultApplication:Dynamic;
-    public var get_nativeApplication:Dynamic;
-    public var get_supportsDefaultApplication:Dynamic;
-    public var get_supportsDockIcon:Dynamic;
-    public var get_supportsMenu:Dynamic;
-    public var get_supportsStartAtLogin:Dynamic;
-    public var get_supportsSystemTrayIcon:Dynamic;
 
     public function exit():Void
     	{

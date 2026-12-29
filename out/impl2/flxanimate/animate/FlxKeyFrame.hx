@@ -2,48 +2,13 @@ package flxanimate.animate;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxKeyFrame {
-    // ---- 字段（成员表实证，41 个）----
-    public var name:Dynamic;
-    public var toString:Dynamic;
-    public var name:Dynamic;
-    public var toString:Dynamic;
-    public var name:Dynamic;
-    public var toString:Dynamic;
+    // ---- 字段（成员表实证，6 个）----
     public var name:Dynamic;
     public var classicTween:Dynamic;
     public var index:Dynamic;
     public var duration:Dynamic;
     public var colorEffect:Dynamic;
     public var filters:Dynamic;
-    public var set_duration:Dynamic;
-    public var set_filters:Dynamic;
-    public var getFrameIndices:Dynamic;
-    public var update:Dynamic;
-    public var updateRender:Dynamic;
-    public var add:Dynamic;
-    public var get:Dynamic;
-    public var getList:Dynamic;
-    public var remove:Dynamic;
-    public var fireCallbacks:Dynamic;
-    public var removeCallbacks:Dynamic;
-    public var clone:Dynamic;
-    public var destroy:Dynamic;
-    public var toString:Dynamic;
-    public var set_colorEffect:Dynamic;
-    public var set_index:Dynamic;
-    public var set_name:Dynamic;
-    public var set_classicTween:Dynamic;
-    public var name:Dynamic;
-    public var fireCallbacks:Dynamic;
-    public var removeCallbacks:Dynamic;
-    public var toString:Dynamic;
-    public var get:Dynamic;
-    public var remove:Dynamic;
-    public var update:Dynamic;
-    public var name:Dynamic;
-    public var toString:Dynamic;
-    public var add:Dynamic;
-    public var remove:Dynamic;
 
     public function add():Dynamic {
         throw new haxe.Exception("TODO flxanimate.animate.FlxKeyFrame.add");

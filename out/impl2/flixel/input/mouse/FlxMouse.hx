@@ -2,55 +2,11 @@ package flixel.input.mouse;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxMouse {
-    // ---- 字段（成员表实证，48 个）----
-    public var get_justReleased:Dynamic;
-    public var get_released:Dynamic;
-    public var get_pressed:Dynamic;
-    public var get_justPressed:Dynamic;
+    // ---- 字段（成员表实证，4 个）----
     public var justMoved:Dynamic;
     public var justReleased:Dynamic;
     public var visible:Dynamic;
     public var useSystemCursor:Dynamic;
-    public var load:Dynamic;
-    public var unload:Dynamic;
-    public var destroy:Dynamic;
-    public var reset:Dynamic;
-    public var update:Dynamic;
-    public var onFocus:Dynamic;
-    public var onFocusLost:Dynamic;
-    public var onGameStart:Dynamic;
-    public var onMouseWheel:Dynamic;
-    public var onMouseLeave:Dynamic;
-    public var get_justMoved:Dynamic;
-    public var get_deltaX:Dynamic;
-    public var get_deltaY:Dynamic;
-    public var get_deltaScreenX:Dynamic;
-    public var get_deltaScreenY:Dynamic;
-    public var get_pressed:Dynamic;
-    public var get_justPressed:Dynamic;
-    public var get_released:Dynamic;
-    public var get_justReleased:Dynamic;
-    public var get_justPressedTimeInTicks:Dynamic;
-    public var get_pressedRight:Dynamic;
-    public var get_justPressedRight:Dynamic;
-    public var get_releasedRight:Dynamic;
-    public var get_justReleasedRight:Dynamic;
-    public var get_justPressedTimeInTicksRight:Dynamic;
-    public var get_pressedMiddle:Dynamic;
-    public var get_justPressedMiddle:Dynamic;
-    public var get_releasedMiddle:Dynamic;
-    public var get_justReleasedMiddle:Dynamic;
-    public var get_justPressedTimeInTicksMiddle:Dynamic;
-    public var showSystemCursor:Dynamic;
-    public var hideSystemCursor:Dynamic;
-    public var set_useSystemCursor:Dynamic;
-    public var showCursor:Dynamic;
-    public var hideCursor:Dynamic;
-    public var set_visible:Dynamic;
-    public var record:Dynamic;
-    public var playback:Dynamic;
-    public var get__cursor:Dynamic;
-    public var set__cursor:Dynamic;
 
     public function destroy():Void
     	{

@@ -2,26 +2,9 @@ package flixel.animation;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxAnimation {
-    // ---- 字段（成员表实证，19 个）----
+    // ---- 字段（成员表实证，2 个）----
     public var frameRate:Dynamic;
     public var curFrame:Dynamic;
-    public var destroy:Dynamic;
-    public var play:Dynamic;
-    public var restart:Dynamic;
-    public var stop:Dynamic;
-    public var reset:Dynamic;
-    public var finish:Dynamic;
-    public var pause:Dynamic;
-    public var resume:Dynamic;
-    public var reverse:Dynamic;
-    public var update:Dynamic;
-    public var getCurrentFrameDuration:Dynamic;
-    public var clone:Dynamic;
-    public var set_frameRate:Dynamic;
-    public var set_curFrame:Dynamic;
-    public var get_numFrames:Dynamic;
-    public var get_delay:Dynamic;
-    public var set_delay:Dynamic;
 
     override public function clone(newParent:FlxAnimationController):FlxAnimation
     	{

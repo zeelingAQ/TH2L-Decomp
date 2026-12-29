@@ -2,22 +2,6 @@ package lime.net.curl;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class CURL {
-    // ---- 字段（成员表实证，15 个）----
-    public var cleanup:Dynamic;
-    public var clone:Dynamic;
-    public var escape:Dynamic;
-    public var getInfo:Dynamic;
-    public var pause:Dynamic;
-    public var perform:Dynamic;
-    public var reset:Dynamic;
-    public var setOption:Dynamic;
-    public var unescape:Dynamic;
-    public var getDate:Dynamic;
-    public var globalCleanup:Dynamic;
-    public var globalInit:Dynamic;
-    public var strerror:Dynamic;
-    public var version:Dynamic;
-    public var versionInfo:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO lime.net.curl.CURL.boot");

@@ -2,14 +2,6 @@ package flxanimate;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychFlxAnimate {
-    // ---- 字段（成员表实证，7 个）----
-    public var readAtlasText:Dynamic;
-    public var loadAtlasEx:Dynamic;
-    public var draw:Dynamic;
-    public var destroy:Dynamic;
-    public var _removeBOM:Dynamic;
-    public var pauseAnimation:Dynamic;
-    public var resumeAnimation:Dynamic;
 
     function _removeBOM(str:String) //Removes BOM byte order indicator
     	{

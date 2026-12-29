@@ -2,18 +2,6 @@ package chart;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class EventHandler {
-    // ---- 字段（成员表实证，11 个）----
-    public var makeBadAppleTransform:Dynamic;
-    public var buildBadAppleTransform:Dynamic;
-    public var getCharacterColor:Dynamic;
-    public var applyBadAppleTransform:Dynamic;
-    public var tweenBadAppleTransform:Dynamic;
-    public var parseScreenShakePair:Dynamic;
-    public var eventPushed:Dynamic;
-    public var eventPushedUnique:Dynamic;
-    public var eventEarlyTrigger:Dynamic;
-    public var resetState:Dynamic;
-    public var triggerEvent:Dynamic;
 
     public function applyBadAppleTransform():Dynamic {
         throw new haxe.Exception("TODO chart.EventHandler.applyBadAppleTransform");

@@ -2,35 +2,10 @@ package states.editors;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class StageEditorMetaSprite {
-    // ---- 字段（成员表实证，28 个）----
+    // ---- 字段（成员表实证，3 个）----
     public var image:Dynamic;
     public var color:Dynamic;
     public var antialiasing:Dynamic;
-    public var get_visible:Dynamic;
-    public var set_visible:Dynamic;
-    public var get_x:Dynamic;
-    public var set_x:Dynamic;
-    public var get_y:Dynamic;
-    public var set_y:Dynamic;
-    public var get_alpha:Dynamic;
-    public var set_alpha:Dynamic;
-    public var get_angle:Dynamic;
-    public var set_angle:Dynamic;
-    public var color:Dynamic;
-    public var set_color:Dynamic;
-    public var image:Dynamic;
-    public var set_image:Dynamic;
-    public var setScrollFactor:Dynamic;
-    public var antialiasing:Dynamic;
-    public var set_antialiasing:Dynamic;
-    public var setScale:Dynamic;
-    public var get_flipX:Dynamic;
-    public var set_flipX:Dynamic;
-    public var get_flipY:Dynamic;
-    public var set_flipY:Dynamic;
-    public var formatToJson:Dynamic;
-    public var update:Dynamic;
-    public var draw:Dynamic;
 
     override function draw()
     	{

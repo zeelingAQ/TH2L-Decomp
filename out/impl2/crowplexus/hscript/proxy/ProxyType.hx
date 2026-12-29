@@ -2,45 +2,6 @@ package crowplexus.hscript.proxy;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ProxyType {
-    // ---- 字段（成员表实证，38 个）----
-    public var getClass:Dynamic;
-    public var getEnum:Dynamic;
-    public var getSuperClass:Dynamic;
-    public var getClassName:Dynamic;
-    public var getEnumName:Dynamic;
-    public var resolveClass:Dynamic;
-    public var resolveEnum:Dynamic;
-    public var createInstance:Dynamic;
-    public var createEmptyInstance:Dynamic;
-    public var createEnum:Dynamic;
-    public var createEnumIndex:Dynamic;
-    public var getInstanceFields:Dynamic;
-    public var getClassFields:Dynamic;
-    public var getEnumConstructs:Dynamic;
-    public var typeof:Dynamic;
-    public var enumConstructor:Dynamic;
-    public var enumParameters:Dynamic;
-    public var allEnums:Dynamic;
-    public var getClass:Dynamic;
-    public var getEnum:Dynamic;
-    public var getSuperClass:Dynamic;
-    public var getClassName:Dynamic;
-    public var getEnumName:Dynamic;
-    public var resolveClass:Dynamic;
-    public var resolveEnum:Dynamic;
-    public var createInstance:Dynamic;
-    public var createEmptyInstance:Dynamic;
-    public var createEnum:Dynamic;
-    public var createEnumIndex:Dynamic;
-    public var getInstanceFields:Dynamic;
-    public var getClassFields:Dynamic;
-    public var getEnumConstructs:Dynamic;
-    public var typeof:Dynamic;
-    public var enumEq:Dynamic;
-    public var enumConstructor:Dynamic;
-    public var enumParameters:Dynamic;
-    public var enumIndex:Dynamic;
-    public var allEnums:Dynamic;
 
     public function allEnums():Dynamic {
         throw new haxe.Exception("TODO crowplexus.hscript.proxy.ProxyType.allEnums");

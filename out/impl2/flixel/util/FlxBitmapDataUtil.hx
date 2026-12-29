@@ -2,16 +2,6 @@ package flixel.util;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxBitmapDataUtil {
-    // ---- 字段（成员表实证，9 个）----
-    public var merge:Dynamic;
-    public var mergeColorComponent:Dynamic;
-    public var compare:Dynamic;
-    public var getDiff:Dynamic;
-    public var getMemorySize:Dynamic;
-    public var replaceColor:Dynamic;
-    public var addSpacesAndBorders:Dynamic;
-    public var copyBorderPixels:Dynamic;
-    public var generateRotations:Dynamic;
 
     public static function addSpacesAndBorders(bitmapData:BitmapData, ?frameSize:FlxPoint, ?spacing:FlxPoint, ?border:FlxPoint, ?region:FlxRect):BitmapData
     	{

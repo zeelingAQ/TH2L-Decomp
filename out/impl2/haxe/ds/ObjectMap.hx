@@ -2,65 +2,6 @@ package haxe.ds;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class ObjectMap {
-    // ---- 字段（成员表实证，58 个）----
-    public var exists:Dynamic;
-    public var set:Dynamic;
-    public var clear:Dynamic;
-    public var get:Dynamic;
-    public var set:Dynamic;
-    public var exists:Dynamic;
-    public var get:Dynamic;
-    public var keyValueIterator:Dynamic;
-    public var remove:Dynamic;
-    public var set:Dynamic;
-    public var iterator:Dynamic;
-    public var get:Dynamic;
-    public var set:Dynamic;
-    public var exists:Dynamic;
-    public var remove:Dynamic;
-    public var keys:Dynamic;
-    public var iterator:Dynamic;
-    public var keyValueIterator:Dynamic;
-    public var copy:Dynamic;
-    public var toString:Dynamic;
-    public var clear:Dynamic;
-    public var clear:Dynamic;
-    public var copy:Dynamic;
-    public var exists:Dynamic;
-    public var get:Dynamic;
-    public var keyValueIterator:Dynamic;
-    public var keys:Dynamic;
-    public var iterator:Dynamic;
-    public var remove:Dynamic;
-    public var set:Dynamic;
-    public var toString:Dynamic;
-    public var get:Dynamic;
-    public var set:Dynamic;
-    public var get:Dynamic;
-    public var set:Dynamic;
-    public var remove:Dynamic;
-    public var exists:Dynamic;
-    public var toString:Dynamic;
-    public var clear:Dynamic;
-    public var copy:Dynamic;
-    public var exists:Dynamic;
-    public var get:Dynamic;
-    public var keyValueIterator:Dynamic;
-    public var keys:Dynamic;
-    public var iterator:Dynamic;
-    public var remove:Dynamic;
-    public var set:Dynamic;
-    public var toString:Dynamic;
-    public var clear:Dynamic;
-    public var copy:Dynamic;
-    public var exists:Dynamic;
-    public var get:Dynamic;
-    public var keyValueIterator:Dynamic;
-    public var keys:Dynamic;
-    public var iterator:Dynamic;
-    public var remove:Dynamic;
-    public var set:Dynamic;
-    public var toString:Dynamic;
 
     public function clear():Dynamic {
         throw new haxe.Exception("TODO haxe.ds.ObjectMap.clear");

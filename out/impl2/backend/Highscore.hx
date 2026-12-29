@@ -2,19 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Highscore {
-    // ---- 字段（成员表实证，12 个）----
-    public var resetSong:Dynamic;
-    public var resetWeek:Dynamic;
-    public var saveScore:Dynamic;
-    public var saveWeekScore:Dynamic;
-    public var setScore:Dynamic;
-    public var setWeekScore:Dynamic;
-    public var setRating:Dynamic;
-    public var formatSong:Dynamic;
-    public var getScore:Dynamic;
-    public var getRating:Dynamic;
-    public var getWeekScore:Dynamic;
-    public var load:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO backend.Highscore.boot");

@@ -2,71 +2,8 @@ package lime.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Vector4 {
-    // ---- 字段（成员表实证，64 个）----
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var add:Dynamic;
-    public var clone:Dynamic;
-    public var copyFrom:Dynamic;
-    public var crossProduct:Dynamic;
-    public var decrementBy:Dynamic;
-    public var dotProduct:Dynamic;
-    public var equals:Dynamic;
-    public var incrementBy:Dynamic;
-    public var nearEquals:Dynamic;
-    public var negate:Dynamic;
-    public var normalize:Dynamic;
-    public var project:Dynamic;
-    public var scaleBy:Dynamic;
-    public var setTo:Dynamic;
-    public var subtract:Dynamic;
-    public var toString:Dynamic;
-    public var get_length:Dynamic;
-    public var get_lengthSquared:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var toString:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var subtract:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var add:Dynamic;
-    public var clone:Dynamic;
-    public var copyFrom:Dynamic;
-    public var crossProduct:Dynamic;
-    public var decrementBy:Dynamic;
-    public var dotProduct:Dynamic;
-    public var equals:Dynamic;
-    public var incrementBy:Dynamic;
-    public var nearEquals:Dynamic;
-    public var negate:Dynamic;
-    public var normalize:Dynamic;
-    public var project:Dynamic;
-    public var scaleBy:Dynamic;
-    public var setTo:Dynamic;
-    public var subtract:Dynamic;
-    public var toString:Dynamic;
-    public var get_length:Dynamic;
-    public var get_lengthSquared:Dynamic;
-    public var angleBetween:Dynamic;
-    public var distance:Dynamic;
-    public var distanceSquared:Dynamic;
-    public var get_X_AXIS:Dynamic;
-    public var get_Y_AXIS:Dynamic;
-    public var get_Z_AXIS:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
-    public var get_length:Dynamic;
-    public var toString:Dynamic;
+    // ---- 字段（成员表实证，1 个）----
     public var length:Dynamic;
-    public var toString:Dynamic;
 
     public inline function add(a:Vector4, result:Vector4 = null):Vector4
     	{

@@ -2,34 +2,6 @@ package flixel.util;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxStringUtil {
-    // ---- 字段（成员表实证，27 个）----
-    public var formatTicks:Dynamic;
-    public var formatTime:Dynamic;
-    public var formatArray:Dynamic;
-    public var formatStringMap:Dynamic;
-    public var formatMoney:Dynamic;
-    public var formatBytes:Dynamic;
-    public var filterDigits:Dynamic;
-    public var htmlFormat:Dynamic;
-    public var getClassName:Dynamic;
-    public var getEnumName:Dynamic;
-    public var formatPackage:Dynamic;
-    public var getHost:Dynamic;
-    public var getDomain:Dynamic;
-    public var sameClassName:Dynamic;
-    public var toIntArray:Dynamic;
-    public var toFloatArray:Dynamic;
-    public var arrayToCSV:Dynamic;
-    public var bitmapToCSV:Dynamic;
-    public var imageToCSV:Dynamic;
-    public var getDebugString:Dynamic;
-    public var contains:Dynamic;
-    public var remove:Dynamic;
-    public var insert:Dynamic;
-    public var sortAlphabetically:Dynamic;
-    public var isNullOrEmpty:Dynamic;
-    public var toUnderscoreCase:Dynamic;
-    public var toTitleCase:Dynamic;
 
     public static function arrayToCSV(data:Array<Int>, width:Int, invert = false):String
     	{

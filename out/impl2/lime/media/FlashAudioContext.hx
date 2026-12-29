@@ -2,21 +2,6 @@ package lime.media;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlashAudioContext {
-    // ---- 字段（成员表实证，14 个）----
-    public var createBuffer:Dynamic;
-    public var getBytesLoaded:Dynamic;
-    public var getBytesTotal:Dynamic;
-    public var getID3:Dynamic;
-    public var getIsBuffering:Dynamic;
-    public var getIsURLInaccessible:Dynamic;
-    public var getLength:Dynamic;
-    public var getURL:Dynamic;
-    public var close:Dynamic;
-    public var extract:Dynamic;
-    public var load:Dynamic;
-    public var loadCompressedDataFromByteArray:Dynamic;
-    public var loadPCMFromByteArray:Dynamic;
-    public var play:Dynamic;
 
     public function close(buffer:AudioBuffer):Void
     	{

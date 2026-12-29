@@ -2,41 +2,11 @@ package flixel;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxBasic {
-    // ---- 字段（成员表实证，34 个）----
-    public var set_active:Dynamic;
-    public var set_visible:Dynamic;
-    public var set_alive:Dynamic;
-    public var set_exists:Dynamic;
+    // ---- 字段（成员表实证，4 个）----
     public var active:Dynamic;
     public var visible:Dynamic;
     public var alive:Dynamic;
     public var exists:Dynamic;
-    public var draw:Dynamic;
-    public var update:Dynamic;
-    public var destroy:Dynamic;
-    public var kill:Dynamic;
-    public var revive:Dynamic;
-    public var toString:Dynamic;
-    public var active:Dynamic;
-    public var visible:Dynamic;
-    public var alive:Dynamic;
-    public var exists:Dynamic;
-    public var destroy:Dynamic;
-    public var kill:Dynamic;
-    public var revive:Dynamic;
-    public var update:Dynamic;
-    public var draw:Dynamic;
-    public var toString:Dynamic;
-    public var set_visible:Dynamic;
-    public var set_active:Dynamic;
-    public var set_exists:Dynamic;
-    public var set_alive:Dynamic;
-    public var get_camera:Dynamic;
-    public var set_camera:Dynamic;
-    public var get_cameras:Dynamic;
-    public var set_cameras:Dynamic;
-    public var visible:Dynamic;
-    public var set_visible:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flixel.FlxBasic.boot");

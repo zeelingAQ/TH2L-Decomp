@@ -2,30 +2,6 @@ package flixel.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxAngle {
-    // ---- 字段（成员表实证，23 个）----
-    public var radiansFromOrigin:Dynamic;
-    public var degreesFromOrigin:Dynamic;
-    public var angleFromOrigin:Dynamic;
-    public var wrapAngle:Dynamic;
-    public var asDegrees:Dynamic;
-    public var asRadians:Dynamic;
-    public var angleBetween:Dynamic;
-    public var degreesBetween:Dynamic;
-    public var radiansBetween:Dynamic;
-    public var angleBetweenPoint:Dynamic;
-    public var degreesBetweenPoint:Dynamic;
-    public var radiansBetweenPoint:Dynamic;
-    public var angleBetweenMouse:Dynamic;
-    public var degreesBetweenMouse:Dynamic;
-    public var radiansBetweenMouse:Dynamic;
-    public var angleBetweenTouch:Dynamic;
-    public var degreesBetweenTouch:Dynamic;
-    public var radiansBetweenTouch:Dynamic;
-    public var angleFromFacing:Dynamic;
-    public var getCartesianCoords:Dynamic;
-    public var getPolarCoords:Dynamic;
-    public var get_TO_DEG:Dynamic;
-    public var get_TO_RAD:Dynamic;
 
     public static function angleBetween(SpriteA:FlxSprite, SpriteB:FlxSprite, AsDegrees:Bool = false):Float
     	{

@@ -2,37 +2,6 @@ package lime.system;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class System {
-    // ---- 字段（成员表实证，30 个）----
-    public var exit:Dynamic;
-    public var getDisplayOrientation:Dynamic;
-    public var getDisplay:Dynamic;
-    public var getTimer:Dynamic;
-    public var getPerformanceCounter:Dynamic;
-    public var getPerformanceFrequency:Dynamic;
-    public var load:Dynamic;
-    public var openFile:Dynamic;
-    public var openURL:Dynamic;
-    public var __copyMissingFields:Dynamic;
-    public var __getDirectory:Dynamic;
-    public var __parseArguments:Dynamic;
-    public var __parseBool:Dynamic;
-    public var __registerEntryPoint:Dynamic;
-    public var __runProcess:Dynamic;
-    public var get_allowScreenTimeout:Dynamic;
-    public var set_allowScreenTimeout:Dynamic;
-    public var get_applicationDirectory:Dynamic;
-    public var get_applicationStorageDirectory:Dynamic;
-    public var get_deviceModel:Dynamic;
-    public var get_deviceVendor:Dynamic;
-    public var get_desktopDirectory:Dynamic;
-    public var get_documentsDirectory:Dynamic;
-    public var get_endianness:Dynamic;
-    public var get_fontsDirectory:Dynamic;
-    public var get_numDisplays:Dynamic;
-    public var get_platformLabel:Dynamic;
-    public var get_platformName:Dynamic;
-    public var get_platformVersion:Dynamic;
-    public var get_userDirectory:Dynamic;
 
     public function __copyMissingFields():Dynamic {
         throw new haxe.Exception("TODO lime.system.System.__copyMissingFields");

@@ -2,35 +2,6 @@ package flixel.input.gamepad.mappings;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class WiiRemoteMapping {
-    // ---- 字段（成员表实证，28 个）----
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getIDClassicController:Dynamic;
-    public var getIDNunchuk:Dynamic;
-    public var getIDDefault:Dynamic;
-    public var getRawID:Dynamic;
-    public var getRawClassicController:Dynamic;
-    public var getRawNunchuk:Dynamic;
-    public var getRawDefault:Dynamic;
-    public var isAxisForMotion:Dynamic;
-    public var isAxisFlipped:Dynamic;
-    public var set_attachment:Dynamic;
-    public var getInputLabel:Dynamic;
-    public var getWiiInputLabel:Dynamic;
-    public var getLabelClassicController:Dynamic;
-    public var getLabelNunchuk:Dynamic;
-    public var getLabelDefault:Dynamic;
-    public var initValues:Dynamic;
-    public var getID:Dynamic;
-    public var getIDClassicController:Dynamic;
-    public var getIDNunchuk:Dynamic;
-    public var getIDDefault:Dynamic;
-    public var getRawID:Dynamic;
-    public var getRawClassicController:Dynamic;
-    public var getRawNunchuk:Dynamic;
-    public var getRawDefault:Dynamic;
-    public var set_attachment:Dynamic;
-    public var getInputLabel:Dynamic;
 
     override function getID(rawID:WiiRemoteID):FlxGamepadInputID
     	{

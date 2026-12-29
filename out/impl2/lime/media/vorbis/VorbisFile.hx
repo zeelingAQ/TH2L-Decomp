@@ -2,34 +2,6 @@ package lime.media.vorbis;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class VorbisFile {
-    // ---- 字段（成员表实证，27 个）----
-    public var bitrate:Dynamic;
-    public var bitrateInstant:Dynamic;
-    public var clear:Dynamic;
-    public var comment:Dynamic;
-    public var crosslap:Dynamic;
-    public var info:Dynamic;
-    public var pcmSeek:Dynamic;
-    public var pcmSeekLap:Dynamic;
-    public var pcmSeekPage:Dynamic;
-    public var pcmSeekPageLap:Dynamic;
-    public var pcmTell:Dynamic;
-    public var pcmTotal:Dynamic;
-    public var rawSeek:Dynamic;
-    public var rawSeekLap:Dynamic;
-    public var rawTell:Dynamic;
-    public var rawTotal:Dynamic;
-    public var read:Dynamic;
-    public var readFloat:Dynamic;
-    public var seekable:Dynamic;
-    public var serialNumber:Dynamic;
-    public var streams:Dynamic;
-    public var timeSeek:Dynamic;
-    public var timeSeekLap:Dynamic;
-    public var timeSeekPage:Dynamic;
-    public var timeSeekPageLap:Dynamic;
-    public var timeTell:Dynamic;
-    public var timeTotal:Dynamic;
 
     public function bitrate(bitstream:Int = -1):Int
     	{

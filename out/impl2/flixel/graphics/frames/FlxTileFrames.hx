@@ -2,21 +2,6 @@ package flixel.graphics.frames;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxTileFrames {
-    // ---- 字段（成员表实证，14 个）----
-    public var getByTilePosition:Dynamic;
-    public var equals:Dynamic;
-    public var addBorder:Dynamic;
-    public var destroy:Dynamic;
-    public var fromBitmapAddSpacesAndBorders:Dynamic;
-    public var fromFrameAddSpacesAndBorders:Dynamic;
-    public var fromFrame:Dynamic;
-    public var fromFrames:Dynamic;
-    public var fromAtlasByPrefix:Dynamic;
-    public var fromGraphic:Dynamic;
-    public var fromRectangle:Dynamic;
-    public var combineTileSets:Dynamic;
-    public var combineTileFrames:Dynamic;
-    public var findFrame:Dynamic;
 
     override public function addBorder(border:FlxPoint):FlxTileFrames
     	{

@@ -2,13 +2,6 @@ package cutscenes;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class DialogueBoxPsych {
-    // ---- 字段（成员表实证，6 个）----
-    public var spawnCharacters:Dynamic;
-    public var update:Dynamic;
-    public var startNextDialog:Dynamic;
-    public var parseDialogue:Dynamic;
-    public var dummy:Dynamic;
-    public var updateBoxOffsets:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO cutscenes.DialogueBoxPsych.boot");

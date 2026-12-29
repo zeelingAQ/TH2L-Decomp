@@ -2,9 +2,6 @@ package states.editors.content;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Prompt {
-    // ---- 字段（成员表实证，2 个）----
-    public var promptCreate:Dynamic;
-    public var close:Dynamic;
 
     override function close()
     	{

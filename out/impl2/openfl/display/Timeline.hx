@@ -2,27 +2,6 @@ package openfl.display;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Timeline {
-    // ---- 字段（成员表实证，20 个）----
-    public var attachMovieClip:Dynamic;
-    public var enterFrame:Dynamic;
-    public var initializeSprite:Dynamic;
-    public var __addFrameScript:Dynamic;
-    public var __attachMovieClip:Dynamic;
-    public var __enterFrame:Dynamic;
-    public var __evaluateFrameScripts:Dynamic;
-    public var __getNextFrame:Dynamic;
-    public var __goto:Dynamic;
-    public var __gotoAndPlay:Dynamic;
-    public var __gotoAndStop:Dynamic;
-    public var __nextFrame:Dynamic;
-    public var __nextScene:Dynamic;
-    public var __play:Dynamic;
-    public var __prevFrame:Dynamic;
-    public var __prevScene:Dynamic;
-    public var __stop:Dynamic;
-    public var __resolveFrameReference:Dynamic;
-    public var __updateFrameLabel:Dynamic;
-    public var __updateSymbol:Dynamic;
 
     public function __addFrameScript():Dynamic {
         throw new haxe.Exception("TODO openfl.display.Timeline.__addFrameScript");

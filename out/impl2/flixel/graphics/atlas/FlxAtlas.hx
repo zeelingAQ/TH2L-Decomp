@@ -2,7 +2,7 @@ package flixel.graphics.atlas;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxAtlas {
-    // ---- 字段（成员表实证，49 个）----
+    // ---- 字段（成员表实证，9 个）----
     public var bitmapData:Dynamic;
     public var persist:Dynamic;
     public var width:Dynamic;
@@ -12,46 +12,6 @@ class FlxAtlas {
     public var maxWidth:Dynamic;
     public var maxHeight:Dynamic;
     public var powerOfTwo:Dynamic;
-    public var initRoot:Dynamic;
-    public var addNode:Dynamic;
-    public var wrapRoot:Dynamic;
-    public var tryInsert:Dynamic;
-    public var needToDivideHorizontally:Dynamic;
-    public var divideNode:Dynamic;
-    public var insertFirstNodeInRoot:Dynamic;
-    public var expand:Dynamic;
-    public var expandRoot:Dynamic;
-    public var expandBitmapData:Dynamic;
-    public var getNextPowerOfTwo:Dynamic;
-    public var addNodeWithSpacesAndBorders:Dynamic;
-    public var getAtlasFrames:Dynamic;
-    public var addNodeToAtlasFrames:Dynamic;
-    public var hasNodeWithName:Dynamic;
-    public var getNode:Dynamic;
-    public var addNodes:Dynamic;
-    public var addFromAtlasObjects:Dynamic;
-    public var bitmapSorter:Dynamic;
-    public var createQueue:Dynamic;
-    public var addToQueue:Dynamic;
-    public var generateFromQueue:Dynamic;
-    public var onClear:Dynamic;
-    public var destroy:Dynamic;
-    public var clear:Dynamic;
-    public var getLibGdxData:Dynamic;
-    public var deleteSubtree:Dynamic;
-    public var findNodeToInsert:Dynamic;
-    public var set_bitmapData:Dynamic;
-    public var get_graphic:Dynamic;
-    public var set_persist:Dynamic;
-    public var set_minWidth:Dynamic;
-    public var set_minHeight:Dynamic;
-    public var get_width:Dynamic;
-    public var set_width:Dynamic;
-    public var get_height:Dynamic;
-    public var set_height:Dynamic;
-    public var set_maxWidth:Dynamic;
-    public var set_maxHeight:Dynamic;
-    public var set_powerOfTwo:Dynamic;
 
     function addFromAtlasObjects(objects:Array<TempAtlasObj>):Void
     	{

@@ -2,15 +2,6 @@ package flixel.graphics.frames.bmfont;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class BMFont {
-    // ---- 字段（成员表实证，8 个）----
-    public var fromXml:Dynamic;
-    public var fromText:Dynamic;
-    public var fromBytes:Dynamic;
-    public var parse:Dynamic;
-    public var guessType:Dynamic;
-    public var safeParseXML:Dynamic;
-    public var detectFromText:Dynamic;
-    public var isValidBytes:Dynamic;
 
     static function detectFromText(text:String):BMFontFileType
     	{

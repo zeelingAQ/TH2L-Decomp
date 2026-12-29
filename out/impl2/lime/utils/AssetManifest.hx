@@ -2,14 +2,6 @@ package lime.utils;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class AssetManifest {
-    // ---- 字段（成员表实证，7 个）----
-    public var fromBytes:Dynamic;
-    public var fromFile:Dynamic;
-    public var loadFromBytes:Dynamic;
-    public var loadFromFile:Dynamic;
-    public var parse:Dynamic;
-    public var __resolvePath:Dynamic;
-    public var __resolveRootPath:Dynamic;
 
     private static function __resolvePath(path:String):String
     	{

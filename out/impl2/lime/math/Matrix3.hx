@@ -2,29 +2,6 @@ package lime.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Matrix3 {
-    // ---- 字段（成员表实证，22 个）----
-    public var clone:Dynamic;
-    public var concat:Dynamic;
-    public var copyColumnFrom:Dynamic;
-    public var copyColumnTo:Dynamic;
-    public var copyFrom:Dynamic;
-    public var copyRowFrom:Dynamic;
-    public var copyRowTo:Dynamic;
-    public var createBox:Dynamic;
-    public var createGradientBox:Dynamic;
-    public var equals:Dynamic;
-    public var deltaTransformVector:Dynamic;
-    public var identity:Dynamic;
-    public var invert:Dynamic;
-    public var rotate:Dynamic;
-    public var scale:Dynamic;
-    public var setRotation:Dynamic;
-    public var setTo:Dynamic;
-    public var to3DString:Dynamic;
-    public var toString:Dynamic;
-    public var transformRect:Dynamic;
-    public var transformVector:Dynamic;
-    public var translate:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO lime.math.Matrix3.boot");

@@ -2,30 +2,11 @@ package backend.mobile;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxButton {
-    // ---- 字段（成员表实证，23 个）----
+    // ---- 字段（成员表实证，4 个）----
     public var idleAlpha:Dynamic;
     public var pressedAlpha:Dynamic;
     public var idleColor:Dynamic;
     public var pressedColor:Dynamic;
-    public var get_alphaIdle:Dynamic;
-    public var set_alphaIdle:Dynamic;
-    public var get_alphaHeld:Dynamic;
-    public var set_alphaHeld:Dynamic;
-    public var set_idleAlpha:Dynamic;
-    public var set_pressedAlpha:Dynamic;
-    public var set_idleColor:Dynamic;
-    public var set_pressedColor:Dynamic;
-    public var makeGraphic:Dynamic;
-    public var setNormalGraphic:Dynamic;
-    public var setPressedGraphic:Dynamic;
-    public var _restoreHitArea:Dynamic;
-    public var update:Dynamic;
-    public var _resolveInput:Dynamic;
-    public var _resolveClaimOnPress:Dynamic;
-    public var _resolveSlideIn:Dynamic;
-    public var _applyVisuals:Dynamic;
-    public var _clearState:Dynamic;
-    public var destroy:Dynamic;
 
     public function _applyVisuals():Dynamic {
         throw new haxe.Exception("TODO backend.mobile.FlxButton._applyVisuals");

@@ -2,61 +2,11 @@ package flixel.tweens;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxTween {
-    // ---- 字段（成员表实证，54 个）----
-    public var angle:Dynamic;
-    public var destroy:Dynamic;
-    public var tween:Dynamic;
-    public var update:Dynamic;
-    public var isTweenOf:Dynamic;
-    public var color:Dynamic;
-    public var destroy:Dynamic;
-    public var tween:Dynamic;
-    public var update:Dynamic;
-    public var isTweenOf:Dynamic;
+    // ---- 字段（成员表实证，4 个）----
     public var type:Dynamic;
-    public var color:Dynamic;
-    public var destroy:Dynamic;
     public var active:Dynamic;
-    public var type:Dynamic;
     public var startDelay:Dynamic;
     public var loopDelay:Dynamic;
-    public var resolveTweenOptions:Dynamic;
-    public var destroy:Dynamic;
-    public var then:Dynamic;
-    public var wait:Dynamic;
-    public var addChainedTween:Dynamic;
-    public var update:Dynamic;
-    public var start:Dynamic;
-    public var cancel:Dynamic;
-    public var cancelChain:Dynamic;
-    public var finish:Dynamic;
-    public var onEnd:Dynamic;
-    public var setVarsOnEnd:Dynamic;
-    public var processTweenChain:Dynamic;
-    public var doNextTween:Dynamic;
-    public var setChain:Dynamic;
-    public var restart:Dynamic;
-    public var isTweenOf:Dynamic;
-    public var setDelays:Dynamic;
-    public var set_startDelay:Dynamic;
-    public var set_loopDelay:Dynamic;
-    public var get_percent:Dynamic;
-    public var set_percent:Dynamic;
-    public var set_type:Dynamic;
-    public var set_active:Dynamic;
-    public var tween:Dynamic;
-    public var num:Dynamic;
-    public var shake:Dynamic;
-    public var angle:Dynamic;
-    public var color:Dynamic;
-    public var linearMotion:Dynamic;
-    public var quadMotion:Dynamic;
-    public var cubicMotion:Dynamic;
-    public var circularMotion:Dynamic;
-    public var linearPath:Dynamic;
-    public var quadPath:Dynamic;
-    public var cancelTweensOf:Dynamic;
-    public var completeTweensOf:Dynamic;
 
     function addChainedTween(tween:FlxTween):FlxTween
     	{

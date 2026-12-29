@@ -2,14 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class PsychCamera {
-    // ---- 字段（成员表实证，7 个）----
-    public var update:Dynamic;
-    public var updateFollowDelta:Dynamic;
-    public var updateFlashSpritePosition:Dynamic;
-    public var set_followLerp:Dynamic;
-    public var setRotationOffset:Dynamic;
-    public var fixUpdate:Dynamic;
-    public var destroy:Dynamic;
 
     public function destroy():Dynamic {
         throw new haxe.Exception("TODO backend.PsychCamera.destroy");

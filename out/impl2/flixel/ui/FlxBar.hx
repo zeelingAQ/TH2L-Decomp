@@ -2,47 +2,11 @@ package flixel.ui;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxBar {
-    // ---- 字段（成员表实证，40 个）----
-    public var value:Dynamic;
-    public var destroy:Dynamic;
-    public var update:Dynamic;
+    // ---- 字段（成员表实证，4 个）----
     public var value:Dynamic;
     public var numDivisions:Dynamic;
     public var frontFrames:Dynamic;
     public var fillDirection:Dynamic;
-    public var destroy:Dynamic;
-    public var trackParent:Dynamic;
-    public var setParent:Dynamic;
-    public var stopTrackingParent:Dynamic;
-    public var setCallbacks:Dynamic;
-    public var setRange:Dynamic;
-    public var createFilledBar:Dynamic;
-    public var createColoredEmptyBar:Dynamic;
-    public var createColoredFilledBar:Dynamic;
-    public var createGradientBar:Dynamic;
-    public var createGradientEmptyBar:Dynamic;
-    public var createGradientFilledBar:Dynamic;
-    public var createImageBar:Dynamic;
-    public var createImageEmptyBar:Dynamic;
-    public var createImageFilledBar:Dynamic;
-    public var set_fillDirection:Dynamic;
-    public var updateValueFromParent:Dynamic;
-    public var updateBar:Dynamic;
-    public var updateEmptyBar:Dynamic;
-    public var updateFilledBar:Dynamic;
-    public var update:Dynamic;
-    public var draw:Dynamic;
-    public var set_pixels:Dynamic;
-    public var toString:Dynamic;
-    public var get_percent:Dynamic;
-    public var set_percent:Dynamic;
-    public var set_value:Dynamic;
-    public var get_value:Dynamic;
-    public var set_numDivisions:Dynamic;
-    public var get_frontFrames:Dynamic;
-    public var set_frontFrames:Dynamic;
-    public var get_backFrames:Dynamic;
-    public var set_backFrames:Dynamic;
 
     public function createColoredEmptyBar(empty:FlxColor, showBorder:Bool = false, border:FlxColor = FlxColor.WHITE, borderSize:Int = 1):FlxBar
     	{

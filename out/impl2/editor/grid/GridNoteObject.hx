@@ -2,45 +2,6 @@ package editor.grid;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class GridNoteObject {
-    // ---- 字段（成员表实证，38 个）----
-    public var update:Dynamic;
-    public var draw:Dynamic;
-    public var markDirty:Dynamic;
-    public var getNoteCount:Dynamic;
-    public var clearNotes:Dynamic;
-    public var addNoteAt:Dynamic;
-    public var removeNoteAt:Dynamic;
-    public var removeNote:Dynamic;
-    public var toggleNoteAt:Dynamic;
-    public var findNoteAt:Dynamic;
-    public var setNoteSustainSteps:Dynamic;
-    public var getNoteEndStep:Dynamic;
-    public var hitTestScreen:Dynamic;
-    public var refreshVisuals:Dynamic;
-    public var _lowerBoundStep:Dynamic;
-    public var noteStepEqual:Dynamic;
-    public var screenXInLane:Dynamic;
-    public var pointInRect:Dynamic;
-    public var rectVisible:Dynamic;
-    public var normalizeSustainSteps:Dynamic;
-    public var normalizeStep:Dynamic;
-    public var findNoteIndex:Dynamic;
-    public var ensurePoolCapacity:Dynamic;
-    public var loadNoteAtlas:Dynamic;
-    public var makePooledNoteSprite:Dynamic;
-    public var makePooledSustainBodySprite:Dynamic;
-    public var makePooledSustainHandleSprite:Dynamic;
-    public var computeHeadRect:Dynamic;
-    public var computeSustainBodyRect:Dynamic;
-    public var computeSustainHandleRect:Dynamic;
-    public var setLaneNoteColor:Dynamic;
-    public var setLaneSustainColor:Dynamic;
-    public var laneToAnim:Dynamic;
-    public var getDirectionOffset:Dynamic;
-    public var defaultDirectionOffsetsX:Dynamic;
-    public var defaultDirectionOffsetsY:Dynamic;
-    public var needsRefresh:Dynamic;
-    public var getHeadStepSpan:Dynamic;
 
     public function _lowerBoundStep():Dynamic {
         throw new haxe.Exception("TODO editor.grid.GridNoteObject._lowerBoundStep");

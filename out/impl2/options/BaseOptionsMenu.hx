@@ -2,16 +2,6 @@ package options;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class BaseOptionsMenu {
-    // ---- 字段（成员表实证，9 个）----
-    public var addOption:Dynamic;
-    public var update:Dynamic;
-    public var bindingKeyUpdate:Dynamic;
-    public var updateBind:Dynamic;
-    public var playstationCheck:Dynamic;
-    public var closeBinding:Dynamic;
-    public var updateTextFrom:Dynamic;
-    public var changeSelection:Dynamic;
-    public var reloadCheckboxes:Dynamic;
 
     public function addOption(option:Option) {
     		if(optionsArray == null || optionsArray.length < 1) optionsArray = [];

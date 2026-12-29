@@ -2,26 +2,6 @@ package backend.mobile;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class HitBox {
-    // ---- 字段（成员表实证，19 个）----
-    public var rebuild:Dynamic;
-    public var setLaneBounds:Dynamic;
-    public var update:Dynamic;
-    public var _buildMasks:Dynamic;
-    public var isLanePressed:Dynamic;
-    public var isLaneJustPressed:Dynamic;
-    public var isLaneJustReleased:Dynamic;
-    public var isAnyLanePressed:Dynamic;
-    public var getHeldMask:Dynamic;
-    public var getJustPressedMask:Dynamic;
-    public var getJustReleasedMask:Dynamic;
-    public var syncMasks:Dynamic;
-    public var getPressedLanes:Dynamic;
-    public var getJustPressedLanes:Dynamic;
-    public var getJustReleasedLanes:Dynamic;
-    public var getButton:Dynamic;
-    public var _makeButton:Dynamic;
-    public var set_cameras:Dynamic;
-    public var destroy:Dynamic;
 
     public function _buildMasks():Dynamic {
         throw new haxe.Exception("TODO backend.mobile.HitBox._buildMasks");

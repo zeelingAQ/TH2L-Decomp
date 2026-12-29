@@ -2,11 +2,6 @@ package backend;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Song {
-    // ---- 字段（成员表实证，4 个）----
-    public var convert:Dynamic;
-    public var loadFromJson:Dynamic;
-    public var getChart:Dynamic;
-    public var parseJSON:Dynamic;
 
     public static function convert(songJson:Dynamic) // Convert old charts to psych_v1 format
     	{

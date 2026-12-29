@@ -2,17 +2,6 @@ package llua;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Lua {
-    // ---- 字段（成员表实证，10 个）----
-    public var type:Dynamic;
-    public var status:Dynamic;
-    public var type:Dynamic;
-    public var version:Dynamic;
-    public var type:Dynamic;
-    public var error:Dynamic;
-    public var upvalueindex:Dynamic;
-    public var version:Dynamic;
-    public var versionJIT:Dynamic;
-    public var register_hxtrace_func:Dynamic;
 
     public function add_callback_function():Dynamic {
         throw new haxe.Exception("TODO llua.Lua.add_callback_function");

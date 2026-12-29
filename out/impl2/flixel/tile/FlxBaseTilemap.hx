@@ -2,53 +2,6 @@ package flixel.tile;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxBaseTilemap {
-    // ---- 字段（成员表实证，46 个）----
-    public var updateTile:Dynamic;
-    public var cacheGraphics:Dynamic;
-    public var initTileObjects:Dynamic;
-    public var updateMap:Dynamic;
-    public var computeDimensions:Dynamic;
-    public var getTileIndexByCoords:Dynamic;
-    public var getTileCoordsByIndex:Dynamic;
-    public var ray:Dynamic;
-    public var rayStep:Dynamic;
-    public var calcRayEntry:Dynamic;
-    public var calcRayExit:Dynamic;
-    public var overlapsWithCallback:Dynamic;
-    public var setDirty:Dynamic;
-    public var destroy:Dynamic;
-    public var loadMapFromCSV:Dynamic;
-    public var loadMapFromArray:Dynamic;
-    public var loadMapFrom2DArray:Dynamic;
-    public var loadMapFromGraphic:Dynamic;
-    public var loadMapHelper:Dynamic;
-    public var postGraphicLoad:Dynamic;
-    public var applyAutoTile:Dynamic;
-    public var applyCustomRemap:Dynamic;
-    public var randomizeIndices:Dynamic;
-    public var autoTile:Dynamic;
-    public var autoTileFull:Dynamic;
-    public var setCustomTileMappings:Dynamic;
-    public var getTile:Dynamic;
-    public var getTileByIndex:Dynamic;
-    public var getTileCollisions:Dynamic;
-    public var getTileInstances:Dynamic;
-    public var setTile:Dynamic;
-    public var setTileByIndex:Dynamic;
-    public var setTileProperties:Dynamic;
-    public var getData:Dynamic;
-    public var findPath:Dynamic;
-    public var findPathCustom:Dynamic;
-    public var computePathDistance:Dynamic;
-    public var computePathData:Dynamic;
-    public var getDiagonalPathfinder:Dynamic;
-    public var overlaps:Dynamic;
-    public var tilemapOverlapsCallback:Dynamic;
-    public var overlapsAt:Dynamic;
-    public var tilemapOverlapsAtCallback:Dynamic;
-    public var overlapsPoint:Dynamic;
-    public var tileAtPointAllowsCollisions:Dynamic;
-    public var getBounds:Dynamic;
 
     function applyAutoTile():Void
     	{

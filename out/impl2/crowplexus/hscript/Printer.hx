@@ -2,25 +2,6 @@ package crowplexus.hscript;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class Printer {
-    // ---- 字段（成员表实证，18 个）----
-    public var expr:Dynamic;
-    public var toString:Dynamic;
-    public var exprToString:Dynamic;
-    public var typeToString:Dynamic;
-    public var add:Dynamic;
-    public var type:Dynamic;
-    public var addType:Dynamic;
-    public var expr:Dynamic;
-    public var exprToString:Dynamic;
-    public var typeToString:Dynamic;
-    public var add:Dynamic;
-    public var typePath:Dynamic;
-    public var type:Dynamic;
-    public var addType:Dynamic;
-    public var addArgument:Dynamic;
-    public var expr:Dynamic;
-    public var incrementIndent:Dynamic;
-    public var decrementIndent:Dynamic;
 
     public function add():Dynamic {
         throw new haxe.Exception("TODO crowplexus.hscript.Printer.add");

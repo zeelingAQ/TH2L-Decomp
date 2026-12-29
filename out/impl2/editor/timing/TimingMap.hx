@@ -2,18 +2,6 @@ package editor.timing;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class TimingMap {
-    // ---- 字段（成员表实证，11 个）----
-    public var addChange:Dynamic;
-    public var rebuildFromBpmList:Dynamic;
-    public var timeToStep:Dynamic;
-    public var stepToTime:Dynamic;
-    public var beatToStep:Dynamic;
-    public var stepToBeat:Dynamic;
-    public var remapNotesFromTiming:Dynamic;
-    public var stepCrochet:Dynamic;
-    public var _segmentForTime:Dynamic;
-    public var _segmentForStep:Dynamic;
-    public var _rebuildStepTimes:Dynamic;
 
     public function _rebuildStepTimes():Dynamic {
         throw new haxe.Exception("TODO editor.timing.TimingMap._rebuildStepTimes");

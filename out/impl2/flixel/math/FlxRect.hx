@@ -2,58 +2,8 @@ package flixel.math;
 // 移植 v2：字段来自成员表；方法体优先官方源码库（psych/flixel/lime）同名方法，其余占位。
 
 class FlxRect {
-    // ---- 字段（成员表实证，51 个）----
+    // ---- 字段（成员表实证，1 个）----
     public var pool:Dynamic;
-    public var get:Dynamic;
-    public var weak:Dynamic;
-    public var get:Dynamic;
-    public var weak:Dynamic;
-    public var set:Dynamic;
-    public var copyFrom:Dynamic;
-    public var copyFromFlash:Dynamic;
-    public var copyTo:Dynamic;
-    public var copyToFlash:Dynamic;
-    public var floor:Dynamic;
-    public var ceil:Dynamic;
-    public var round:Dynamic;
-    public var put:Dynamic;
-    public var putWeak:Dynamic;
-    public var setSize:Dynamic;
-    public var setPosition:Dynamic;
-    public var set:Dynamic;
-    public var copyFrom:Dynamic;
-    public var copyTo:Dynamic;
-    public var copyFromFlash:Dynamic;
-    public var copyToFlash:Dynamic;
-    public var overlaps:Dynamic;
-    public var containsPoint:Dynamic;
-    public var union:Dynamic;
-    public var floor:Dynamic;
-    public var ceil:Dynamic;
-    public var round:Dynamic;
-    public var fromTwoPoints:Dynamic;
-    public var unionWithPoint:Dynamic;
-    public var offset:Dynamic;
-    public var getRotatedBounds:Dynamic;
-    public var destroy:Dynamic;
-    public var equals:Dynamic;
-    public var intersection:Dynamic;
-    public var toString:Dynamic;
-    public var get_left:Dynamic;
-    public var set_left:Dynamic;
-    public var get_right:Dynamic;
-    public var set_right:Dynamic;
-    public var get_top:Dynamic;
-    public var set_top:Dynamic;
-    public var get_bottom:Dynamic;
-    public var set_bottom:Dynamic;
-    public var get_isEmpty:Dynamic;
-    public var get:Dynamic;
-    public var weak:Dynamic;
-    public var get_pool:Dynamic;
-    public var floor:Dynamic;
-    public var ceil:Dynamic;
-    public var round:Dynamic;
 
     public function boot():Dynamic {
         throw new haxe.Exception("TODO flixel.math.FlxRect.boot");
