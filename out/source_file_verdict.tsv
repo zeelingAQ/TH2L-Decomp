@@ -1,0 +1,158 @@
+file	lines	classes	methods	name_verdict	literals	hit	ratio	grade
+Main	262	1	4	absent	21	7	0.333	D 官方无此类
+backend.ALSoftConfig	28	2	1	absent;absent	4	0	0.000	D 官方无此类
+backend.Achievements	337	1	17	absent	83	7	0.084	D 官方无此类
+backend.BaseStage	181	1	56	official_sub	1	1	1.000	C 部分一致
+backend.ClientPrefs	260	2	8	overlap;file_sub	35	35	1.000	D 官方无此类
+backend.Conductor	144	1	13	file_sub	1	0	0.000	C 部分一致
+backend.Controls	166	1	35	exact	12	12	1.000	A 名称+字面量全一致
+backend.CoolUtil	184	1	13	official_sub	17	6	0.353	C 部分一致
+backend.CustomFadeTransition	79	1	4	exact	0	0	1.000	A- 名称全一致(无字面量)
+backend.Difficulty	72	1	6	file_sub	4	3	0.750	C 部分一致
+backend.Discord	270	2	29	overlap;absent	20	12	0.600	D 官方无此类
+backend.Highscore	123	1	12	file_sub	0	0	1.000	C 部分一致
+backend.InputFormatter	227	1	2	exact	33	33	1.000	A 名称+字面量全一致
+backend.Language	106	1	5	overlap	11	4	0.364	C 部分一致
+backend.Mods	239	1	9	file_sub	24	18	0.750	C 部分一致
+backend.MusicBeatState	216	1	18	file_sub	5	2	0.400	C 部分一致
+backend.MusicBeatSubstate	125	1	11	file_sub	0	0	1.000	C 部分一致
+backend.Native	116	1	3	absent	4	2	0.500	D 官方无此类
+backend.NoteTypesConfig	130	1	5	file_sub	12	5	0.417	C 部分一致
+backend.Paths	564	1	44	overlap	55	13	0.236	C 部分一致
+backend.PsychCamera	114	1	3	file_sub	1	0	0.000	C 部分一致
+backend.Rating	53	1	2	exact	4	4	1.000	B 名称全一致,字面量缺 0/4
+backend.Song	187	1	4	file_sub	8	6	0.750	C 部分一致
+backend.StageData	228	1	6	file_sub	42	41	0.976	C 部分一致
+backend.WeekData	200	1	8	file_sub	12	12	1.000	C 部分一致
+backend.animation.PsychAnimationController	18	1	1	file_sub	0	0	1.000	C 部分一致
+backend.ui.PsychUIBox	303	1	15	file_sub	5	4	0.800	C 部分一致
+backend.ui.PsychUIButton	113	1	4	file_sub	1	1	1.000	C 部分一致
+backend.ui.PsychUICheckBox	70	1	6	file_sub	5	5	1.000	C 部分一致
+backend.ui.PsychUIDropDownMenu	281	2	10	overlap;official_sub	5	5	1.000	D 官方无此类
+backend.ui.PsychUIEventHandler	20	2	2	official_sub;official_sub	0	0	1.000	D 官方无此类
+backend.ui.PsychUIInputText	738	1	22	overlap	7	2	0.286	C 部分一致
+backend.ui.PsychUINumericStepper	206	1	11	file_sub	8	6	0.750	C 部分一致
+backend.ui.PsychUIRadioGroup	336	2	17	overlap;official_sub	10	9	0.900	D 官方无此类
+backend.ui.PsychUISlider	152	1	10	file_sub	1	1	1.000	C 部分一致
+backend.ui.PsychUITab	89	1	9	exact	0	0	1.000	A- 名称全一致(无字面量)
+cutscenes.CutsceneHandler	131	1	6	absent	2	1	0.500	D 官方无此类
+cutscenes.DialogueBox	262	1	5	absent	26	10	0.385	D 官方无此类
+cutscenes.DialogueBoxPsych	421	1	7	file_sub	29	28	0.966	C 部分一致
+cutscenes.DialogueCharacter	126	1	5	file_sub	9	4	0.444	C 部分一致
+debug.FPSCounter	75	2	4	absent;overlap	3	1	0.333	D 官方无此类
+flxanimate.PsychFlxAnimate	108	1	6	file_sub	4	2	0.500	C 部分一致
+import	68	0	0	noclass	0	0	1.000	D 官方无此类
+objects.AchievementPopup	177	1	6	absent	12	3	0.250	D 官方无此类
+objects.Alphabet	478	2	19	overlap;official_sub	19	12	0.632	D 官方无此类
+objects.AttachedSprite	48	1	2	exact	1	1	1.000	B 名称全一致,字面量缺 0/1
+objects.AttachedText	31	1	2	exact	0	0	1.000	A- 名称全一致(无字面量)
+objects.BGSprite	34	1	2	exact	0	0	1.000	A- 名称全一致(无字面量)
+objects.Bar	153	1	10	exact	1	1	1.000	B 名称全一致,字面量缺 0/1
+objects.Character	540	1	21	file_sub	32	24	0.750	C 部分一致
+objects.CheckboxThingie	64	1	4	exact	9	9	1.000	A 名称+字面量全一致
+objects.HealthIcon	65	1	5	exact	7	7	1.000	A 名称+字面量全一致
+objects.MenuCharacter	101	1	2	file_sub	8	6	0.750	C 部分一致
+objects.MenuItem	39	1	3	exact	3	1	0.333	B 名称全一致,字面量缺 2/3
+objects.MusicPlayer	371	1	11	exact	10	8	0.800	B 名称全一致,字面量缺 2/10
+objects.Note	579	1	18	file_sub	31	24	0.774	C 部分一致
+objects.NoteSplash	525	3	15	overlap;official_sub;official_sub	10	2	0.200	D 官方无此类
+objects.StrumNote	172	1	6	exact	20	19	0.950	B 名称全一致,字面量缺 1/20
+objects.TypedAlphabet	92	1	6	exact	2	1	0.500	B 名称全一致,字面量缺 1/2
+objects.VideoSprite	170	1	9	overlap	5	2	0.400	C 部分一致
+options.BaseOptionsMenu	506	1	10	exact	14	13	0.929	B 名称全一致,字面量缺 1/14
+options.ControlsSubState	525	1	11	file_sub	59	57	0.966	C 部分一致
+options.GameplayChangersSubstate	455	2	15	official_sub;official_sub	25	22	0.880	D 官方无此类
+options.GameplaySettingsSubState	128	1	3	exact	39	38	0.974	B 名称全一致,字面量缺 1/39
+options.GraphicsSettingsSubState	97	1	4	exact	15	15	1.000	A 名称+字面量全一致
+options.LanguageSubState	145	1	3	absent	8	6	0.750	D 官方无此类
+options.ModSettingsSubState	191	1	4	exact	14	10	0.714	B 名称全一致,字面量缺 4/14
+options.NoteOffsetState	549	1	8	file_sub	34	26	0.765	C 部分一致
+options.NotesColorSubState	717	1	18	official_sub	58	27	0.466	C 部分一致
+options.Option	140	1	6	overlap	5	2	0.400	C 部分一致
+options.OptionsState	137	1	6	file_sub	12	11	0.917	C 部分一致
+options.VisualsSettingsSubState	298	1	9	exact	57	51	0.895	B 名称全一致,字面量缺 6/57
+psychlua.CallbackHandler	65	1	1	exact	5	0	0.000	B 名称全一致,字面量缺 5/5
+psychlua.CustomSubstate	99	1	8	file_sub	11	11	1.000	C 部分一致
+psychlua.DebugLuaText	22	1	2	exact	1	1	1.000	B 名称全一致,字面量缺 0/1
+psychlua.DeprecatedFunctions	161	1	1	exact	34	33	0.971	B 名称全一致,字面量缺 1/34
+psychlua.ExtraFunctions	251	1	1	file_sub	43	37	0.860	C 部分一致
+psychlua.FlxAnimateFunctions	75	1	1	exact	4	4	1.000	B 名称全一致,字面量缺 0/4
+psychlua.FunkinLua	1868	1	12	file_sub	321	272	0.847	C 部分一致
+psychlua.HScript	613	4	18	overlap;overlap;absent;overlap	78	68	0.872	D 官方无此类
+psychlua.LuaUtils	523	1	26	overlap	108	87	0.806	C 部分一致
+psychlua.ModchartAnimateSprite	26	1	3	exact	0	0	1.000	A- 名称全一致(无字面量)
+psychlua.ModchartSprite	25	1	3	file_sub	0	0	1.000	C 部分一致
+psychlua.ReflectionFunctions	330	1	5	overlap	34	13	0.382	C 部分一致
+psychlua.ShaderFunctions	284	1	2	file_sub	48	16	0.333	C 部分一致
+psychlua.TextFunctions	204	1	1	exact	39	39	1.000	A 名称+字面量全一致
+shaders.BlendModeEffect	34	1	2	absent	0	0	1.000	D 官方无此类
+shaders.ColorSwap	216	2	4	exact;official_sub	0	0	1.000	D 官方无此类
+shaders.ErrorHandledShader	87	3	4	absent;absent;absent	8	2	0.250	D 官方无此类
+shaders.OverlayShader	34	1	1	absent	0	0	1.000	D 官方无此类
+shaders.RGBPalette	173	3	8	official_sub;official_sub;official_sub	1	0	0.000	D 官方无此类
+shaders.RainShader	511	1	15	absent	4	1	0.250	D 官方无此类
+shaders.WiggleEffect	138	2	7	absent;absent	0	0	1.000	D 官方无此类
+states.AchievementsMenuState	357	2	7	absent;absent	18	5	0.278	D 官方无此类
+states.CreditsState	280	1	5	file_sub	103	95	0.922	C 部分一致
+states.ErrorState	49	1	3	exact	2	2	1.000	B 名称全一致,字面量缺 0/2
+states.FlashingState	93	1	3	overlap	4	4	1.000	C 部分一致
+states.FreeplayState	628	2	14	file_sub;official_sub	21	13	0.619	D 官方无此类
+states.LoadingState	846	1	24	absent	78	19	0.244	D 官方无此类
+states.MainMenuState	381	1	4	file_sub	29	21	0.724	C 部分一致
+states.ModsMenuState	1023	3	16	official_sub;official_sub;official_sub	35	23	0.657	D 官方无此类
+states.PlayState	3646	1	97	absent	248	185	0.746	D 官方无此类
+states.StoryMenuState	492	1	8	file_sub	28	21	0.750	C 部分一致
+states.TitleState	650	1	11	file_sub	53	43	0.811	C 部分一致
+states.editors.CharacterEditorState	1314	1	29	overlap	111	98	0.883	C 部分一致
+states.editors.ChartingState	5299	1	80	overlap	377	273	0.724	C 部分一致
+states.editors.DialogueCharacterEditorState	750	1	20	overlap	47	40	0.851	C 部分一致
+states.editors.DialogueEditorState	525	1	19	overlap	43	34	0.791	C 部分一致
+states.editors.MasterEditorMenu	168	1	4	file_sub	14	14	1.000	C 部分一致
+states.editors.MenuCharacterEditorState	382	1	17	overlap	36	30	0.833	C 部分一致
+states.editors.NoteSplashEditorState	984	2	25	overlap;official_sub	63	52	0.825	D 官方无此类
+states.editors.StageEditorState	2401	3	76	official_sub;official_sub;official_sub	162	122	0.753	D 官方无此类
+states.editors.WeekEditorState	773	2	23	overlap;official_sub	51	44	0.863	D 官方无此类
+states.editors.content.ChartingGridSprite	135	1	8	exact	1	1	1.000	B 名称全一致,字面量缺 0/1
+states.editors.content.EditorPlayState	906	1	25	official_sub	27	19	0.704	C 部分一致
+states.editors.content.FileDialogHandler	245	2	14	official_sub;official_sub	8	4	0.500	D 官方无此类
+states.editors.content.MetaNote	193	2	11	overlap;official_sub	5	4	0.800	D 官方无此类
+states.editors.content.PreloadListSubState	281	1	11	official_sub	27	23	0.852	C 部分一致
+states.editors.content.Prompt	127	3	6	official_sub;official_sub;official_sub	4	4	1.000	D 官方无此类
+states.editors.content.PsychJsonPrinter	200	1	4	file_sub	6	6	1.000	C 部分一致
+states.editors.content.VSlice	472	1	4	file_sub	30	27	0.900	C 部分一致
+states.stages.Limo	272	1	12	absent	24	3	0.125	D 官方无此类
+states.stages.Mall	102	1	6	absent	13	3	0.231	D 官方无此类
+states.stages.MallEvil	66	1	2	absent	6	1	0.167	D 官方无此类
+states.stages.Philly	211	1	6	absent	7	0	0.000	D 官方无此类
+states.stages.PhillyBlazin	267	1	13	absent	17	3	0.176	D 官方无此类
+states.stages.PhillyStreets	1013	1	26	absent	68	10	0.147	D 官方无此类
+states.stages.School	162	1	5	absent	21	2	0.095	D 官方无此类
+states.stages.SchoolEvil	169	1	6	absent	18	1	0.056	D 官方无此类
+states.stages.Spooky	113	1	5	absent	9	2	0.222	D 官方无此类
+states.stages.StageWeek1	97	1	3	file_sub	6	6	1.000	C 部分一致
+states.stages.Tank	419	1	11	absent	55	9	0.164	D 官方无此类
+states.stages.Template	154	1	18	absent	15	1	0.067	D 官方无此类
+states.stages.objects.ABotSpeaker	145	1	7	absent	10	1	0.100	D 官方无此类
+states.stages.objects.BackgroundDancer	30	1	2	absent	4	2	0.500	D 官方无此类
+states.stages.objects.BackgroundGirls	45	1	3	absent	5	2	0.400	D 官方无此类
+states.stages.objects.BackgroundTank	26	1	2	absent	2	0	0.000	D 官方无此类
+states.stages.objects.DadBattleFog	30	1	1	exact	1	1	1.000	B 名称全一致,字面量缺 0/1
+states.stages.objects.DarnellBlazinHandler	357	1	29	absent	41	2	0.049	D 官方无此类
+states.stages.objects.MallCrowd	31	1	3	absent	3	0	0.000	D 官方无此类
+states.stages.objects.PhillyGlowGradient	46	1	3	absent	1	0	0.000	D 官方无此类
+states.stages.objects.PhillyGlowParticle	51	1	3	absent	1	0	0.000	D 官方无此类
+states.stages.objects.PhillyTrain	95	1	5	absent	4	0	0.000	D 官方无此类
+states.stages.objects.PicoBlazinHandler	371	1	33	absent	43	2	0.047	D 官方无此类
+states.stages.objects.SpraycanAtlasSprite	88	1	7	absent	8	1	0.125	D 官方无此类
+states.stages.objects.TankmenBG	71	1	3	absent	4	1	0.250	D 官方无此类
+substates.GameOverSubstate	249	1	7	file_sub	23	23	1.000	C 部分一致
+substates.OutdatedSubState	72	1	2	absent	4	3	0.750	D 官方无此类
+substates.PauseSubState	436	1	10	file_sub	25	23	0.920	C 部分一致
+substates.ResetScoreSubState	121	1	3	exact	5	4	0.800	B 名称全一致,字面量缺 1/5
+unused.ButtonRemapSubstate	12	1	1	absent	0	0	1.000	D 官方无此类
+unused.ChartParser	79	1	1	absent	5	1	0.200	D 官方无此类
+unused.GitarooPause	93	1	4	absent	10	2	0.200	D 官方无此类
+unused.LatencyState	71	1	2	absent	2	1	0.500	D 官方无此类
+unused.NoteSplashDebugState	459	1	12	absent	28	10	0.357	D 官方无此类
+unused.Snd	1287	7	62	absent;absent;absent;absent;absent;absent;absent	75	6	0.080	D 官方无此类
+unused.SndTV	332	2	21	absent;absent	3	0	0.000	D 官方无此类
