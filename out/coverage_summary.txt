@@ -1,0 +1,27 @@
+官方类 874 / 方法名 9332
+完全覆盖(方法全有) 755 类；部分 46 类；整类缺失 105 类
+
+按包统计 缺方法数:
+backend                 20
+states                  18
+editor                  14
+haxe                     9
+llua                     9
+gameplay                 7
+lime                     7
+psychlua                 7
+flixel                   5
+hxvlc                    3
+objects                  3
+chart                    2
+debug                    2
+flxanimate               2
+openfl                   2
+tea                      2
+cpp                      1
+events                   1
+hxluajit                 1
+logs                     1
+macro                    1
+options                  1
+th2l                     1

@@ -1,0 +1,32 @@
+类 874，方法名 9332
+
+flixel                         201 类    2504 方法
+lime                           186 类    1529 方法
+openfl                         145 类    1802 方法
+haxe                            62 类     288 方法
+states                          58 类     668 方法
+backend                         49 类     628 方法
+flxanimate                      30 类     337 方法
+objects                         19 类     148 方法
+crowplexus                      17 类     170 方法
+psychlua                        16 类     132 方法
+editor                          14 类     304 方法
+options                         12 类      98 方法
+sys                             10 类      42 方法
+gameplay                         9 类     207 方法
+llua                             9 类     198 方法
+shaders                          5 类      18 方法
+hxvlc                            5 类      88 方法
+tjson                            5 类      36 方法
+cpp                              4 类       5 方法
+substates                        3 类      23 方法
+hxluajit                         2 类      12 方法
+chart                            2 类      19 方法
+cutscenes                        2 类      14 方法
+tea                              2 类      30 方法
+debug                            2 类      15 方法
+events                           1 类      10 方法
+hxdiscord_rpc                    1 类       0 方法
+logs                             1 类       1 方法
+th2l                             1 类       3 方法
+macro                            1 类       3 方法

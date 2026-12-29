@@ -1,0 +1,874 @@
+backend.BaseStage	55	55	0	
+backend.Camera	10	0	10	applyShaderToCameras,boot,clearAll,destroy,get,getName,new,removeShaderFromCameras,tag,toString
+backend.ClientPrefs	9	9	0	
+backend.Conductor	14	14	0	
+backend.Controls	35	35	0	
+backend.CoolUtil	12	13	0	
+backend.CustomFadeTransition	4	4	0	
+backend.Difficulty	7	7	0	
+backend.DiscordClient	14	0	14	__default_shutdown,addLuaCallbacks,boot,changePresence,check,initialize,loadModRPC,onDisconnected,onError,onReady,prepare,resetClientID,set_clientID,updatePresence
+backend.Highscore	13	13	0	
+backend.InputFormatter	2	2	0	
+backend.Language	18	5	13	clear,detectDelimiter,exists,get,getAvailableLanguages,getCSVTable,loadCSV,loadFromGameLanguageFile,normalizeLangCode,parseCSVLine,readText,resolveCSVPath,stripUtfBom
+backend.Mods	10	10	0	
+backend.MusicBeatState	22	20	2	cleanupVariables,destroy
+backend.MusicBeatSubstate	14	11	3	cleanupMemory,close,destroy
+backend.NoteTypesConfig	6	6	0	
+backend.Paths	72	35	39	clearFileExistsCache,clearNullFileReports,clearTracedMessages,debugCacheStats,estimateGraphicSize,estimateSoundSize,evictIfNeeded,get__originalTrace,get__tracedMessages,get_accessOrder,get_cacheEntries,get_currentCacheSizeBytes,get_currentTrackedAssets,get_currentTrackedSounds,get_dumpExclusions,get_localTrackedAssets,get_maxCacheSizeBytes,get_preserveLoadedAssets,get_reportedNullFiles,get_suppressEviction,initDeduplicatedTrace,language,modFolders,mods,modsFont,modsImages,modsImagesJson,modsJson,modsSounds,modsTxt,modsVideo,modsXml,registerCacheEntry,set_maxCacheSizeBytes,set_preserveLoadedAssets,set_suppressEviction,shouldTraceOnce,touchAsset,unregisterCacheEntry
+backend.PsychCamera	8	4	4	destroy,fixUpdate,setRotationOffset,updateFlashSpritePosition
+backend.Rating	2	2	0	
+backend.SaveVariables	1	1	0	
+backend.Song	5	5	0	
+backend.StageData	7	7	0	
+backend.WeekData	9	9	0	
+backend.animation.PsychAnimationController	2	2	0	
+backend.assets.AssetCache	16	0	16	boot,clearNullFileReports,clearTracedMessages,debugCacheStats,destroyGraphic,estimateGraphicSize,estimateSoundSize,evictIfNeeded,excludeAsset,initDeduplicatedTrace,purgeStaleEntries,registerCacheEntry,revalidateCacheSize,shouldTraceOnce,touchAsset,unregisterCacheEntry
+backend.assets.AssetMemory	4	0	4	clearStoredMemory,clearUnusedMemory,destroyGraphic,runGC
+backend.assets.AtlasLoader	7	0	7	getAsepriteAtlas,getAtlas,getMultiAtlas,getPackerAtlas,getSparrowAtlas,load,loadAnimateAtlas
+backend.assets.ImageLoader	4	0	4	boot,cacheBitmap,image,load
+backend.assets.SoundLoader	7	0	7	inst,load,music,returnSound,sound,soundRandom,voices
+backend.fades.ZenlessFadeTransition	7	0	7	_removeCameras,close,create,destroy,finalizeTransition,new,startTransitions
+backend.mobile.FlxButton	20	0	20	_applyVisuals,_clearState,_resolveClaimOnPress,_resolveInput,_resolveSlideIn,_restoreHitArea,destroy,get_alphaHeld,get_alphaIdle,makeGraphic,new,setNormalGraphic,setPressedGraphic,set_alphaHeld,set_alphaIdle,set_idleAlpha,set_idleColor,set_pressedAlpha,set_pressedColor,update
+backend.mobile.HitBox	21	0	21	_buildMasks,_makeButton,boot,destroy,getButton,getHeldMask,getJustPressedLanes,getJustPressedMask,getJustReleasedLanes,getJustReleasedMask,getPressedLanes,isAnyLanePressed,isLaneJustPressed,isLaneJustReleased,isLanePressed,new,rebuild,setLaneBounds,set_cameras,syncMasks,update
+backend.mobile.ProxyButton	5	0	5	get_DOWN,get_LEFT,get_RIGHT,get_UP,new
+backend.mobile.TouchInput	23	0	23	_resolveGameplayMasks,_updateCursorIdle,_updateDebug,addCustomButton,boot,destroy,getButton,getCustomButton,get_heldMask,get_justPressedMask,get_justReleasedMask,hasButton,isCustomButtonJustPressed,isCustomButtonJustReleased,isCustomButtonPressed,new,registerButton,removeCustomButton,set_cameras,set_cursorIdleEnabled,set_debugMode,unregisterButton,update
+backend.mobile.TouchUtil	16	0	16	_inArea,didTouchEnterArea,didTouchExitArea,getActiveTouches,getAllTouchesInArea,getFirstPressedTouch,getFirstTouchInArea,getTouchById,getTouchCount,getTouchJustPressedInArea,getTouchJustReleasedInArea,isAnyTouchInArea,isAnyTouchJustPressedInArea,isAnyTouchJustReleasedInArea,isAnyTouchOverObject,isAnyTouchOverSprite
+backend.paths.Assets	19	0	19	boot,cachedSysExists,candidatePaths,clearFileExistsCache,debugMissingLookup,ensureAssetCaseMap,exists,fileExists,font,getTextFromFile,listByPrefix,loadBitmap,loadSound,normalizePath,readBytes,readText,registerCasePath,resolveCasePath,video
+backend.paths.Resolver	12	0	12	boot,modFolders,mods,modsFont,modsImages,modsImagesJson,modsJson,modsSounds,modsTxt,modsVideo,modsXml,resolve
+backend.ui.PsychUIBox	16	16	0	
+backend.ui.PsychUIButton	5	5	0	
+backend.ui.PsychUICheckBox	7	7	0	
+backend.ui.PsychUIDropDownItem	3	3	0	
+backend.ui.PsychUIDropDownMenu	10	10	0	
+backend.ui.PsychUIEventHandler	1	1	0	
+backend.ui.PsychUIInputText	23	23	0	
+backend.ui.PsychUINumericStepper	12	12	0	
+backend.ui.PsychUIRadioGroup	17	17	0	
+backend.ui.PsychUIRadioItem	2	2	0	
+backend.ui.PsychUISlider	11	11	0	
+backend.ui.PsychUITab	9	9	0	
+chart.EventHandler	12	0	12	applyBadAppleTransform,buildBadAppleTransform,eventEarlyTrigger,eventPushed,eventPushedUnique,getCharacterColor,makeBadAppleTransform,new,parseScreenShakePair,resetState,triggerEvent,tweenBadAppleTransform
+chart.NoteHandler	7	0	7	boot,loadConfig,new,noteOpponent,noteOpponentPixel,notePlayer,notePlayerPixel
+cpp.Lib	2	2	0	
+cpp.Pointer	0	0	0	
+cpp.Prime	1	1	0	
+cpp.vm.Gc	2	1	1	memUsage
+crowplexus.hscript.DeclaredVar	1	1	0	
+crowplexus.hscript.EnumValue	5	5	0	
+crowplexus.hscript.Interp	31	33	0	
+crowplexus.hscript.InterpIterator	3	3	0	
+crowplexus.hscript.LocalVar	1	1	0	
+crowplexus.hscript.ObjectDecl	2	2	0	
+crowplexus.hscript.Parser	50	50	0	
+crowplexus.hscript.PreprocessStackValue	1	1	0	
+crowplexus.hscript.Printer	13	13	0	
+crowplexus.hscript.SwitchCase	2	2	0	
+crowplexus.hscript.Tools	6	9	0	
+crowplexus.hscript.proxy.ProxyType	20	20	0	
+crowplexus.iris.ErrorSeverityTools	2	3	0	
+crowplexus.iris.Iris	22	23	0	
+crowplexus.iris.IrisCall	1	1	0	
+crowplexus.iris.IrisConfig	2	2	0	
+crowplexus.iris.utils.Ansi	8	8	0	
+cutscenes.DialogueBoxPsych	8	8	0	
+cutscenes.DialogueCharacter	6	6	0	
+debug.FPSCounter	7	4	3	boot,layoutFields,makeField
+debug.FreakSoundTray	8	0	8	boot,clamp01,drawPanel,new,refreshLayout,screenCenter,show,update
+editor.ChartEditorAPI	57	0	57	_applyLoadedChart,_clearEditorState,addNote,clearSelection,copy,cut,cycleWaveform,deleteSelected,get_allNotes,get_bpm,get_canRedo,get_canUndo,get_difficulty,get_isDirty,get_isPlaying,get_isSongLoaded,get_noteCount,get_playbackRate,get_player1,get_player2,get_positionMs,get_scrollStep,get_selectedCount,get_snapDivision,get_songLengthMs,get_songName,get_speed,get_zoom,loadAudio,loadChart,loadChartFromFile,new,newChart,paste,pause,play,redo,removeNote,saveChart,saveChartAs,scrollToStep,scrollToStepSmooth,scrollToTime,seekMs,seekStep,selectAll,setMuted,setPlaybackRate,setSnapDivision,setVolume,setWaveformTrack,setZoom,stop,toggleHitsounds,toggleMetronome,togglePlayback,undo
+editor.ChartEditorState	48	0	48	_buildSectionMarkers,_ensureSelOutlinePool,_ensureSelPool,_hitPartName,_makeOutlineSprite,_openLoadDialog,_overlayModeName,_panelModeName,_playtestSong,_resetEditor,_saveChart,_scrollModeName,_selectedNoteDebugText,_waveformTargetName,applyAudioSync,applyLayout,applyOutlineRect,applyScrollMode,applyTimingRemap,applyZoomLerp,boot,buildLayout,computeStepSpanRect,create,createDebugText,createLaneLabels,createOverlaySprites,deriveSessionSectionMarkers,destroy,getOutlineSize,hideHoverPreview,hideSelectedOutlines,hideSelectedPreview,isDebugMode,isDiagnosticMode,isRectUsable,makeRectSprite,makeViewport,new,setRect,setZoom,update,updateDebugText,updateLaneLabels,updateOverlays,updateSplitVisuals,updateStepZeroMarker,updateViewportBoundaryLines
+editor.ChartIO	6	0	6	_getBpmAtTime,exportPsychJson,importPsychJson,loadSongChart,readJsonFile,writeJsonFile
+editor.ChartSession	9	0	9	_applyImportResult,_difficultyFromPath,loadFromPsychJson,loadSongChart,markClean,markDirty,new,saveToPsychJson,setDifficulty
+editor.controllers.AudioController	25	0	25	_applyPitch,_applyVolumes,_hasOpponentVocals,_hasVocals,_markNotesBeforeTime,_resyncIfNeeded,_syncAllToPosition,_tickHitsounds,_tickMetronome,destroy,getAudioBuffer,hasTrack,loadSong,new,pause,play,seek,setMuted,setPlaybackRate,setTimingAndNotes,setVolume,stop,togglePlayback,unloadSong,update
+editor.controllers.ClipboardController	6	0	6	_fillBuffer,copy,cut,hasContent,new,paste
+editor.controllers.HistoryController	10	0	10	_addWithSustain,_apply,boot,clear,get_canRedo,get_canUndo,new,push,redo,undo
+editor.controllers.InputController	17	0	17	_duplicate,_findNearestZoomIndex,_handleArrowMove,_handleEdit,_handleModes,_handleScroll,_handleUndo,_handleZoom,_stepSnapPreset,_stepZoomPreset,applyScrollLerp,applyZoomLerp,boot,getSnapSizeSteps,new,snapStep,update
+editor.controllers.SelectionController	11	0	11	cancelSustainDrag,clearSelection,commitBoxSelect,commitSustainDrag,new,pruneInvalidSelections,selectAll,selectNote,startSustainDrag,toggleInMultiSelection,updateSustainDrag
+editor.grid.ConductorGridTiming	5	0	5	beatToStep,new,stepToBeat,stepToTime,timeToStep
+editor.grid.EditorGrid	52	0	52	_clampLineY,_getStepDiv,addScroll,alignToStepSize,applyArgb,applySnapColor,beatToY,boot,clampStepToStart,containsScreenPoint,defaultStyle,draw,ensureLaneDividerCapacity,ensureSectionLineCapacity,ensureStepLineCapacity,fitLaneWidthToViewport,getGridHeight,getGridWidth,getPixelsPerStep,getStepDivisionLevel,getVisibleStepRange,laneCenterX,laneToX,lowerBound,makePooledLine,new,originScreenY,raiseLaneDividers,rebuildStaticBackground,refreshGrid,screenToLane,screenToStep,screenToTime,setBasePixelsPerStep,setLaneCount,setLaneWidth,setScroll,setSectionMarkers,setStyle,setTiming,setViewport,setZoom,set_measureSteps,set_snapDivision,stepToLocalY,stepToSectionIndex,stepToY,timeToY,update,updateLaneDividers,updateSectionLines,updateStepLines
+editor.grid.GridNoteObject	40	0	40	_lowerBoundStep,addNoteAt,boot,clearNotes,computeHeadRect,computeSustainBodyRect,computeSustainHandleRect,defaultDirectionOffsetsX,defaultDirectionOffsetsY,draw,ensurePoolCapacity,findNoteAt,findNoteIndex,getDirectionOffset,getHeadStepSpan,getNoteCount,getNoteEndStep,hitTestScreen,laneToAnim,loadNoteAtlas,makePooledNoteSprite,makePooledSustainBodySprite,makePooledSustainHandleSprite,markDirty,needsRefresh,new,normalizeStep,normalizeSustainSteps,noteStepEqual,pointInRect,rectVisible,refreshVisuals,removeNote,removeNoteAt,screenXInLane,setLaneNoteColor,setLaneSustainColor,setNoteSustainSteps,toggleNoteAt,update
+editor.grid.WaveformSprite	6	0	6	_cacheState,_drawRegion,_needsRedraw,_redraw,new,update
+editor.timing.TimingMap	12	0	12	_rebuildStepTimes,_segmentForStep,_segmentForTime,addChange,beatToStep,new,rebuildFromBpmList,remapNotesFromTiming,stepCrochet,stepToBeat,stepToTime,timeToStep
+events.EventScriptRegistry	10	0	10	boot,ensureLoaded,getEventScript,listJsonFilesInFolder,loadDefinitions,loadJsonContent,loadJsonFile,normalizeScriptPath,registerEventDefinition,scriptExists
+flixel.FlxBasic	16	16	0	
+flixel.FlxCamera	91	91	0	
+flixel.FlxG	28	28	0	
+flixel.FlxGame	19	19	0	
+flixel.FlxObject	55	63	0	
+flixel.FlxSprite	66	66	0	
+flixel.FlxState	17	17	0	
+flixel.FlxSubState	6	6	0	
+flixel.addons.display.FlxBackdrop	14	14	0	
+flixel.addons.display.FlxGridOverlay	3	3	0	
+flixel.addons.display.FlxPieDial	7	7	0	
+flixel.addons.display.FlxRuntimeShader	19	19	0	
+flixel.addons.display.shapes.FlxShape	14	14	0	
+flixel.addons.display.shapes.FlxShapeCircle	6	6	0	
+flixel.addons.effects.FlxSkewedSprite	5	0	5	destroy,drawComplex,isSimpleRender,new,updateSkewMatrix
+flixel.addons.text.FlxTypeText	13	13	0	
+flixel.addons.text.TypeSound	2	2	0	
+flixel.addons.transition.FlxTransitionSprite	7	7	0	
+flixel.addons.transition.FlxTransitionableState	12	12	0	
+flixel.addons.transition.GraphicTransTileCircle	2	2	0	
+flixel.addons.transition.GraphicTransTileDiamond	2	2	0	
+flixel.addons.transition.GraphicTransTileSquare	2	2	0	
+flixel.addons.transition.Transition	7	7	0	
+flixel.addons.transition.TransitionData	2	2	0	
+flixel.addons.transition.TransitionEffect	6	6	0	
+flixel.addons.transition.TransitionFade	9	9	0	
+flixel.addons.transition.TransitionTiles	5	5	0	
+flixel.animation.FlxAnimation	18	18	0	
+flixel.animation.FlxAnimationController	56	56	0	
+flixel.animation.FlxBaseAnimation	5	5	0	
+flixel.animation.FlxPrerotatedAnimation	5	5	0	
+flixel.effects.FlxFlicker	10	10	0	
+flixel.effects.postprocess.PostProcess	8	8	0	
+flixel.graphics.FlxGraphic	36	36	0	
+flixel.graphics.atlas.FlxAtlas	42	42	0	
+flixel.graphics.atlas.FlxNode	12	12	0	
+flixel.graphics.frames.FlxAtlasFrames	14	14	0	
+flixel.graphics.frames.FlxFrame	21	21	0	
+flixel.graphics.frames.FlxFramesCollection	24	24	0	
+flixel.graphics.frames.FlxImageFrame	14	14	0	
+flixel.graphics.frames.FlxTileFrames	15	15	0	
+flixel.graphics.frames.bmfont.BMFont	9	9	0	
+flixel.graphics.frames.bmfont.BMFontChar	5	5	0	
+flixel.graphics.frames.bmfont.BMFontCommon	4	4	0	
+flixel.graphics.frames.bmfont.BMFontInfo	4	4	0	
+flixel.graphics.frames.bmfont.BMFontKerning	5	5	0	
+flixel.graphics.frames.bmfont.BMFontPadding	3	3	0	
+flixel.graphics.frames.bmfont.BMFontPage	5	5	0	
+flixel.graphics.frames.bmfont.BMFontSpacing	3	3	0	
+flixel.graphics.frames.bmfont.BMFontUtil	2	2	0	
+flixel.graphics.tile.FlxDrawBaseItem	9	9	0	
+flixel.graphics.tile.FlxDrawQuadsItem	7	7	0	
+flixel.graphics.tile.FlxDrawTrianglesItem	11	11	0	
+flixel.graphics.tile.FlxGraphicsShader	1	1	0	
+flixel.group.FlxTypedGroup	42	42	0	
+flixel.group.FlxTypedGroupIterator	3	3	0	
+flixel.group.FlxTypedSpriteGroup	122	122	0	
+flixel.input.FlxBaseKeyList	4	4	0	
+flixel.input.FlxInput	10	10	0	
+flixel.input.FlxKeyManager	23	23	0	
+flixel.input.FlxPointer	10	10	0	
+flixel.input.FlxSwipe	7	7	0	
+flixel.input.gamepad.FlxGamepad	49	48	1	rumble
+flixel.input.gamepad.FlxGamepadAnalogStick	2	2	0	
+flixel.input.gamepad.FlxGamepadButton	1	1	0	
+flixel.input.gamepad.FlxGamepadManager	29	29	0	
+flixel.input.gamepad.id.LogitechID	1	1	0	
+flixel.input.gamepad.id.MFiID	1	1	0	
+flixel.input.gamepad.id.MayflashWiiRemoteID	1	1	0	
+flixel.input.gamepad.id.OUYAID	1	1	0	
+flixel.input.gamepad.id.PS4ID	1	1	0	
+flixel.input.gamepad.id.PSVitaID	1	1	0	
+flixel.input.gamepad.id.SwitchJoyconLeftID	1	1	0	
+flixel.input.gamepad.id.SwitchJoyconRightID	1	1	0	
+flixel.input.gamepad.id.SwitchProID	1	1	0	
+flixel.input.gamepad.id.WiiRemoteID	1	1	0	
+flixel.input.gamepad.id.XInputID	1	1	0	
+flixel.input.gamepad.lists.FlxBaseGamepadList	6	6	0	
+flixel.input.gamepad.lists.FlxGamepadAnalogList	1	1	0	
+flixel.input.gamepad.lists.FlxGamepadAnalogStateList	11	11	0	
+flixel.input.gamepad.lists.FlxGamepadAnalogValueList	12	12	0	
+flixel.input.gamepad.lists.FlxGamepadButtonList	39	39	0	
+flixel.input.gamepad.lists.FlxGamepadMotionValueList	5	5	0	
+flixel.input.gamepad.lists.FlxGamepadPointerValueList	5	5	0	
+flixel.input.gamepad.mappings.FlxGamepadMapping	9	9	0	
+flixel.input.gamepad.mappings.LogitechMapping	5	5	0	
+flixel.input.gamepad.mappings.MFiMapping	4	4	0	
+flixel.input.gamepad.mappings.MayflashWiiRemoteMapping	12	12	0	
+flixel.input.gamepad.mappings.OUYAMapping	5	5	0	
+flixel.input.gamepad.mappings.PS4Mapping	5	5	0	
+flixel.input.gamepad.mappings.PSVitaMapping	6	6	0	
+flixel.input.gamepad.mappings.SwitchJoyconLeftMapping	5	5	0	
+flixel.input.gamepad.mappings.SwitchJoyconRightMapping	5	5	0	
+flixel.input.gamepad.mappings.SwitchProMapping	5	5	0	
+flixel.input.gamepad.mappings.WiiRemoteMapping	18	18	0	
+flixel.input.gamepad.mappings.XInputMapping	4	4	0	
+flixel.input.keyboard.FlxKeyList	100	100	0	
+flixel.input.keyboard.FlxKeyboard	6	6	0	
+flixel.input.mouse.FlxMouse	41	41	0	
+flixel.input.mouse.FlxMouseButton	6	6	0	
+flixel.input.mouse.FlxMouseEvent	19	19	0	
+flixel.input.mouse.FlxMouseEventManager	27	27	0	
+flixel.input.touch.FlxTouch	10	10	0	
+flixel.input.touch.FlxTouchManager	16	16	0	
+flixel.math.FlxAngle	23	23	0	
+flixel.math.FlxBasePoint	12	12	0	
+flixel.math.FlxCallbackPoint	6	6	0	
+flixel.math.FlxMath	35	35	0	
+flixel.math.FlxMatrix	7	7	0	
+flixel.math.FlxRandom	18	18	0	
+flixel.math.FlxRect	37	37	0	
+flixel.math.FlxVelocity	12	12	0	
+flixel.path.FlxDiagonalPathfinder	5	5	0	
+flixel.path.FlxPath	24	25	0	
+flixel.path.FlxPathDrawData	1	1	0	
+flixel.path.FlxTypedPathfinder	17	17	0	
+flixel.path.FlxTypedPathfinderData	9	9	0	
+flixel.sound.FlxSound	37	37	0	
+flixel.sound.FlxSoundGroup	6	6	0	
+flixel.system.FlxAssets	8	8	0	
+flixel.system.FlxBGSprite	2	2	0	
+flixel.system.FlxBasePreloader	12	0	12	boot,checkSiteLock,create,createBitmap,destroy,loadBitmapData,new,onEnterFrame,onInit,onLoaded,onUpdate,update
+flixel.system.FlxLinkedList	5	5	0	
+flixel.system.FlxPreloader	4	0	4	create,destroy,new,update
+flixel.system.FlxQuadTree	12	12	0	
+flixel.system.FlxSplash	13	13	0	
+flixel.system.FlxVersion	3	3	0	
+flixel.system.GraphicLogo	2	2	0	
+flixel.system.GraphicVirtualInput	2	2	0	
+flixel.system.VirtualInputData	2	2	0	
+flixel.system.debug.DebuggerUtil	3	3	0	
+flixel.system.debug.FlxDebugger	1	23	0	
+flixel.system.debug.GraphicArrowLeft	2	2	0	
+flixel.system.debug.GraphicArrowRight	2	2	0	
+flixel.system.debug.GraphicBitmapLog	2	2	0	
+flixel.system.debug.GraphicCloseButton	2	2	0	
+flixel.system.debug.GraphicConsole	2	2	0	
+flixel.system.debug.GraphicInteractive	2	2	0	
+flixel.system.debug.GraphicLog	2	2	0	
+flixel.system.debug.GraphicStats	2	2	0	
+flixel.system.debug.GraphicWatch	2	2	0	
+flixel.system.debug.Tooltip	4	4	0	
+flixel.system.debug.TooltipOverlay	13	13	0	
+flixel.system.debug.Window	20	20	0	
+flixel.system.debug.completion.CompletionList	17	17	0	
+flixel.system.debug.completion.CompletionListEntry	5	5	0	
+flixel.system.debug.completion.CompletionListScrollBar	3	3	0	
+flixel.system.debug.interaction.Interaction	39	39	0	
+flixel.system.debug.interaction.tools.Eraser	7	7	0	
+flixel.system.debug.interaction.tools.GraphicCursorCross	2	2	0	
+flixel.system.debug.interaction.tools.Mover	6	6	0	
+flixel.system.debug.interaction.tools.Pointer	11	11	0	
+flixel.system.debug.interaction.tools.Tool	14	14	0	
+flixel.system.debug.interaction.tools.Transform	22	22	0	
+flixel.system.debug.log.LogStyle	4	4	0	
+flixel.system.debug.watch.Tracker	1	11	0	
+flixel.system.debug.watch.TrackerProfile	2	2	0	
+flixel.system.debug.watch.Watch	1	15	0	
+flixel.system.macros.FlxMacroUtil	0	0	0	
+flixel.system.replay.CodeValuePair	1	1	0	
+flixel.system.replay.MouseRecord	1	1	0	
+flixel.system.ui.FlxSoundTray	4	4	0	
+flixel.system.ui.FlxSystemButton	8	8	0	
+flixel.text.FlxText	60	58	2	get_letterSpacing,set_letterSpacing
+flixel.text.FlxTextFormat	2	2	0	
+flixel.text.FlxTextFormatMarkerPair	1	1	0	
+flixel.tile.FlxBaseTilemap	48	48	0	
+flixel.tile.FlxTileblock	5	5	0	
+flixel.tweens.FlxEase	38	38	0	
+flixel.tweens.FlxTween	39	39	0	
+flixel.tweens.FlxTweenManager	33	33	0	
+flixel.tweens.misc.AngleTween	5	5	0	
+flixel.tweens.misc.ColorTween	5	5	0	
+flixel.tweens.misc.NumTween	4	4	0	
+flixel.tweens.misc.ShakeTween	5	5	0	
+flixel.tweens.misc.VarTween	7	7	0	
+flixel.tweens.motion.CircularMotion	4	4	0	
+flixel.tweens.motion.CubicMotion	3	3	0	
+flixel.tweens.motion.LinearMotion	4	4	0	
+flixel.tweens.motion.LinearPath	8	8	0	
+flixel.tweens.motion.Motion	7	7	0	
+flixel.tweens.motion.QuadMotion	4	4	0	
+flixel.tweens.motion.QuadPath	9	9	0	
+flixel.ui.FlxBar	34	34	0	
+flixel.util.FlxArrayUtil	15	18	0	
+flixel.util.FlxBitmapDataPool	5	5	0	
+flixel.util.FlxBitmapDataUtil	10	10	0	
+flixel.util.FlxCollision	6	6	0	
+flixel.util.FlxColorTransformUtil	6	6	0	
+flixel.util.FlxDestroyUtil	7	7	0	
+flixel.util.FlxGradient	6	6	0	
+flixel.util.FlxPool	7	7	0	
+flixel.util.FlxSave	17	17	0	
+flixel.util.FlxSort	3	3	0	
+flixel.util.FlxSpriteUtil	32	32	0	
+flixel.util.FlxStringUtil	27	27	0	
+flixel.util.FlxTimer	12	12	0	
+flixel.util.FlxTimerManager	8	8	0	
+flixel.util.FlxUnicodeUtil	4	4	0	
+flixel.util.LabelValuePair	6	6	0	
+flixel.util.helpers.FlxRange	4	4	0	
+flxanimate.FlxAnimate	17	20	0	
+flxanimate.PsychFlxAnimate	8	7	1	readAtlasText
+flxanimate.animate.ButtonEvent	3	3	0	
+flxanimate.animate.FlxAnim	39	42	0	
+flxanimate.animate.FlxElement	7	11	0	
+flxanimate.animate.FlxKeyFrame	20	21	0	
+flxanimate.animate.FlxLabel	4	4	0	
+flxanimate.animate.FlxLayer	16	17	0	
+flxanimate.animate.FlxMetaData	2	2	0	
+flxanimate.animate.FlxSymbol	22	23	0	
+flxanimate.animate.FlxTimeline	13	14	0	
+flxanimate.animate.SymbolParameters	14	14	0	
+flxanimate.data.AnimationData	5	8	0	
+flxanimate.display.FlxAnimateFilterRenderer	5	3	2	applyBlend,setRenderer
+flxanimate.effects.FlxAdvanced	3	3	0	
+flxanimate.effects.FlxAlpha	3	3	0	
+flxanimate.effects.FlxBrightness	3	3	0	
+flxanimate.effects.FlxColorEffect	3	3	0	
+flxanimate.effects.FlxTint	4	4	0	
+flxanimate.filters.BevelFilter	30	30	0	
+flxanimate.filters.GradientBevelFilter	28	29	0	
+flxanimate.filters.GradientGlowFilter	28	29	0	
+flxanimate.filters.MaskShader	1	1	0	
+flxanimate.format.PropertyList	5	5	0	
+flxanimate.frames.FlxAnimateFrames	14	14	0	
+flxanimate.geom.FlxMatrix3D	6	6	0	
+flxanimate.motion.AdjustColor	9	9	0	
+flxanimate.motion.ColorMatrix	6	6	0	
+flxanimate.motion.DynamicMatrix	12	12	0	
+flxanimate.zip.Zip	7	7	0	
+gameplay.PlayState	69	0	69	__default_fullComboFunction,__default_updateHealthBar,__default_updateIconsPosition,__default_updateIconsScale,__default_updateScore,__default_updateScoreText,_softLoopSong,_triggerSongLoop,applyStrumShake,beginScriptLoadingPhase1,boot,buildScriptQueuePhase1,buildScriptQueuePhase2,buildScriptQueuePhase3,cachePopUpScore,checkEventNote,computeInitialCamPos,create,destroy,doDeathCheck,doScoreBop,dynamicCamera,endSong,ensureBadAppleBG,finishCreateAfterScriptsPhase1,finishCreateAfterScriptsPhase2,finishCreateAfterScriptsPhase3,finishNoteGeneration,getAccuracyColor,getAccuracyTag,getKeyFromEvent,getScriptPathsFromFolder,getSongScriptFolders,get_isPixelStage,goodNoteHit,isFadeTransitionSubState,moveCamera,new,noteMiss,noteMissCommon,noteMissPress,onBeatHit,onFocus,onFocusLost,onResumeFromPause,onSongStart,openCharacterEditor,openChartEditor,openPauseMenu,openSubState,opponentNoteHit,popUpScore,quickRestart,reloadHealthBarColors,resetDynamicCamera,resetRPC,returnStrum,set_health,skipDialogue,snapStrum,sortByTime,sortHitNotes,startDialogue,startNextDialogue,startVideo,triggerEvent,update,updateShadows,updateStrumShake
+gameplay.PlayState.RecalculateRating	0	0	0	
+gameplay.PlayStateBase	92	0	92	_triggerSongLoop,addBehindBF,addBehindDad,addBehindGF,addCharacterToList,addTextToDebug,beatHit,beginScriptLoadPhase,boot,buildNoteGenTasks,cacheCountdown,callOnHScript,callOnLuas,callOnScripts,characterBopper,clearBotVirtualReleases,clearLoadingOverlay,clearNotesBefore,closeSubState,createNoteFromDesc,createRuntimeShader,destroy,endSong,eventEarlyTrigger,eventPushed,finishSong,forcePauseAllVideos,generateSongComplete,generateSongSetup,generateSongSyncNotesOnly,generateStaticArrows,getLuaObject,goodNoteHit,hasBotVirtualKeyRelease,initHScript,initLuaShader,invalidateNote,keyPressed,keyReleased,keysCheck,loadStage,makeEvent,makeLoadingOverlay,moveCamera,moveCameraSection,moveCameraToGirlfriend,new,noteMiss,noteMissCommon,noteMissPress,onBeatHit,onKeyPress,onKeyRelease,onResumeFromPause,onSongStart,openSubState,opponentFakeNote,opponentNoteHit,playerDance,processNoteGenBatch,processScriptQueue,queueBotVirtualRelease,releaseChartRawData,restartCamPos,resyncVocals,saveOriginalCamPos,saveOriginalStrumPositions,sectionHit,setAllActiveVideosPaused,setOnHScript,setOnLuas,setOnScripts,setSongTime,setVideoBasicPaused,set_loopSong,set_playbackRate,set_songSpeed,shakeStrums,startAndEnd,startCharacterPos,startCharacterScripts,startCountdown,startHScriptsNamed,startHScriptsNamed_absolute,startLuasNamed,startLuasNamed_absolute,startSong,stepHit,strumPlayAnim,syncLoadingOverlay,updateAttackShakeFx,updateScreenShakeFx
+gameplay.PlayStateBase.KillNotes	0	0	0	
+gameplay.tools.Actions	6	0	6	_restoreRawSongDataForChartEditor,openCharacterEditor,openChartEditor,openPauseMenu,quickRestart,resetRPC
+gameplay.tools.Countdown	4	0	4	_makeSprite,create,destroy,new
+gameplay.tools.CutsceneManager	12	0	12	_finishVideoCutscene,_resetVideoState,destroy,new,nextDialogue,onFocus,onFocusLost,playDialogue,playVideo,resetVideoFocusState,skipDialogue,update
+gameplay.tools.ScriptLoader	6	0	6	_makeScriptTask,buildFromSnapshot,buildPhase1,buildPhase2,buildPhase3,getSongScriptFolders
+gameplay.tools.Utils	18	0	18	_collectSprites,_snapCam,captureSnapshot,dynamicCamera,preReset,rebuildEventsAndNotes,recreateNoteHandler,resetBadApple,resetCameraEffects,resetCharacterPointers,resetCharacterStates,resetDynamicCamera,resetGameplayStats,resetSongConfig,resetStrumsAndCamera,resetUIElements,restoreSnapshot,softLoopRestart
+haxe.EntryPoint	5	5	0	
+haxe.Exception	9	9	0	
+haxe.Log	1	1	0	
+haxe.MainEvent	1	1	0	
+haxe.MainLoop	5	5	0	
+haxe.NativeStackTrace	2	2	0	
+haxe.Resource	1	1	0	
+haxe.Serializer	8	8	0	
+haxe.SysTools	3	3	0	
+haxe.Timer	9	9	0	
+haxe.Unserializer	10	10	0	
+haxe.Utf8	3	3	0	
+haxe.ValueException	1	1	0	
+haxe.crypto.Adler32	4	4	0	
+haxe.crypto.Base64	2	2	0	
+haxe.crypto.BaseCode	4	3	1	decodeString
+haxe.ds.ArraySort	8	8	0	
+haxe.ds.BalancedTree	20	17	3	clear,copy,toString
+haxe.ds.EnumValueMap	5	4	1	copy
+haxe.ds.GenericCell	1	1	0	
+haxe.ds.GenericCell_crowplexus_hscript_Token	1	1	0	
+haxe.ds.GenericStack_crowplexus_hscript_Token	8	8	0	
+haxe.ds.IntMap	11	9	2	copy,toString
+haxe.ds.List	7	7	0	
+haxe.ds.ObjectMap	11	10	1	copy
+haxe.ds.StringMap	11	11	0	
+haxe.ds.TreeNode	2	1	1	toString
+haxe.exceptions.NotImplementedException	1	1	0	
+haxe.exceptions.PosException	2	2	0	
+haxe.format.JsonParser	6	6	0	
+haxe.format.JsonPrinter	6	6	0	
+haxe.io.Bytes	27	27	0	
+haxe.io.BytesBuffer	2	2	0	
+haxe.io.BytesInput	3	3	0	
+haxe.io.Eof	2	2	0	
+haxe.io.FPHelper	4	4	0	
+haxe.io.Input	10	10	0	
+haxe.io.Output	7	8	0	
+haxe.io.Path	11	11	0	
+haxe.iterators.ArrayIterator	3	3	0	
+haxe.iterators.ArrayKeyValueIterator	3	3	0	
+haxe.iterators.DynamicAccessIterator	3	3	0	
+haxe.iterators.MapKeyValueIterator	3	3	0	
+haxe.iterators.StringIterator	1	0	1	new
+haxe.iterators.StringKeyValueIterator	1	0	1	new
+haxe.lang.Iterable	1	1	0	
+haxe.lang.Iterator	1	1	0	
+haxe.macro.Compiler	0	0	0	
+haxe.macro.ComplexTypeTools	0	0	0	
+haxe.macro.Context	0	0	0	
+haxe.macro.ExprTools	0	0	0	
+haxe.macro.MacroStringTools	0	0	0	
+haxe.macro.Printer	0	0	0	
+haxe.macro.TypeTools	0	0	0	
+haxe.macro.TypedExprTools	0	0	0	
+haxe.rtti.Meta	2	0	2	getMeta,getType
+haxe.xml.Parser	3	3	0	
+haxe.xml.Printer	4	4	0	
+haxe.xml.XmlParserException	2	2	0	
+haxe.zip.HuffTools	6	6	0	
+haxe.zip.InflateImpl	15	15	0	
+haxe.zip.Reader	6	6	0	
+hxdiscord_rpc.Types	0	0	0	
+hxluajit.LuaBytecode	12	0	12	boot,bytesPointer,compileFile,compileString,createDumpWriter,doBytes,doFile,dumpFunction,loadBytes,loadFile,saveToFile,writeDumpChunk
+hxluajit.Types	0	0	0	
+hxvlc.externs.Types	0	0	0	
+hxvlc.flixel.FlxVideoSprite	19	16	5	onFocusGained,onFocusLost,onVolumeChange,onVolumeUpdate,set_volumeAdjust
+hxvlc.openfl.Video	59	46	30	audioFlush,audioPause,audioPlay,audioSetVolume,audioSetup,boot,eventManagerCallbacks,get_canPause,get_channel,get_chapter,get_chapterCount,get_delay,get_role,get_track,get_trackCount,get_willPlay,mediaOpen,mediaRead,mediaSeek,nextChapter,previousChapter,set_channel,set_chapter,set_delay,set_role,set_track,videoDisplay,videoFormatSetup,videoLock,videoUnlock
+hxvlc.util.Handle	10	4	6	get_changeset,get_clock,get_compiler,get_version,initWithRetry,setupEnvVariables
+hxvlc.util.macros.Define	0	0	0	
+lime.app.Application	66	65	1	get_deviceOrientation
+lime.app.Event	6	6	0	
+lime.app.Future	10	10	0	
+lime.app.Module	3	3	0	
+lime.app.Promise	7	7	0	
+lime.app.Promise_String	7	7	0	
+lime.app.Promise_haxe_io_Bytes	7	7	0	
+lime.app.Promise_lime_media_AudioBuffer	7	7	0	
+lime.app.Promise_lime_text_Font	7	7	0	
+lime.app.Promise_lime_utils_AssetLibrary	7	7	0	
+lime.app.Promise_openfl_display_BitmapData	7	7	0	
+lime.app.Promise_openfl_display_MovieClip	7	7	0	
+lime.app.Promise_openfl_media_Sound	7	7	0	
+lime.app.Promise_openfl_text_Font	7	7	0	
+lime.app.Promise_openfl_utils_ByteArray	7	7	0	
+lime.graphics.Image	50	50	0	
+lime.graphics.ImageBuffer	5	5	0	
+lime.graphics.RenderContext	1	1	0	
+lime.graphics.cairo.Cairo	84	84	0	
+lime.graphics.cairo.CairoGlyph	1	1	0	
+lime.graphics.opengl.GL	291	291	0	
+lime.graphics.opengl.GLObject	2	2	0	
+lime.graphics.opengl.ext.AMD_compressed_3DC_texture	1	1	0	
+lime.graphics.opengl.ext.AMD_compressed_ATC_texture	1	1	0	
+lime.graphics.opengl.ext.AMD_performance_monitor	1	1	0	
+lime.graphics.opengl.ext.AMD_program_binary_Z400	1	1	0	
+lime.graphics.opengl.ext.ANGLE_framebuffer_blit	1	1	0	
+lime.graphics.opengl.ext.ANGLE_framebuffer_multisample	1	1	0	
+lime.graphics.opengl.ext.ANGLE_instanced_arrays	4	4	0	
+lime.graphics.opengl.ext.ANGLE_pack_reverse_row_order	1	1	0	
+lime.graphics.opengl.ext.ANGLE_texture_compression_dxt3	1	1	0	
+lime.graphics.opengl.ext.ANGLE_texture_compression_dxt5	1	1	0	
+lime.graphics.opengl.ext.ANGLE_texture_usage	1	1	0	
+lime.graphics.opengl.ext.ANGLE_translated_shader_source	1	1	0	
+lime.graphics.opengl.ext.APPLE_copy_texture_levels	1	1	0	
+lime.graphics.opengl.ext.APPLE_framebuffer_multisample	1	1	0	
+lime.graphics.opengl.ext.APPLE_rgb_422	1	1	0	
+lime.graphics.opengl.ext.APPLE_sync	1	1	0	
+lime.graphics.opengl.ext.APPLE_texture_format_BGRA8888	1	1	0	
+lime.graphics.opengl.ext.APPLE_texture_max_level	1	1	0	
+lime.graphics.opengl.ext.ARM_mali_program_binary	1	1	0	
+lime.graphics.opengl.ext.ARM_mali_shader_binary	1	1	0	
+lime.graphics.opengl.ext.ARM_rgba8	1	1	0	
+lime.graphics.opengl.ext.DMP_shader_binary	1	1	0	
+lime.graphics.opengl.ext.EXT_bgra	1	1	0	
+lime.graphics.opengl.ext.EXT_blend_minmax	1	1	0	
+lime.graphics.opengl.ext.EXT_color_buffer_float	1	1	0	
+lime.graphics.opengl.ext.EXT_color_buffer_half_float	1	1	0	
+lime.graphics.opengl.ext.EXT_debug_label	1	1	0	
+lime.graphics.opengl.ext.EXT_debug_marker	1	1	0	
+lime.graphics.opengl.ext.EXT_discard_framebuffer	1	1	0	
+lime.graphics.opengl.ext.EXT_map_buffer_range	1	1	0	
+lime.graphics.opengl.ext.EXT_multi_draw_arrays	1	1	0	
+lime.graphics.opengl.ext.EXT_multisampled_render_to_texture	1	1	0	
+lime.graphics.opengl.ext.EXT_multiview_draw_buffers	1	1	0	
+lime.graphics.opengl.ext.EXT_occlusion_query_boolean	1	1	0	
+lime.graphics.opengl.ext.EXT_packed_depth_stencil	1	1	0	
+lime.graphics.opengl.ext.EXT_read_format_bgra	1	1	0	
+lime.graphics.opengl.ext.EXT_robustness	1	1	0	
+lime.graphics.opengl.ext.EXT_sRGB	1	1	0	
+lime.graphics.opengl.ext.EXT_separate_shader_objects	1	1	0	
+lime.graphics.opengl.ext.EXT_shader_framebuffer_fetch	1	1	0	
+lime.graphics.opengl.ext.EXT_shader_texture_lod	1	1	0	
+lime.graphics.opengl.ext.EXT_shadow_samplers	1	1	0	
+lime.graphics.opengl.ext.EXT_texture_compression_dxt1	1	1	0	
+lime.graphics.opengl.ext.EXT_texture_compression_s3tc	1	1	0	
+lime.graphics.opengl.ext.EXT_texture_filter_anisotropic	1	1	0	
+lime.graphics.opengl.ext.EXT_texture_format_BGRA8888	1	1	0	
+lime.graphics.opengl.ext.EXT_texture_rg	1	1	0	
+lime.graphics.opengl.ext.EXT_texture_storage	1	1	0	
+lime.graphics.opengl.ext.EXT_texture_type_2_10_10_10_REV	1	1	0	
+lime.graphics.opengl.ext.EXT_unpack_subimage	1	1	0	
+lime.graphics.opengl.ext.FJ_shader_binary_GCCSO	1	1	0	
+lime.graphics.opengl.ext.IMG_multisampled_render_to_texture	1	1	0	
+lime.graphics.opengl.ext.IMG_program_binary	1	1	0	
+lime.graphics.opengl.ext.IMG_read_format	1	1	0	
+lime.graphics.opengl.ext.IMG_shader_binary	1	1	0	
+lime.graphics.opengl.ext.IMG_texture_compression_pvrtc	1	1	0	
+lime.graphics.opengl.ext.KHR_debug	1	1	0	
+lime.graphics.opengl.ext.KHR_texture_compression_astc_ldr	1	1	0	
+lime.graphics.opengl.ext.NVX_gpu_memory_info	1	1	0	
+lime.graphics.opengl.ext.NV_coverage_sample	1	1	0	
+lime.graphics.opengl.ext.NV_depth_nonlinear	1	1	0	
+lime.graphics.opengl.ext.NV_draw_buffers	1	1	0	
+lime.graphics.opengl.ext.NV_fbo_color_attachments	1	1	0	
+lime.graphics.opengl.ext.NV_fence	1	1	0	
+lime.graphics.opengl.ext.NV_read_buffer	1	1	0	
+lime.graphics.opengl.ext.NV_read_buffer_front	1	1	0	
+lime.graphics.opengl.ext.NV_read_depth	1	1	0	
+lime.graphics.opengl.ext.NV_read_depth_stencil	1	1	0	
+lime.graphics.opengl.ext.NV_read_stencil	1	1	0	
+lime.graphics.opengl.ext.NV_texture_compression_s3tc_update	1	1	0	
+lime.graphics.opengl.ext.NV_texture_npot_2D_mipmap	1	1	0	
+lime.graphics.opengl.ext.OES_EGL_image	1	1	0	
+lime.graphics.opengl.ext.OES_EGL_image_external	1	1	0	
+lime.graphics.opengl.ext.OES_compressed_ETC1_RGB8_texture	1	1	0	
+lime.graphics.opengl.ext.OES_compressed_paletted_texture	1	1	0	
+lime.graphics.opengl.ext.OES_depth24	1	1	0	
+lime.graphics.opengl.ext.OES_depth32	1	1	0	
+lime.graphics.opengl.ext.OES_depth_texture	1	1	0	
+lime.graphics.opengl.ext.OES_element_index_uint	1	1	0	
+lime.graphics.opengl.ext.OES_get_program_binary	1	1	0	
+lime.graphics.opengl.ext.OES_mapbuffer	1	1	0	
+lime.graphics.opengl.ext.OES_packed_depth_stencil	1	1	0	
+lime.graphics.opengl.ext.OES_required_internalformat	1	1	0	
+lime.graphics.opengl.ext.OES_rgb8_rgba8	1	1	0	
+lime.graphics.opengl.ext.OES_standard_derivatives	1	1	0	
+lime.graphics.opengl.ext.OES_stencil1	1	1	0	
+lime.graphics.opengl.ext.OES_stencil4	1	1	0	
+lime.graphics.opengl.ext.OES_surfaceless_context	1	1	0	
+lime.graphics.opengl.ext.OES_texture_3D	1	1	0	
+lime.graphics.opengl.ext.OES_texture_float	1	1	0	
+lime.graphics.opengl.ext.OES_texture_float_linear	1	1	0	
+lime.graphics.opengl.ext.OES_texture_half_float	1	1	0	
+lime.graphics.opengl.ext.OES_texture_half_float_linear	1	1	0	
+lime.graphics.opengl.ext.OES_texture_npot	1	1	0	
+lime.graphics.opengl.ext.OES_vertex_array_object	5	5	0	
+lime.graphics.opengl.ext.OES_vertex_half_float	1	1	0	
+lime.graphics.opengl.ext.OES_vertex_type_10_10_10_2	1	1	0	
+lime.graphics.opengl.ext.QCOM_alpha_test	1	1	0	
+lime.graphics.opengl.ext.QCOM_binning_control	1	1	0	
+lime.graphics.opengl.ext.QCOM_driver_control	1	1	0	
+lime.graphics.opengl.ext.QCOM_extended_get	1	1	0	
+lime.graphics.opengl.ext.QCOM_extended_get2	1	1	0	
+lime.graphics.opengl.ext.QCOM_perfmon_global_mode	1	1	0	
+lime.graphics.opengl.ext.QCOM_tiled_rendering	1	1	0	
+lime.graphics.opengl.ext.QCOM_writeonly_rendering	1	1	0	
+lime.graphics.opengl.ext.VIV_shader_binary	1	1	0	
+lime.math.Matrix3	24	24	0	
+lime.math.Rectangle	33	33	0	
+lime.math.Vector2	14	14	0	
+lime.math.Vector4	25	25	0	
+lime.media.AudioBuffer	12	12	0	
+lime.media.AudioContext	1	1	0	
+lime.media.AudioManager	7	4	3	__deviceEventCallback,boot,update
+lime.media.AudioSource	18	18	0	
+lime.media.FlashAudioContext	15	15	0	
+lime.media.HTML5AudioContext	36	36	0	
+lime.media.OpenALAudioContext	97	94	3	eventCallbackSOFT,eventControlSOFT,reopenDeviceSOFT
+lime.media.WebAudioContext	21	21	0	
+lime.media.openal.AL	103	103	0	
+lime.media.openal.ALC	19	16	3	eventCallbackSOFT,eventControlSOFT,reopenDeviceSOFT
+lime.media.vorbis.VorbisComment	1	1	0	
+lime.media.vorbis.VorbisFile	30	30	0	
+lime.media.vorbis.VorbisInfo	1	1	0	
+lime.net.HTTPRequest	1	1	0	
+lime.net.HTTPRequestHeader	1	1	0	
+lime.net.curl.CURL	17	17	0	
+lime.net.curl.CURLMulti	8	8	0	
+lime.net.curl.CURLMultiMessage	1	1	0	
+lime.system.BackgroundWorker	9	9	0	
+lime.system.CFFI	6	6	0	
+lime.system.Clipboard	4	4	0	
+lime.system.Display	1	1	0	
+lime.system.DisplayMode	1	1	0	
+lime.system.JNI	12	12	0	
+lime.system.JNIMemberField	3	3	0	
+lime.system.JNIMethod	5	5	0	
+lime.system.JNISafetyTools	2	2	0	
+lime.system.JNIStaticField	3	3	0	
+lime.system.Sensor	4	4	0	
+lime.system.System	31	28	3	getDisplayOrientation,getPerformanceCounter,getPerformanceFrequency
+lime.system.ThreadPool	8	8	0	
+lime.text.Font	18	18	0	
+lime.text.GlyphMetrics	1	1	0	
+lime.text.harfbuzz.HB	1	1	0	
+lime.text.harfbuzz.HBFeature	1	1	0	
+lime.text.harfbuzz.HBGlyphInfo	1	1	0	
+lime.text.harfbuzz.HBGlyphPosition	1	1	0	
+lime.text.harfbuzz.HBSegmentProperties	1	1	0	
+lime.ui.FileDialog	4	4	0	
+lime.ui.Gamepad	8	7	1	rumble
+lime.ui.Joystick	10	10	0	
+lime.ui.Touch	2	2	0	
+lime.ui.Window	60	58	2	get_vsync,set_vsync
+lime.utils.ArrayBufferIO	4	4	0	
+lime.utils.ArrayBufferView	19	19	0	
+lime.utils.AssetBundle	6	6	0	
+lime.utils.AssetCache	4	4	0	
+lime.utils.AssetLibrary	39	39	0	
+lime.utils.AssetManifest	9	9	0	
+lime.utils.Assets	27	27	0	
+lime.utils.BytePointerData	1	1	0	
+lime.utils.Log	8	8	0	
+lime.utils.ObjectPool	13	13	0	
+lime.utils.Preloader	8	8	0	
+llua.Convert	47	6	42	absoluteIndex,acquireArgs,addCallback,addCallbackResolver,boot,cacheResolved,cacheUnresolved,callFunctionWithoutName,clearCallbackResolvers,createCallbackDispatcher,dispatchResolved,ensureCallbackSlot,exceptionDetails,fromLuaFunction,fromLuaTableField,fromLuaTableIndex,getArgBuffer,handleCallback,internString,invokeCallback,invokeCallbackReflect,invokeLuaRef,log,mapLikeToLua,maybePromoteHotCallback,prepareResultBuffer,profilerSnapshot,pushWithFallback,registerModule,releaseArgs,removeCallback,removeCallbackSlot,resetAllCallbacks,resetProfiler,resetResolutionCaches,resolveCallback,tableKeyToString,tryDoFile,tryDoString,tryMapLikeToLua,tryUserdataToLua,updateCallbackSlotIfPresent
+llua.Lua	84	0	84	add_callback_function,boot,call,checkstack,close,concat,createDispatchCallback,createtable,defaultCallbackHandler,defaultCallbacksFunction,dispatchBoundCallback,equal,error,gc,getfield,getglobal,gettable,gettop,init_callbacks,insert,isboolean,iscfunction,isfunction,islightuserdata,isnil,isnone,isnoneornil,isnumber,isstring,istable,isthread,isuserdata,lessthan,newtable,newthread,next,objlen,pcall,pop,pushboolean,pushcclosure,pushcfunction,pushinteger,pushlightuserdata,pushliteral,pushlstring,pushnil,pushnumber,pushstring,pushthread,pushvalue,rawequal,rawget,rawgeti,rawset,rawseti,register,register_hxtrace_func,register_hxtrace_lib,remove,remove_callback_function,replace,resume,set_callbacks_function,setfield,setglobal,setlevel,settable,settop,status,strlen,toboolean,tointeger,tolstring,tonumber,tostring,touserdata,type,typename,upvalueindex,version,versionJIT,xmove,yield
+llua.LuaBytecode	8	0	8	compileFile,compileString,doBytes,doFile,dumpFunction,loadBytes,loadFile,saveToFile
+llua.LuaFunctionRef	9	0	9	asVarArgsCallable,attach,boot,call,createFinalizer,dispose,new,onFinalize,release
+llua.LuaGC	19	0	19	beforeClose,boot,collect,collectHaxe,collectIfAbove,haxeMemoryBytes,isStateClosed,memoryBytes,memoryKB,onStateOpened,releaseRegistryRef,restart,setPause,setStepMul,step,stepFrame,stop,trackRegistryRef,trackedRegistryRefCount
+llua.LuaL	12	0	12	dofile,dostring,error,get_LUA_NOREF,get_LUA_REFNIL,loadbuffer,loadfile,loadstring,newstate,openlibs,ref,unref
+llua.Lua_helper	9	7	3	exceptionDetails,get_callbacks,invokeCallback
+llua.MultiReturn	2	0	2	new,of
+llua.debug.LineTracer	8	0	8	boot,disable,enable,findData,handleHook,hookFunction,selectSource,splitLines
+logs.CommandPost	1	0	1	route
+macro.Macro	3	0	3	boot,get_definePath,log
+objects.AlphaCharacter	7	7	0	
+objects.Alphabet	14	14	0	
+objects.AttachedSprite	2	2	0	
+objects.AttachedText	2	2	0	
+objects.BGSprite	2	2	0	
+objects.Bar	10	10	0	
+objects.Character	25	22	3	addShadowOffset,addShadowScale,addShadowSkew
+objects.CheckboxThingie	4	4	0	
+objects.HealthIcon	5	5	0	
+objects.MenuCharacter	3	3	0	
+objects.MenuItem	3	3	0	
+objects.MusicPlayer	11	11	0	
+objects.Note	22	19	3	__apply,clearSkinConfigCache,isEndCap
+objects.NoteSplash	10	12	0	
+objects.PixelSplashShader	1	1	0	
+objects.PixelSplashShaderRef	5	5	0	
+objects.StrumNote	6	6	0	
+objects.TypedAlphabet	6	6	0	
+objects.VideoSprite	10	9	3	boot,getTime,setTime
+openfl.Lib	22	22	0	
+openfl.desktop.Icon	1	1	0	
+openfl.desktop.InteractiveIcon	1	1	0	
+openfl.desktop.NativeApplication	15	15	0	
+openfl.display.Application	6	6	0	
+openfl.display.Bitmap	9	9	0	
+openfl.display.BitmapData	65	65	0	
+openfl.display.CairoRenderer	15	15	0	
+openfl.display.CanvasRenderer	16	16	0	
+openfl.display.DOMRenderer	16	16	0	
+openfl.display.DefaultPreloader	12	12	0	
+openfl.display.DisplayObject	81	81	0	
+openfl.display.DisplayObjectContainer	35	35	0	
+openfl.display.DisplayObjectRenderer	18	18	0	
+openfl.display.DisplayObjectShader	1	1	0	
+openfl.display.FrameLabel	1	1	0	
+openfl.display.FrameScript	1	1	0	
+openfl.display.Graphics	37	37	0	
+openfl.display.GraphicsBitmapFill	1	1	0	
+openfl.display.GraphicsEndFill	1	1	0	
+openfl.display.GraphicsGradientFill	1	1	0	
+openfl.display.GraphicsPath	12	12	0	
+openfl.display.GraphicsQuadPath	1	1	0	
+openfl.display.GraphicsShader	1	1	0	
+openfl.display.GraphicsShaderFill	1	1	0	
+openfl.display.GraphicsSolidFill	1	1	0	
+openfl.display.GraphicsStroke	1	1	0	
+openfl.display.GraphicsTrianglePath	1	1	0	
+openfl.display.InteractiveObject	10	10	0	
+openfl.display.JPEGEncoderOptions	1	1	0	
+openfl.display.Loader	17	17	0	
+openfl.display.Loader.BitmapData_onError	0	0	0	
+openfl.display.Loader.BitmapData_onLoad	0	0	0	
+openfl.display.Loader.BitmapData_onProgress	0	0	0	
+openfl.display.LoaderInfo	5	5	0	
+openfl.display.MovieClip	31	31	0	
+openfl.display.NativeWindow	48	48	0	
+openfl.display.NativeWindowInitOptions	1	1	0	
+openfl.display.OpenGLRenderer	40	40	0	
+openfl.display.PNGEncoderOptions	1	1	0	
+openfl.display.Preloader	5	5	0	
+openfl.display.Scene	1	1	0	
+openfl.display.Shader	22	22	0	
+openfl.display.ShaderInput	4	4	0	
+openfl.display.ShaderInput_openfl_display_BitmapData	4	4	0	
+openfl.display.ShaderParameter	6	6	0	
+openfl.display.ShaderParameter_Bool	6	6	0	
+openfl.display.ShaderParameter_Float	6	6	0	
+openfl.display.ShaderParameter_Int	6	6	0	
+openfl.display.Shape	2	2	0	
+openfl.display.SimpleButton	25	25	0	
+openfl.display.Sprite	13	13	0	
+openfl.display.Stage	97	97	0	
+openfl.display.Stage3D	13	13	0	
+openfl.display.Tile	47	47	0	
+openfl.display.TileContainer	21	21	0	
+openfl.display.Tilemap	27	27	0	
+openfl.display.Tileset	9	9	0	
+openfl.display.Timeline	21	21	0	
+openfl.display.Window	3	3	0	
+openfl.errors.ArgumentError	1	1	0	
+openfl.errors.EOFError	1	1	0	
+openfl.errors.Error	4	4	0	
+openfl.errors.IOError	1	1	0	
+openfl.errors.IllegalOperationError	1	1	0	
+openfl.errors.RangeError	1	1	0	
+openfl.errors.TypeError	1	1	0	
+openfl.events.ActivityEvent	5	5	0	
+openfl.events.DataEvent	5	5	0	
+openfl.events.ErrorEvent	5	5	0	
+openfl.events.Event	11	11	0	
+openfl.events.EventDispatcher	10	10	0	
+openfl.events.FileListEvent	3	3	0	
+openfl.events.FocusEvent	5	5	0	
+openfl.events.FullScreenEvent	5	5	0	
+openfl.events.GameInputEvent	5	5	0	
+openfl.events.HTTPStatusEvent	5	5	0	
+openfl.events.IOErrorEvent	4	4	0	
+openfl.events.InvokeEvent	3	3	0	
+openfl.events.KeyboardEvent	6	6	0	
+openfl.events.MouseEvent	7	7	0	
+openfl.events.NativeWindowBoundsEvent	4	4	0	
+openfl.events.NativeWindowDisplayStateEvent	4	4	0	
+openfl.events.NetStatusEvent	5	5	0	
+openfl.events.ProgressEvent	5	5	0	
+openfl.events.RenderEvent	5	5	0	
+openfl.events.SampleDataEvent	7	7	0	
+openfl.events.SecurityErrorEvent	4	4	0	
+openfl.events.TextEvent	5	5	0	
+openfl.events.TouchEvent	7	7	0	
+openfl.events.UncaughtErrorEvent	5	5	0	
+openfl.events.UncaughtErrorEvents	3	3	0	
+openfl.filesystem.File	56	56	0	
+openfl.filters.BitmapFilter	4	4	0	
+openfl.filters.BitmapFilterShader	1	1	0	
+openfl.filters.BlurFilter	11	11	0	
+openfl.filters.ColorMatrixFilter	7	7	0	
+openfl.filters.DropShadowFilter	29	29	0	
+openfl.filters.GlowFilter	23	23	0	
+openfl.filters.ShaderFilter	13	13	0	
+openfl.geom.ColorTransform	15	15	0	
+openfl.geom.Matrix	34	34	0	
+openfl.geom.Matrix3D	37	37	0	
+openfl.geom.Point	16	16	0	
+openfl.geom.Rectangle	37	37	0	
+openfl.geom.Transform	9	9	0	
+openfl.geom.Vector3D	24	24	0	
+openfl.media.ID3Info	1	1	0	
+openfl.media.Sound	13	13	0	
+openfl.media.Sound.AudioBuffer_onURLLoad	0	0	0	
+openfl.media.SoundChannel	12	12	0	
+openfl.media.SoundLoaderContext	1	1	0	
+openfl.media.SoundMixer	7	7	0	
+openfl.media.SoundTransform	3	3	0	
+openfl.media.Video	17	17	0	
+openfl.net.FileFilter	1	1	0	
+openfl.net.FileReference	26	26	0	
+openfl.net.NetConnection	3	3	0	
+openfl.net.NetStream	29	29	0	
+openfl.net.SharedObject	16	16	0	
+openfl.net.URLLoader	8	8	0	
+openfl.net.URLRequest	1	1	0	
+openfl.net.URLRequestDefaults	1	1	0	
+openfl.net.URLRequestHeader	1	1	0	
+openfl.system.ApplicationDomain	4	4	0	
+openfl.system.LoaderContext	1	1	0	
+openfl.system.SecurityDomain	2	2	0	
+openfl.system.System	9	9	0	
+openfl.text.Font	13	13	0	
+openfl.text.StyleSheet	11	11	0	
+openfl.text.TextField	130	130	0	
+openfl.text.TextFormat	5	5	0	
+openfl.text.TextLineMetrics	1	1	0	
+openfl.ui.GameInput	10	10	0	
+openfl.ui.GameInputControl	1	1	0	
+openfl.ui.GameInputDevice	9	7	2	rumble,set_gamepad
+openfl.ui.Keyboard	5	5	0	
+openfl.ui.Mouse	5	5	0	
+openfl.ui.Multitouch	1	1	0	
+openfl.utils.AGALMiniAssembler	7	7	0	
+openfl.utils.AssetCache	16	16	0	
+openfl.utils.AssetLibrary	29	29	0	
+openfl.utils.Assets	35	35	0	
+openfl.utils.Assets.LimeAssets_onChange	0	0	0	
+openfl.utils.ByteArrayData	44	42	2	get___length,set___length
+options.BaseOptionsMenu	10	10	0	
+options.ControlsSubState	12	12	0	
+options.GameplayChangersSubstate	9	9	0	
+options.GameplayOption	7	7	0	
+options.GameplaySettingsSubState	3	3	0	
+options.GraphicsSettingsSubState	4	4	0	
+options.ModSettingsSubState	4	0	4	close,convertType,new,update
+options.NoteOffsetState	9	9	0	
+options.NotesColorSubState	17	18	0	
+options.Option	6	6	0	
+options.OptionsState	8	8	0	
+options.VisualsSettingsSubState	9	9	0	
+psychlua.CallbackHandler	1	1	0	
+psychlua.CustomFlxColor	8	8	0	
+psychlua.CustomSubstate	9	9	0	
+psychlua.DebugLuaText	2	2	0	
+psychlua.DeprecatedFunctions	1	1	0	
+psychlua.ExtraFunctions	13	1	12	_resolveCamera,_resolveFlxObject,boot,getSaveFieldFallback,getSaveIfExists,logLuaError,logLuaInfo,migrateLegacySaveKeys,normalizeSaveField,resolveActiveScript,toLegacySaveField,withLuaPrefix
+psychlua.FlxAnimateFunctions	1	1	0	
+psychlua.FunkinLua	38	13	25	canCallCallback,disableLineTrace,enableLineTrace,formatCurrentLineLocation,formatCurrentLineTrace,formatLuaDebugPrint,getFallbackVarValue,getTraceOnceFlag,isTweenTargetValid,makeAutoTweenTag,markCallbackFound,markCallbackMissing,normalizeTraceSource,setBool,setFloat,setInt,setString,startsWithLuaLocationPrefix,stripLuaErrorLocationPrefix,traceError,traceInfo,traceSuccess,traceWarning,track,withCurrentLinePrefix
+psychlua.HScript	9	8	2	executeCode,executeFunction
+psychlua.LuaUtils	29	27	3	cancelObjectTweens,isDestroyedFlxSprite,logLuaWarning
+psychlua.MobileLuaFunctions	3	0	3	_anyBtn,parsePath,register
+psychlua.ModchartAnimateSprite	3	3	0	
+psychlua.ModchartSprite	4	3	1	set_followPlaybackRate
+psychlua.ReflectionFunctions	4	6	0	
+psychlua.ShaderFunctions	6	1	5	boot,clearShaderErrorOnce,getShader,shaderErrorKey,traceShaderErrorOnce
+psychlua.TextFunctions	1	1	0	
+shaders.ColorSwap	4	4	0	
+shaders.ColorSwapShader	1	1	0	
+shaders.RGBPalette	5	6	0	
+shaders.RGBPaletteShader	1	1	0	
+shaders.RGBShaderReference	7	7	0	
+states.CreditsState	6	5	1	pushModCreditsToList
+states.ErrorState	3	3	0	
+states.FlashingState	4	5	0	
+states.FreeplayState	15	15	0	
+states.MainMenuState	6	6	0	
+states.MenuButton	6	0	6	centerOnBg,new,setButtonVisibility,set_enabled,set_onFocus,update
+states.ModItem	1	0	1	new
+states.ModsMenuState	12	0	12	changeSelectedButton,changeSelectedMod,checkToggleButtons,create,getButton,moveModToPosition,new,reload,saveTxt,update,updateItemPositions,updateModDisplayData
+states.OutdatedState	4	0	4	boot,create,new,update
+states.PreloadCache	5	0	5	boot,clear,isValidFor,parseChartNotes,totalScriptCount
+states.SongMetadata	1	1	0	
+states.StoryMenuState	10	10	0	
+states.TitleState	13	13	0	
+states.ZLoaderState	4	0	4	create,loadSong,new,startVideo
+states.editors.CharacterEditorState	29	28	1	addShadowUI
+states.editors.CharacterEditorState.UIEvent	0	0	0	
+states.editors.ChartingState	80	72	8	addValueUIElement,changeEventValue,destroyEventValueUI,getEventValue,getEventsTabGroup,regenerateParamUI,removeValueUIElement,setEventUIValues
+states.editors.ChartingState.UIEvent	0	0	0	
+states.editors.DialogueCharacterEditorState	20	20	0	
+states.editors.DialogueCharacterEditorState.ClipboardAdd	0	0	0	
+states.editors.DialogueCharacterEditorState.UIEvent	0	0	0	
+states.editors.DialogueEditorState	20	20	0	
+states.editors.DialogueEditorState.UIEvent	0	0	0	
+states.editors.EditorHistory	7	0	7	canRedo,canUndo,clear,new,push,redo,undo
+states.editors.EventEditorEventHandler	7	0	7	applyBadAppleTransform,buildBadAppleTransform,getCharacterColor,makeBadAppleTransform,new,previewEvent,tweenBadAppleTransform
+states.editors.EventEditorState	134	0	134	addCameraZoomEvent,addEvent,addEventAtTime,addEventToStack,addPlayAnimationEvent,addValueUIElement,applyCameraZoom,applyConductorBPM,applySnapshot,askZeroEventBehavior,autoLoadEvents,beatHit,boot,buildEventsArray,callOnLuas,captureDefaultCharacterNames,changeEventValue,clearSongAudioCache,clearStage,create,createChartGrid,createSnapshot,destroy,destroyEventValueUI,duplicateSelectedEvent,ensureBadAppleBG,ensureSelectedVisible,ensureStageForegroundSpritesOnTop,evalFadeAt,findEventAtCurrentTime,focusChar,formatTime,formatTimeShort,generateStrumNotes,getBpmAtTime,getCharacterByTarget,getEventLabelText,getEventValue,getEventsAtSameTime,getEventsAtTime,getEventsTabGroup,getFirstEventIndexAtTime,getGroupedEventLabelText,getMaxEventTime,getPreviewTimeMs,getSongPath,getUniqueEventTimes,handleChangeCharacter,insertCharacterAtSameLayer,loadCameraOffsets,loadCharacters,loadCustomEvents,loadEventsDialog,loadFileList,loadSongByName,loadSongNotes,loadStage,loadStageAssetDirectory,loadVocals,makeCharacterSing,makeUI,moveCamera,moveCameraSection,moveCameraToGirlfriend,navigateStackedEvent,new,onLoadCancel,onLoadComplete,onLoadError,onLoadSelect,onSaveCancel,onSaveComplete,onSaveError,parseEventsJson,pauseVocals,preloadCharactersFromEvents,preloadSingleCharacter,rebuildBadAppleStateForTime,rebuildCharacterStateForTime,rebuildChartEventSprites,rebuildFadeStateForTime,rebuildNextEventIndex,rebuildNextNoteIndex,rebuildTransientCameraFxForTime,redo,refreshFadeOverlayVisibility,refreshMaxTime,refreshStageForegroundSprites,regenerateParamUI,reloadCharacters,reloadStage,removeEventFromStack,removeLoadingOverlay,removeSelectedEvent,removeValueUIElement,repositionCharacters,resetBadAppleEffect,resetCharactersToDefaults,resetLuaScripts,restoreCameraState,runDeferredInit,runEventsBetween,runInitialEvents,runNotesBetween,saveCameraState,saveEvents,saveEventsDialog,saveToHistory,scrollToCurrentTimeEvent,sectionHit,setEditorAnimSpeed,setEventUIValues,setPreviewPaused,sortEvents,startLuasForEvent,stopScreenShake,syncConductorTime,syncVocalsToMusic,triggerNoteSing,tryDirectVocalLoad,tryInitMusic,undo,update,updateCharacterAnimations,updateChartEventSprites,updateChartGrid,updateEventList,updateEventTextLabel,updateFadeCamerasFx,updateLoadingMessage,updateScreenShakeFx,updateSelectedEventText,updateSelectedEventUI,updateVortexColor
+states.editors.EventEditorState.UIEvent	0	0	0	
+states.editors.MasterEditorMenu	5	4	1	changeDirectory
+states.editors.MenuCharacterEditorState	17	17	0	
+states.editors.MenuCharacterEditorState.UIEvent	0	0	0	
+states.editors.NoteSplashEditorHelpSubState	2	2	0	
+states.editors.NoteSplashEditorState	22	22	1	addProperitiesTab
+states.editors.StageEditorAnimationSubstate	7	7	0	
+states.editors.StageEditorMetaSprite	23	23	0	
+states.editors.StageEditorState	42	42	0	
+states.editors.StageEditorState.UIEvent	0	0	0	
+states.editors.WeekEditorFreeplayState	7	7	0	
+states.editors.WeekEditorFreeplayState.UIEvent	0	0	0	
+states.editors.WeekEditorState	20	20	0	
+states.editors.WeekEditorState.UIEvent	0	0	0	
+states.editors.content.BasePrompt	4	4	0	
+states.editors.content.ChartingGridSprite	8	8	0	
+states.editors.content.EditorPlayState	23	25	0	
+states.editors.content.EventMetaNote	5	5	0	
+states.editors.content.ExitConfirmationPrompt	1	1	0	
+states.editors.content.FileDialogHandler	12	12	0	
+states.editors.content.FileReferenceCustom	3	3	0	
+states.editors.content.MetaNote	14	11	3	applyRgbToSustains,getNoteSkin,refreshSustainAssets
+states.editors.content.PreloadListSubState	8	8	0	
+states.editors.content.PreloadListSubState.UIEvent	0	0	0	
+states.editors.content.Prompt	3	3	0	
+states.editors.content.PsychJsonPrinter	5	5	0	
+states.editors.content.VSlice	5	5	0	
+states.loading.LoadingState	33	0	33	_closeBytecodeCompiler,_ensureLuaBytecodeEmbedded,_loadEvent,_loadFileByExt,_loadImage,_loadScriptContent,_loadSound,_loadVideo,_parsePreloadJson,_queueAssetByPrefix,_queueCharacter,_queueEvent,_queueImage,_queueMusic,_queueScriptsAndCharts,_queueSong,_queueSound,_queueVideo,_reset,_runScriptsAndCharts,boot,create,getNextState,isLuaBytecode,loadAndSwitchState,loadCoolListFile,loadNextDirectory,loadPreloadList,new,onLoad,prepareToChartEditor,prepareToSong,update
+states.loading.LoadingUtils	4	0	4	getCandidateFolders,getScriptPathsFromFolder,listFilesInFolder,resolveScriptPath
+states.loading.MultiCallback	3	0	3	add,new,update
+states.stages.StageWeek1	4	4	0	
+states.stages.objects.DadBattleFog	1	1	0	
+substates.GameOverSubstate	8	8	0	
+substates.PauseSubState	12	12	0	
+substates.ResetScoreSubState	3	3	0	
+sys.FileSystem	8	8	0	
+sys.io.File	7	7	0	
+sys.io.FileInput	4	4	0	
+sys.io.FileOutput	4	4	0	
+sys.io.Process	2	2	0	
+sys.thread.Deque	4	4	0	
+sys.thread.EventLoop	6	6	0	
+sys.thread.Lock	3	3	0	
+sys.thread.Mutex	3	3	0	
+sys.thread.NoEventLoopException	1	1	0	
+tea.SScript	28	0	28	boot,call,clear,destroy,doFile,doString,execute,exists,get,get_BlankReg,get_packagePath,get_parsingExceptions,get_variables,listScripts,locals,new,preset,resetInterp,set,setClass,setClassString,setPackagePath,setSpecialObject,set_customOrigin,set_defaultDebug,set_defaultTypeCheck,toString,unset
+tea.backend.crypto.Base32	2	0	2	boot,new
+th2l.lua.Th2lFunctions	3	0	3	firstBind,implement,resolveControlKey
+tjson.FancyStyle	9	9	0	
+tjson.SimpleStyle	8	8	0	
+tjson.TJSON	3	3	0	
+tjson.TJSONEncoder	7	7	0	
+tjson.TJSONParser	9	9	0	
